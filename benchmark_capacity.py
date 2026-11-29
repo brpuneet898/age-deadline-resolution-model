@@ -23,7 +23,7 @@ def run(n=3,capacity=1):
                      'absolute_gap':max(0.,result['value']-opt['value']),
                      'relative_gap':(result['value']-opt['value'])/max(1e-12,abs(opt['value'])),
                      'capacity_violations':result['capacity_violations']})
-    return {'optimal':opt,'policies':rows,'note':'Exact small-N benchmark only; no index-policy optimality theorem'}
+    return {'optimal':opt,'policies':rows,'critical_cost_rule':'positive excess over base cost; passive Bellman ties','note':'Exact small-N benchmark only; no index-policy optimality theorem'}
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--n',type=int,default=3)

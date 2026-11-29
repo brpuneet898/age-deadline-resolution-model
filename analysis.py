@@ -22,7 +22,7 @@ def analyze(path):
                             'n':len(diffs),'paired_mean_cost_difference':mean,
                             'ci95_normal_approx':[mean-1.96*se,mean+1.96*se],
                             'se':se})
-    return {'paired_comparisons':reports,'interpretation':'Negative difference favors critical_cost; normal approximation CI (not exact small-sample coverage).'}
+    return {'status':'Synthetic debugging only; charter study not approved','paired_comparisons':reports,'interpretation':'Negative difference favors critical_cost; normal approximation CI (not exact small-sample coverage).'}
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('csv',nargs='?',default='results/pilot.csv')
     p.add_argument('--output',default='results/pilot_analysis.json');a=p.parse_args()
