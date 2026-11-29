@@ -1,8 +1,10 @@
 {
   "seed": 20261031,
-  "pilot_scenarios": 2,
+  "pilot_scenarios": 5,
   "pilot_replications": 10,
+  "pilot_n": 3,
   "target_scenarios": 432,
   "initial_target_replications_per_scenario": 500,
-  "note": "432 factors in scenario_grid.py are illustrative, NOT independently verified against frozen D0 charter. Approve before interpreting final results."
+  "full_study_authorized": false,
+  "note": "Illustrative factors only. Prior pilot settings reproduced for debugging; not frozen or charter-verified. simulation.py rejects more than 12 scenarios or 50 reps until an approved design is implemented. This JSON documents settings, not a runtime authorization switch."
 }
