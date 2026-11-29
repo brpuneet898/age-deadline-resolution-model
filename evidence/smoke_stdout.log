@@ -1,5 +1,5 @@
 COMMAND: python experiment.py
-START UTC: 2026-11-29T18:56:17.345958+00:00
+START UTC: 2026-11-29T19:10:38.656628+00:00
 {
   "label": "SYNTHETIC M0 SMOKE; no transportation/FedEx findings",
   "seed": 20261018,

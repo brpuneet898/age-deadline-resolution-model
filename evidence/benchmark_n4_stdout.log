@@ -1,5 +1,5 @@
 COMMAND: python benchmark_capacity.py --n 4 --capacity 1 --output results/capacity_benchmark_n4.json
-START UTC: 2026-11-29T18:56:16.967981+00:00
+START UTC: 2026-11-29T19:10:38.351177+00:00
 {
   "optimal": {
     "value": 207.61821223254262,

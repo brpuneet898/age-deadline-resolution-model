@@ -1,5 +1,5 @@
 COMMAND: python verify.py
-START UTC: 2026-11-29T18:56:14.000939+00:00
+START UTC: 2026-11-29T19:10:35.611364+00:00
 {
   "cases": 576,
   "max_abs_dp_minus_enumeration": 5.684341886080802e-14,

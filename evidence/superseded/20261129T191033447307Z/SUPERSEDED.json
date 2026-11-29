@@ -1,0 +1,32 @@
+{
+  "status": "SUPERSEDED; historical only, not verified by current run",
+  "archived_at_utc": "2026-11-29T19:10:33.537651+00:00",
+  "prior_file_sha256": {
+    "smoke_results.json": "18a3fe8735cde264590164e9ef2b91f244dce19b485ac61ce730bd580dfa7662",
+    "results/capacity_benchmark.json": "6b9a5a310dce9c1ae34a8ad0f014e15c7c9699dc93ba60dea612dd4c3c34b2fa",
+    "results/capacity_benchmark_n2.json": "17ac72c66ee079b34c94e34634f66db6b49ba92c5bb64bd80b669995ac9ce5f1",
+    "results/capacity_benchmark_n4.json": "74098baf3a7589ab089be2ff9c2035c0cba65c2140fc11db2560499ba402b939",
+    "results/negative_charge_counterexample.json": "cee19fe4d737c4a83baefd8649fffa70572096a7ab5cbfbf689348b5f777fecd",
+    "results/structural_search.json": "3e060a4eb6e8b34f37f18df27c9dba638096cf5e3fd905258bd0bb9d46fa08c3",
+    "results/pilot.csv": "36fb83d334e376b009f7e4250773fa4084e9be1215b3d44f5c0c2e17b3fbaaa1",
+    "results/pilot.manifest.json": "ddc8b87b935e7cf9ae0d40e290fe321df1e3f79f94134acd5c3065937ef91cee",
+    "results/pilot_analysis.json": "60cd719f3a4816014b3e465c33952946e4464b5180cee302914fce8a1c06053b",
+    "figures/capacity_policy_gaps.svg": "46d1c212a49c4a1258faabbe9ff79e4f48a9d32d61072a257b335e11448675f2",
+    "figures/counterexample_value.svg": "fe7073f1f5afde69f076e32e884101604345f384bd6719488812967f21f157cb",
+    "evidence/verification.json": "bcf6224e2b3504a4c23d7d2e0b04572a0d850953df0855e313dc967caf5bfabf",
+    "evidence/corrections_verification.json": "429558aa15a099e728e560e4d6906de2ec8f649751b386801988d2a712f5457c",
+    "evidence/run_manifest.json": "cf2517aeffb4b1e1197c800bb46f4e8f4bdebe937ba3eb45d239b1df2b42a26d",
+    "evidence/tests.log": "476cd42662a3a71088743cf3d75f3bc28ed5f37d9f53bda7642ddac1ca7495c5",
+    "evidence/verification_stdout.log": "57ff8912397694e1852efee76a77f412bb6ab39ac462eea59969a85533f4a6bb",
+    "evidence/corrections_stdout.log": "b03d3387d3ba068cfe3e10af5e5e9f22fd6d95122b308218dff9c34e012b4683",
+    "evidence/counterexample_stdout.log": "50413b28e4f9f51ec58bc08c1bf7f3a1f15cf934fbe716cb93d036500a9b0f3a",
+    "evidence/benchmark_stdout.log": "f91b1b7995c0cdd170b8b39f3c59599c45518ff7f1fed6872e002a8bc0d93dd0",
+    "evidence/benchmark_n2_stdout.log": "5469ab5ac100b6a9dbd6cb7374f82a4929085536cce0570c79bfa4f97f12f776",
+    "evidence/benchmark_n4_stdout.log": "d43c114bdf6174a5c225d3a494437ff5e4a20962af4e169e0339fe8bc4f2afeb",
+    "evidence/smoke_stdout.log": "1f5b9282923cf7d6a991430c6cc86db3f6285082f5f556d541434bafb9386603",
+    "evidence/pilot_stdout.log": "487d191ac4f685ec7842ccf0d9f455d8b8d8c9091939019f16e3f7978a3eb9db",
+    "evidence/analysis_stdout.log": "636c3d445325300b5cb7b927b02565fb4b99c756ab280121182be8bd8e98d08a",
+    "evidence/figures_stdout.log": "03c10168f6665c6d3d9f4fe69296eff661a6389712ba08c75c36d0b49559887d"
+  },
+  "note": "Original provenance is in prior manifests or git history; this is not a new validation."
+}

@@ -1,5 +1,5 @@
 COMMAND: python simulation.py --reps 10 --scenarios 5 --n 3 --seed 20261031 --output results/pilot.csv
-START UTC: 2026-11-29T18:56:17.913302+00:00
+START UTC: 2026-11-29T19:10:39.182067+00:00
 {
   "reps": 10,
   "scenario_count": 5,
@@ -70,7 +70,7 @@ START UTC: 2026-11-29T18:56:17.913302+00:00
     "never_active"
   ],
   "output": "results\\pilot.csv",
-  "git_commit": "3fba089bde852ed123167c30d4b4e40285caed01"
+  "git_commit": "e2b806e4ba49363ad2d39660da0f19839cfceb45"
 }
 
 EXIT CODE: 0

@@ -1,0 +1,55 @@
+COMMAND: python benchmark_capacity.py --n 2 --capacity 1 --output results/capacity_benchmark_n2.json
+START UTC: 2026-11-29T18:56:16.630951+00:00
+{
+  "optimal": {
+    "value": 91.823176174,
+    "initial_action": [
+      0
+    ],
+    "states": 13,
+    "certificate": "exhaustive feasible joint-action Bellman enumeration",
+    "capacity": 1,
+    "N": 2
+  },
+  "policies": [
+    {
+      "policy": "critical_cost",
+      "expected_cost": 93.15617098000001,
+      "absolute_gap": 1.3329948060000163,
+      "relative_gap": 0.014516975577865686,
+      "capacity_violations": 0
+    },
+    {
+      "policy": "failure_risk",
+      "expected_cost": 91.823176174,
+      "absolute_gap": 0.0,
+      "relative_gap": 0.0,
+      "capacity_violations": 0
+    },
+    {
+      "policy": "earliest_deadline",
+      "expected_cost": 91.823176174,
+      "absolute_gap": 0.0,
+      "relative_gap": 0.0,
+      "capacity_violations": 0
+    },
+    {
+      "policy": "myopic_benefit",
+      "expected_cost": 91.823176174,
+      "absolute_gap": 0.0,
+      "relative_gap": 0.0,
+      "capacity_violations": 0
+    },
+    {
+      "policy": "never_active",
+      "expected_cost": 120.96178248000001,
+      "absolute_gap": 29.138606306000014,
+      "relative_gap": 0.3173338967363089,
+      "capacity_violations": 0
+    }
+  ],
+  "critical_cost_rule": "positive excess over base cost; passive Bellman ties",
+  "note": "Exact small-N benchmark only; no index-policy optimality theorem"
+}
+
+EXIT CODE: 0
