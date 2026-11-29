@@ -1,0 +1,61 @@
+COMMAND: python verify_corrections.py
+START UTC: 2026-11-29T18:56:14.828636+00:00
+{
+  "regression": [
+    {
+      "c": 20,
+      "k_crit": 9.999999999708962,
+      "score": 0.0,
+      "selected": [],
+      "expected_cost": 90.0,
+      "old_activating_cost": 100
+    },
+    {
+      "c": 10,
+      "k_crit": 9.999999999708962,
+      "score": 0.0,
+      "selected": [],
+      "expected_cost": 90.0,
+      "old_activating_cost": 90
+    },
+    {
+      "c": 5,
+      "k_crit": 9.999999999708962,
+      "score": 4.999999999708962,
+      "selected": [
+        0
+      ],
+      "expected_cost": 85.0,
+      "old_activating_cost": 85
+    }
+  ],
+  "restricted": {
+    "positive_state_charge_checks": 4785,
+    "zero_cost_checks": 435,
+    "max_continuation_error": 7.105427357601002e-15,
+    "positive_grid": [
+      0.125,
+      0.25,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "boundary_tests": "passed; separate zero and subsidy checks; not a proof"
+  },
+  "joint": {
+    "seed": 20261130,
+    "case_count": 85,
+    "max_abs_error": 0.0,
+    "tolerance": 1e-10,
+    "feasibility_checks": 7980,
+    "suboptimal_case_count": 4
+  }
+}
+
+EXIT CODE: 0

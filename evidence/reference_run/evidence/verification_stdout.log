@@ -1,0 +1,20 @@
+COMMAND: python verify.py
+START UTC: 2026-11-29T18:49:39.691301+00:00
+{
+  "cases": 576,
+  "max_abs_dp_minus_enumeration": 5.684341886080802e-14,
+  "worst_case": {
+    "model": 0,
+    "age": 0,
+    "slack": 7,
+    "k": -150.0,
+    "dp": -272.34006110412344,
+    "enum": -272.3400611041234
+  },
+  "tolerance": 1e-10,
+  "pass": true,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+}
+
+EXIT CODE: 0

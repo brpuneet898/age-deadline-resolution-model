@@ -1,0 +1,72 @@
+{
+  "reps": 10,
+  "scenario_count": 5,
+  "scenario_factors": [
+    {
+      "scenario_id": 1,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 50.0,
+      "cost_level": 4.0
+    },
+    {
+      "scenario_id": 2,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 50.0,
+      "cost_level": 8.0
+    },
+    {
+      "scenario_id": 3,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 50.0,
+      "cost_level": 12.0
+    },
+    {
+      "scenario_id": 4,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 100.0,
+      "cost_level": 4.0
+    },
+    {
+      "scenario_id": 5,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 100.0,
+      "cost_level": 8.0
+    }
+  ],
+  "n": 3,
+  "seed": 20261031,
+  "scenario_grid_source": "illustrative, MUST be checked against charter",
+  "status": "synthetic debugging pilot only; not charter study",
+  "critical_cost_policy": "positive excess over base c; direct passive tie guard",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "policy_names": [
+    "critical_cost",
+    "failure_risk",
+    "earliest_deadline",
+    "myopic_benefit",
+    "never_active"
+  ],
+  "output": "results/pilot.csv",
+  "git_commit": "not available"
+}

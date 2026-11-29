@@ -1,9 +1,18 @@
+COMMAND: python -m unittest discover -s tests -v
+START UTC: 2026-11-29T18:56:12.000316+00:00
 test_one_job_matches_m0 (test_capacity_dp.CapacityTests.test_one_job_matches_m0) ... ok
 test_policy_optimality_gaps (test_capacity_dp.CapacityTests.test_policy_optimality_gaps) ... ok
 test_reject_infeasible_policy (test_capacity_dp.CapacityTests.test_reject_infeasible_policy) ... ok
 test_resolved_and_terminal_handling (test_capacity_dp.CapacityTests.test_resolved_and_terminal_handling) ... ok
 test_sample_seed_repeatability (test_capacity_dp.CapacityTests.test_sample_seed_repeatability) ... ok
 test_zero_capacity (test_capacity_dp.CapacityTests.test_zero_capacity) ... ok
+test_bisection_roundoff_admission (test_corrections.CorrectionsTests.test_bisection_roundoff_admission) ... ok
+test_full_study_blocked_without_writing (test_corrections.CorrectionsTests.test_full_study_blocked_without_writing) ... ok
+test_idle_even_with_capacity (test_corrections.CorrectionsTests.test_idle_even_with_capacity) ... ok
+test_independent_joint_oracle_and_feasibility (test_corrections.CorrectionsTests.test_independent_joint_oracle_and_feasibility) ... ok
+test_professor_regression_and_net_ranking (test_corrections.CorrectionsTests.test_professor_regression_and_net_ranking) ... ok
+test_restricted_boundaries (test_corrections.CorrectionsTests.test_restricted_boundaries) ... ok
+test_unrestricted_negative_charge (test_corrections.CorrectionsTests.test_unrestricted_negative_charge) ... ok
 test_dp_enumeration (test_m0.M0Tests.test_dp_enumeration) ... ok
 test_finite_hazards_at_reachable_age (test_m0.M0Tests.test_finite_hazards_at_reachable_age) ... ok
 test_global_counterexample (test_m0.M0Tests.test_global_counterexample) ... ok
@@ -18,6 +27,8 @@ test_grid_count (test_simulation.SimulationTests.test_grid_count) ... ok
 test_paired_rows_and_reproducibility (test_simulation.SimulationTests.test_paired_rows_and_reproducibility) ... ok
 
 ----------------------------------------------------------------------
-Ran 18 tests in 0.149s
+Ran 25 tests in 1.476s
 
 OK
+
+EXIT CODE: 0

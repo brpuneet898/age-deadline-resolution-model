@@ -1,0 +1,19 @@
+{
+  "status": "SUPERSEDED; historical only, not verified by current run",
+  "archived_at_utc": "2026-11-29T18:56:11.816095+00:00",
+  "prior_file_sha256": {
+    "smoke_results.json": "383d3b828a8179f1ef820a3297a589d6d4d97628ae86e146d226e0811e1c6fc4",
+    "results/capacity_benchmark.json": "49de07ca2d4a39ce6cecfaa4cb7cb1c152ea7e6d53afdd88837d59cf4e0926e5",
+    "results/negative_charge_counterexample.json": "cee19fe4d737c4a83baefd8649fffa70572096a7ab5cbfbf689348b5f777fecd",
+    "results/structural_search.json": "3e060a4eb6e8b34f37f18df27c9dba638096cf5e3fd905258bd0bb9d46fa08c3",
+    "results/pilot.csv": "17d432e7673a27d051419357e5b415e5aa3e1ffa0f28db7dc816f8ec26bf98ab",
+    "results/pilot.manifest.json": "5149c47c65d34f7156647714554730f57dea286dd8e00dff580e6575ed194b16",
+    "results/pilot_analysis.json": "587b0a980b318208b56a6884dbfd1caebba3c548434d0da5d0a37365e6892200",
+    "figures/capacity_policy_gaps.svg": "46d1c212a49c4a1258faabbe9ff79e4f48a9d32d61072a257b335e11448675f2",
+    "figures/counterexample_value.svg": "fe7073f1f5afde69f076e32e884101604345f384bd6719488812967f21f157cb",
+    "evidence/verification.json": "912f1f12ae974f30cbfc9f24ea585b45ab9a7285b784054e5ab56f2d5b261464",
+    "evidence/tests.log": "dac0ecf64d12dc947e5a439959f10853377c8095e4f30aeb79d238e78a7764f1",
+    "evidence/benchmark_stdout.log": "875863206df44780efd4321d649b957a4522aeb5c255b80d03eee541cdff6301"
+  },
+  "note": "Original provenance is in prior manifests or git history; this is not a new validation."
+}

@@ -1,0 +1,15 @@
+# Compact D1 correction/evidence index
+
+**CONDITIONAL GO — debugging and verification only.** Reviewed base: [3fba089bde852ed123167c30d4b4e40285caed01](https://github.com/brpuneet898/age-deadline-resolution-model/commit/3fba089bde852ed123167c30d4b4e40285caed01). Source commit: see `run_manifest.json` after running on committed correction source. The evidence commit is the subsequent commit containing the refreshed logs; obtain with `git rev-parse HEAD` after committing. Do not report an uncreated commit hash.
+
+| PI item | Correction | Evidence after running |
+|---|---|---|
+| P1 | [`policies.py`](../policies.py) — positive excess, strict admission, passive ties. | [`tests/test_corrections.py`](../tests/test_corrections.py), [`corrections_verification.json`](corrections_verification.json), [`capacity_benchmark.json`](../results/capacity_benchmark.json), [`SUPERSEDED.md`](SUPERSEDED.md) |
+| P2 | [`theory/proof_scope.md`](../theory/proof_scope.md), Sections 1–3,5; restricted positive k, separate zero/subsidy. | [`verify_corrections.py`](../verify_corrections.py), [`corrections_stdout.log`](corrections_stdout.log), [`corrections_verification.json`](corrections_verification.json). Numerical checks only; awaiting PI mathematical validation. |
+| P3 | Preserve original analytic counterexample including negative effective charges and passive ties. | [`negative_charge_counterexample.json`](../results/negative_charge_counterexample.json), [`counterexample_stdout.log`](counterexample_stdout.log), proof notes Section 4. |
+| P4 | [`joint_oracle.py`](../joint_oracle.py) — independent mask-based enumeration, no production transition or action generator. N=2 uncached; heterogeneous N=3/4 plus explicit heuristic counterexamples. | [`corrections_verification.json`](corrections_verification.json), [`capacity_benchmark_n2.json`](../results/capacity_benchmark_n2.json), [`capacity_benchmark.json`](../results/capacity_benchmark.json), [`capacity_benchmark_n4.json`](../results/capacity_benchmark_n4.json). [`verification.json`](verification.json) is separate single-job evidence. |
+| P5 | [`README.md`](../README.md), [`theory/proof_scope.md`](../theory/proof_scope.md), [`simulation.py`](../simulation.py), [`run_corrections.py`](../run_corrections.py), [`checkpoint_template.md`](checkpoint_template.md); hard debugging limits. | [`run_manifest.json`](run_manifest.json), [`tests.log`](tests.log), [`pilot.manifest.json`](../results/pilot.manifest.json), [`pilot_analysis.json`](../results/pilot_analysis.json). Full study blocked; actual charter factor design not available. |
+
+Additional reproducibility repair: [`experiment.py`](../experiment.py) now uses the existing M0 API; see [`smoke_results.json`](../smoke_results.json). All examples synthetic and independent of confidential data. All generated links are expected after running the verification workflow.
+
+Checkpoint schedule requested: 8, 15, 22, 29 and 30 November 2026. No retrospective completion claims; record actual run date, commit and PI response separately.

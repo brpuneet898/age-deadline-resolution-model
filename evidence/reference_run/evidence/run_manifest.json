@@ -1,0 +1,144 @@
+{
+  "status": "PASS: bounded computational checks only; CONDITIONAL GO for debugging",
+  "reviewed_base_commit": "3fba089bde852ed123167c30d4b4e40285caed01",
+  "git_commit": null,
+  "git_status_before_run": null,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "start_utc": "2026-11-29T18:49:38.578540+00:00",
+  "scope": "synthetic debugging/verification only; full study blocked",
+  "source_sha256": {
+    "m0.py": "2f23e6fe1ec4b34068a46cb345fc45f98e8ef69941348843b0c6d4ca6c883c22",
+    "capacity_dp.py": "751bf36908eb051422964166cff5c2801d80cbc651ece115e49df5b723fc25de",
+    "policies.py": "daa844a973197754884cfcb1c6154d0bef6c39536a2bdd9709210da7e15d44bd",
+    "benchmark_capacity.py": "d122969a5c47386c0c96d22db1ef74722c8dd0a1448cec6b08a9c25124c5e9e5",
+    "joint_oracle.py": "1039189990fc5863dfe6d24ac1f1f1b2706435f017bd53ad01862a0e6542a519",
+    "verify.py": "6c4eb9a63535e4ddb3bf7b9b1d7bf59915a324f516c6f24bcb7d69c3730a7064",
+    "verify_corrections.py": "8f52d82e12367af81b9f885ad8f41ff12bb3386e0ea7031b35a57b1db4181662",
+    "counterexample_search.py": "1cb53ebb8d92a2e8eddd4a2f20bdac557b8bc4d2bb165ec29442d22f000e3547",
+    "experiment.py": "789d6b3c94c8e5f66f0526dd00c94641738a7c5047a7bd842b118419a205c1a3",
+    "scenario_grid.py": "b787ce7c97c81943533268beb7304b843b824895562a169d99c12ab10aa79276",
+    "simulation.py": "72fe1179bf1a5d3a4b912203735426e2a198a5b823a97cd5c0a55b7ebcc72f69",
+    "analysis.py": "a792d599dc13dd1b6d98127bdb95a2c2a84de78a8d97427ae0f8ddb373d016e7",
+    "figures.py": "db39c66806a405fb97446d4f5afcff16435426386abbc679de5f3a4c473aeb01",
+    "run_all.ps1": "2b2ab237d7b80533921fee9dc0562a566e8554c1beb69c34c795656a3a88c8f1",
+    "run_corrections.py": "f39f46027f19e00aae749ff548729360a2ac1b09b9650d405712d8a7132d9c0b",
+    "configs/experiment.json": "c44a1cbb670c2dbb74fa658fa7bc6e9075f022eb88f7e697feb714b9d6278685",
+    "README.md": "4dd0250e137914444f8967f1bf6f5bf413a24bc993b0a6f980e3c0ffcf220d29",
+    "theory/proof_scope.md": "d1b0e176c16cf98464d25fd2687feb30039dc0d9e1c1ccf160df9e69ededaab4",
+    "evidence/checkpoint_template.md": "d3818a8c41c8f5568e5905a42b6a6828044155212c46ecfdec2a7cc809ad3100",
+    "evidence/correction_index.md": "4246c9375082707665126e6c267609e5cfaf18b46f256360937b7ec64deb7176",
+    "evidence/SUPERSEDED.md": "cde3f017dcb3d1a39c739519df76131801d2f207de4004721c9c0f342ac58265",
+    "tests/test_capacity_dp.py": "47fc91061df947979dcf891123baf480c6644f37d500174b826bf9ca60407388",
+    "tests/test_corrections.py": "f3d0cbab5b9bb744f0c43f8e0c8740dae579e24bcb1902bea8de46b16d96d98b",
+    "tests/test_m0.py": "5ec1556a8a4efccbb98e571885a5af6915d52c2a8b065f11d794bfa28dd7c608",
+    "tests/test_simulation.py": "8d6a2f063fe7801e2822a5213856cfe37da89b5cc9599714ac3a036eeed9da20"
+  },
+  "archive": null,
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "log": "evidence/tests.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:38.578903+00:00",
+      "ended_utc": "2026-11-29T18:49:39.691145+00:00"
+    },
+    {
+      "command": "python verify.py",
+      "log": "evidence/verification_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:39.691301+00:00",
+      "ended_utc": "2026-11-29T18:49:40.405671+00:00"
+    },
+    {
+      "command": "python verify_corrections.py",
+      "log": "evidence/corrections_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:40.405825+00:00",
+      "ended_utc": "2026-11-29T18:49:41.346568+00:00"
+    },
+    {
+      "command": "python counterexample_search.py",
+      "log": "evidence/counterexample_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:41.346722+00:00",
+      "ended_utc": "2026-11-29T18:49:41.937477+00:00"
+    },
+    {
+      "command": "python benchmark_capacity.py --n 3 --capacity 1",
+      "log": "evidence/benchmark_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:41.937637+00:00",
+      "ended_utc": "2026-11-29T18:49:42.709557+00:00"
+    },
+    {
+      "command": "python benchmark_capacity.py --n 2 --capacity 1 --output results/capacity_benchmark_n2.json",
+      "log": "evidence/benchmark_n2_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:42.709738+00:00",
+      "ended_utc": "2026-11-29T18:49:43.433828+00:00"
+    },
+    {
+      "command": "python benchmark_capacity.py --n 4 --capacity 1 --output results/capacity_benchmark_n4.json",
+      "log": "evidence/benchmark_n4_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:43.434023+00:00",
+      "ended_utc": "2026-11-29T18:49:44.176947+00:00"
+    },
+    {
+      "command": "python experiment.py",
+      "log": "evidence/smoke_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:44.177243+00:00",
+      "ended_utc": "2026-11-29T18:49:45.013708+00:00"
+    },
+    {
+      "command": "python simulation.py --reps 10 --scenarios 5 --n 3 --seed 20261031 --output results/pilot.csv",
+      "log": "evidence/pilot_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:45.013985+00:00",
+      "ended_utc": "2026-11-29T18:49:45.668823+00:00"
+    },
+    {
+      "command": "python analysis.py results/pilot.csv --output results/pilot_analysis.json",
+      "log": "evidence/analysis_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:45.669028+00:00",
+      "ended_utc": "2026-11-29T18:49:46.309067+00:00"
+    },
+    {
+      "command": "python figures.py",
+      "log": "evidence/figures_stdout.log",
+      "exit_code": 0,
+      "started_utc": "2026-11-29T18:49:46.309233+00:00",
+      "ended_utc": "2026-11-29T18:49:46.963794+00:00"
+    }
+  ],
+  "end_utc": "2026-11-29T18:49:46.963993+00:00",
+  "output_sha256": {
+    "smoke_results.json": "5f0c3cbf0ac716822e4f40ebd12ca064ed32a240c88d8ad028e68c21d898dcda",
+    "results/capacity_benchmark.json": "67b7709b97ff85e791dcc0fe4e67bc021ae3471d857831f0559dbb8c0e858fcc",
+    "results/capacity_benchmark_n2.json": "7813a6478c8e29d14ff798d14c8190738d260246bd9099fd4ebe6a302e807664",
+    "results/capacity_benchmark_n4.json": "35b49a25df2dda5e9efec1e758604c27ff922690b77c257eee5876551096d06e",
+    "results/negative_charge_counterexample.json": "93231a3c1b5239df3cf69ffba4aa0417ffc3e868007cf1ef56aa78caac6d2d9b",
+    "results/structural_search.json": "1b693d062cf7a9a070faad51c7b31dfc69c8128046b4b924066dec8e32995396",
+    "results/pilot.csv": "36fb83d334e376b009f7e4250773fa4084e9be1215b3d44f5c0c2e17b3fbaaa1",
+    "results/pilot.manifest.json": "35ec314f0bfa313eceb0920a50217576f7dcdff573e4a9c98eb284581e49c02d",
+    "results/pilot_analysis.json": "07529b8b140dfef12c8aab85182834e1a5c3f42492d032ffa2dc3c841b1e2aa7",
+    "figures/capacity_policy_gaps.svg": "773692a698d53159ac8861c80ef703a322483ca6e1f2f1dcc5c9421be9b4f5a2",
+    "figures/counterexample_value.svg": "8ade797b2e989576f685cbdb52ce1e1ec3e715d750518e4df368e83bb73c9324",
+    "evidence/verification.json": "f25ddd3e92e1594be924c1b898c98f1a0c940c67d090912f2434c89c042a23d9",
+    "evidence/corrections_verification.json": "1da9c8dd6188c30643b3c0e75fa0923de4b42835db02510182241c8e5bfb0cac",
+    "evidence/tests.log": "ccf093eeb97fc3f06074f7108ac819c5b38120433f5a980cf26ff0ed7d19e93a",
+    "evidence/verification_stdout.log": "6a43940e92267da5f561c90c19888b843e1b25e06a9ac61736f67028ceb06493",
+    "evidence/corrections_stdout.log": "73a39579d62bac62ed25038f58c0f0c6ce6acae37a69b299f62b4c05ec2da45a",
+    "evidence/counterexample_stdout.log": "d925b6b73f7c0e2b1fe691b9add80c5312b22d0d71075d61fe25de882f9dcae7",
+    "evidence/benchmark_stdout.log": "050bee158151279ba138ce37ed3d1a13c6e7e9fbf3e1a3f16f1f7318d2302d51",
+    "evidence/benchmark_n2_stdout.log": "e671b438634f726a227183a1f30fcfd238ec3f71937ada4bfae6899c28261f03",
+    "evidence/benchmark_n4_stdout.log": "135d2b7d9f1455bba13bdad2e7862957dbd9336922ea563a8220a8660311d259",
+    "evidence/smoke_stdout.log": "1434b5a6c374e46c2fbb52d2f5a518caca89192a3317f063a52e5fb41c42613a",
+    "evidence/pilot_stdout.log": "2b78b9b5799557f19decb1837d726977894ce87de0e49fb43c6e1ea9089cbb09",
+    "evidence/analysis_stdout.log": "f6b24a45cf8bb9e31461a8c18cc67f0eb4d26726a31e066bfa5c4e33315501ba",
+    "evidence/figures_stdout.log": "c9c7f43301d481a30663ecdb79640f21bcf33d757ada025e67c6f04c4982a3fb"
+  }
+}

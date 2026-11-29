@@ -1,0 +1,7 @@
+# Reference execution (not the user's Git commit)
+
+This is an actual Linux/Python 3.13.5 execution of the correction overlay, with the unchanged dependencies reconstructed from GitHub and verified against the reviewed Git blob SHA values. The connector had read-only access and the execution directory was not a Git checkout: the reviewed baseline SHA is recorded separately and `git_commit` is null, not fabricated. The source/output SHA-256 hashes in `evidence/run_manifest.json` identify the actual tested files. All paths in the manifest refer to the reference execution root (this directory for outputs). Your fresh Windows run generates the canonical results at the repository root and records your committed source SHA.
+
+Results: 25/25 unit tests; 576 single-job comparisons max error 5.684341886080802e-14; 4,785 positive-charge checks and 435 zero-cost checks; 85 joint comparisons max error 0; 7,980 policy feasibility checks; 4 heuristic-suboptimal cases. Original N=3 benchmark exact 126.04966261256261, corrected heuristic 126.43399553207489 (same as original numerical result); explicit urgent two-job instance exact 59, corrected heuristic 66.5. Pilot 250 replication-policy rows, 20 paired comparisons. Full grid not executed. All commands succeeded.
+
+The preceding prototype outputs are superseded, not validated retrospectively. The archive mechanism was also exercised on intermediate generated files before this clean reference run; no old repository results were overwritten. All examples are synthetic. Scope: conditional debugging and verification only.
