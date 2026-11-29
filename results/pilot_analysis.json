@@ -1,4 +1,5 @@
 {
+  "status": "Synthetic debugging only; charter study not approved",
   "paired_comparisons": [
     {
       "scenario_id": 1,
@@ -53,18 +54,30 @@
       "reference": "critical_cost",
       "comparator": "failure_risk",
       "n": 10,
-      "paired_mean_cost_difference": 0.0,
+      "paired_mean_cost_difference": -9.0,
       "ci95_normal_approx": [
-        0.0,
-        0.0
+        -23.969747270189075,
+        5.969747270189076
       ],
-      "se": 0.0
+      "se": 7.637626158259733
     },
     {
       "scenario_id": 2,
       "reference": "critical_cost",
       "comparator": "earliest_deadline",
       "n": 10,
+      "paired_mean_cost_difference": -9.0,
+      "ci95_normal_approx": [
+        -23.969747270189075,
+        5.969747270189076
+      ],
+      "se": 7.637626158259733
+    },
+    {
+      "scenario_id": 2,
+      "reference": "critical_cost",
+      "comparator": "myopic_benefit",
+      "n": 10,
       "paired_mean_cost_difference": 0.0,
       "ci95_normal_approx": [
         0.0,
@@ -75,44 +88,44 @@
     {
       "scenario_id": 2,
       "reference": "critical_cost",
-      "comparator": "myopic_benefit",
-      "n": 10,
-      "paired_mean_cost_difference": 9.0,
-      "ci95_normal_approx": [
-        -5.969747270189076,
-        23.969747270189075
-      ],
-      "se": 7.637626158259733
-    },
-    {
-      "scenario_id": 2,
-      "reference": "critical_cost",
       "comparator": "never_active",
       "n": 10,
-      "paired_mean_cost_difference": 9.0,
+      "paired_mean_cost_difference": 0.0,
       "ci95_normal_approx": [
-        -5.969747270189076,
-        23.969747270189075
+        0.0,
+        0.0
       ],
-      "se": 7.637626158259733
+      "se": 0.0
     },
     {
       "scenario_id": 3,
       "reference": "critical_cost",
       "comparator": "failure_risk",
       "n": 10,
-      "paired_mean_cost_difference": 0.0,
+      "paired_mean_cost_difference": -26.0,
       "ci95_normal_approx": [
-        0.0,
-        0.0
+        -39.06666666666666,
+        -12.933333333333335
       ],
-      "se": 0.0
+      "se": 6.666666666666666
     },
     {
       "scenario_id": 3,
       "reference": "critical_cost",
       "comparator": "earliest_deadline",
       "n": 10,
+      "paired_mean_cost_difference": -26.0,
+      "ci95_normal_approx": [
+        -39.06666666666666,
+        -12.933333333333335
+      ],
+      "se": 6.666666666666666
+    },
+    {
+      "scenario_id": 3,
+      "reference": "critical_cost",
+      "comparator": "myopic_benefit",
+      "n": 10,
       "paired_mean_cost_difference": 0.0,
       "ci95_normal_approx": [
         0.0,
@@ -123,26 +136,14 @@
     {
       "scenario_id": 3,
       "reference": "critical_cost",
-      "comparator": "myopic_benefit",
-      "n": 10,
-      "paired_mean_cost_difference": 26.0,
-      "ci95_normal_approx": [
-        12.933333333333335,
-        39.06666666666666
-      ],
-      "se": 6.666666666666666
-    },
-    {
-      "scenario_id": 3,
-      "reference": "critical_cost",
       "comparator": "never_active",
       "n": 10,
-      "paired_mean_cost_difference": 26.0,
+      "paired_mean_cost_difference": 0.0,
       "ci95_normal_approx": [
-        12.933333333333335,
-        39.06666666666666
+        0.0,
+        0.0
       ],
-      "se": 6.666666666666666
+      "se": 0.0
     },
     {
       "scenario_id": 4,

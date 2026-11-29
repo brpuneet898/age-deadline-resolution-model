@@ -1,11 +1,65 @@
 {
   "reps": 10,
   "scenario_count": 5,
+  "scenario_factors": [
+    {
+      "scenario_id": 1,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 50.0,
+      "cost_level": 4.0
+    },
+    {
+      "scenario_id": 2,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 50.0,
+      "cost_level": 8.0
+    },
+    {
+      "scenario_id": 3,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 50.0,
+      "cost_level": 12.0
+    },
+    {
+      "scenario_id": 4,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 100.0,
+      "cost_level": 4.0
+    },
+    {
+      "scenario_id": 5,
+      "response_strength": 0.15,
+      "base_hazard": 0.1,
+      "deadline_type": "homogeneous",
+      "misspecification": 0.0,
+      "capacity_ratio": 0.25,
+      "terminal_penalty": 100.0,
+      "cost_level": 8.0
+    }
+  ],
   "n": 3,
   "seed": 20261031,
   "scenario_grid_source": "illustrative, MUST be checked against charter",
+  "status": "synthetic debugging pilot only; not charter study",
+  "critical_cost_policy": "positive excess over base c; direct passive tie guard",
   "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
-  "platform": "Windows-11-10.0.26200-SP0",
+  "platform": "Windows-11-10.0.26300-SP0",
   "policy_names": [
     "critical_cost",
     "failure_risk",
@@ -14,5 +68,5 @@
     "never_active"
   ],
   "output": "results\\pilot.csv",
-  "git_commit": "1819df037314c92d01bfbf852a56cda85ae64789"
+  "git_commit": "3fba089bde852ed123167c30d4b4e40285caed01"
 }

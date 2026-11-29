@@ -46,5 +46,6 @@
       "capacity_violations": 0
     }
   ],
+  "critical_cost_rule": "positive excess over base cost; passive Bellman ties",
   "note": "Exact small-N benchmark only; no index-policy optimality theorem"
 }
