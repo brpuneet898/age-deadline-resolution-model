@@ -1,42 +1,21 @@
-# D1 M0 Age–Deadline Resolution: synthetic research implementation
+# D1 M0 Age–Deadline Resolution — gate-repair v1.0.0
 
-**Status: CONDITIONAL GO for debugging and verification only.** No confidential data. This correction package is based on the reviewed commit [`3fba089b`](https://github.com/brpuneet898/age-deadline-resolution-model/commit/3fba089bde852ed123167c30d4b4e40285caed01). It does not certify final D1, Whittle indexability, joint heuristic optimality, or transportation effectiveness.
+**REVISE for final D1 acceptance; CONDITIONAL GO for bounded corrections and verification only. New pilot awaits PI approval; 432 × 500 full study HOLD.** Synthetic/open only; no confidential FedEx data, global Whittle indexability, or joint heuristic optimality claim.
 
-## Run the bounded verification (Python 3.10+; standard library only)
+## First checkpoint and active source
 
-From the repository root, in Windows PowerShell:
+Read [D1_GATE_CROSSWALK.md](D1_GATE_CROSSWALK.md) for the factor/comparator crosswalk, missing original charter details, explicit proposals, proof/evidence scope, and pilot/precision plan. The primary grid has the exact email-confirmed counts and slack/cost/capacity levels, but specific hazard formulas, response scales, initial ages, FCFS and comparator conventions are proposed, not frozen. Stress tests are separate proposed designs.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\run_all.ps1
-```
+The active code is `d1_gate.py`, `d1_gate_policies.py`, `configs/d1_gate_v1.json`, and `tests/test_gate_repair.py`; the M0 and capacity solvers and independent joint oracle are reused unchanged. The old `scenario_grid.py`, `configs/experiment.json`, `policies.py`, `analysis.py` and historical results preserve the November illustrative run; they are **not** the new design. The old simulation CLI is disabled and its direct function restricted to the original 3-rep unit-test fixture outside the repository. `run_all.ps1` and `run_corrections.py` now execute bounded verification only. The original [proof scope](theory/proof_scope.md) and [historical index](evidence/correction_index.md) are retained unchanged; their claims about former entry points are historical.
 
-Or on any OS: `python run_corrections.py`. The runner first archives previous generated evidence to `evidence/superseded/<UTC timestamp>/`, with a `SUPERSEDED.json` marker. It then executes all tests, single-job and independent joint verification, the analytic counterexample, N=2/3/4 benchmarks, the repaired smoke test, the exact prior pilot configuration (5 illustrative cells, 10 reps, N=3), paired analysis and figures. It stops on any nonzero exit. See [the evidence index](evidence/correction_index.md), [run manifest](evidence/run_manifest.json), and [superseded-output policy](evidence/SUPERSEDED.md). Generated links exist after a run.
+## Steps (Python 3.10+, standard library, Windows PowerShell)
 
-## P1: critical-cost heuristic
+1. Submit the crosswalk as the first checkpoint, before expanding implementation. Review/stage the repair source in a branch; commit source before executing the commands below. Changes to design require re-versioning and review, not editing results or bypassing validation.
+2. `python d1_gate.py plan` — generates `results/d1_gate_v1/plan.json`; enumerates 432 configurations and seeds, no trajectories. Share plan hash and source commit with PI.
+3. `python d1_gate.py verify` — old suite plus new tests, single-job enumeration, old independent joint oracle checks, corrected comparator joint checks, numerical score audit. No new pilot. Generates `evidence/d1_gate_v1/verification_manifest.json` and a timestamped evidence directory. `powershell -ExecutionPolicy Bypass -File .\run_all.ps1` is equivalent to verify. No historical files overwritten.
+4. Commit plan and generated verification evidence separately. Obtain explicit PI approval of frozen pilot plan before execution. Only then create an approval JSON containing actual reviewer/date/reference, exact plan SHA-256, exact source commit, decision `APPROVE_BOUNDED_PILOT`, and `full_study_authorized:false`. The local file records approval, it does not grant or authenticate it. `python d1_gate.py pilot --approval <path>` checks plan, source, verification hashes, approval and bounds. No automatic full-study escalation. Do not create a false approval or run the pilot now.
+5. After approved pilot, review `results/d1_gate_v1/approved_pilot/manifest.json`, `raw.csv`, `paired_differences.csv`, `paired_report.json` with PI; commit evidence separately. A partial/failed run is not completion; no repeat without authorization. PI decides subsequent release.
 
-`m0.py::critical_cost` estimates the break-even TOTAL effective activation cost `k=c+lambda`, not a net marginal value. `policies.py::critical_excess` ranks by positive `k_crit-c`. It additionally compares the isolated Bellman Q-values at actual base cost to enforce strict active admission and passive ties, avoiding bisection roundoff at the root. If a strictly active state has a nonpositive estimated excess solely near the numerical boundary, the implementation uses a one-ULP positive fallback. Equal positive scores break by ascending job ID. At most B eligible jobs are selected; leaving slots idle is allowed. This is a **heuristic**, not an optimal index theorem.
+## Historical versus new evidence
 
-## Mathematical scope
-
-See [theorem-status/proof notes](theory/proof_scope.md). Restricted positive-effective-cost passive-set nesting is supported by the finite-horizon argument and numerical checks, with final wording **awaiting PI mathematical validation**. The `k=0` endpoint and unresolved-only passive subsidy are treated separately. The global real-charge counterexample is retained; unrestricted nesting is false in general. Tests are not proofs.
-
-## Study gate
-
-`scenario_grid.py` contains 432 illustrative combinations, not an approved D0 factor table. `simulation.py` permits bounded debugging only (max 12 scenarios and 50 reps), including direct Python calls. **Do not execute the 432 × 500 run.** The original five-cell pilot is regenerated solely for reproducibility; it is not a comprehensive factor pilot. Before the study: reconcile charter factors and exact levels, freeze corrected policy, agree pilot design and replication precision, and obtain PI approval. Change the execution guard only in a separately reviewed commit.
-
-## File map
-
-- `m0.py`, `capacity_dp.py`: single-job Bellman recursion and production joint capacity DP (unchanged).
-- `policies.py`: corrected heuristic and comparator rules.
-- `joint_oracle.py`: independent joint action/outcome enumeration using unresolved masks and node-based deadline costs.
-- `verify.py`: 576 single-job DP/enumeration checks, not a joint oracle.
-- `verify_corrections.py`, `tests/test_corrections.py`: P1 regression, restricted-charge numerical boundaries, negative-charge counterexample, joint oracle and feasibility, study gate.
-- `benchmark_capacity.py`, `counterexample_search.py`: small-N comparisons and structural diagnostics.
-- `experiment.py`: fixed-seed single-job smoke test with current API.
-- `scenario_grid.py`, `simulation.py`, `analysis.py`, `figures.py`: synthetic debugging pilot, paired differences and figures.
-- `run_corrections.py`, `run_all.ps1`: fail-fast reproducibility workflow.
-- `theory/`, `evidence/`: proof-status ledger, audit links, generated logs and historical superseded evidence.
-
-## Reproducibility and release
-
-Commit the correction source first; run the workflow on that commit; then commit generated evidence separately. The run manifest contains the source commit, pre-run git status, Python/OS, actual UTC timestamps, commands, source and output SHA-256 hashes. If run outside a Git working tree, the commit is unavailable and must not be invented. Historical evidence is explicitly superseded, not retrospectively validated. Review all files for confidential information before publishing. Keep checkpoint dates factual; 8, 15, 22, 29 and 30 November are scheduled dates, not evidence of completion.
+Existing logs report 25 tests, 576 single-job comparisons and 85 joint-oracle comparisons; PI explicitly did not rerun them. Historical evidence/source commits: `d012445f41b9bfdbb8cb3a6bc187e8a8b872c71c` and `e2b806e4ba49363ad2d39660da0f19839cfceb45`. New manifest records actual local commands, test count, source and output hashes, environment, timestamps, errors and negative examples. No claim of independent PI rerun or final acceptance. The unrestricted negative-charge example and exact 59 vs heuristic 66.5 case remain. Historical schedule dates are not retrospective completion claims. Formal theorem/assumption appendix, subsidy disposition, comparator exclusions, pilot freeze and scientific acceptance remain PI responsibilities.

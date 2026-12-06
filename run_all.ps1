@@ -1,8 +1,8 @@
 $ErrorActionPreference = "Stop"
 Push-Location $PSScriptRoot
 try {
-    python run_corrections.py
-    if ($LASTEXITCODE -ne 0) { throw "D1 verification failed. See evidence/run_manifest.json and logs." }
+    python d1_gate.py verify
+    if ($LASTEXITCODE -ne 0) { throw "D1 bounded verification failed; inspect evidence/d1_gate_v1/verification_manifest.json" }
 } finally {
     Pop-Location
 }
