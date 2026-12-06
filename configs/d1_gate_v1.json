@@ -1,0 +1,29 @@
+{
+  "version": "d1-gate-repair-v1.0.0",
+  "design_status": "PROPOSED; exact hazard shapes, scales, ages and comparator conventions await PI confirmation",
+  "N": 100, "K": 100, "primary_cells": 432, "final_replications_target": 500,
+  "hazard_shapes": ["constant", "decreasing", "increasing", "bathtub"],
+  "response_strengths": [0.15, 0.30, 0.45],
+  "initial_slacks": [2, 5, 10, 20],
+  "cost_ratios": [0.01, 0.05, 0.20],
+  "capacity_ratios": [0.05, 0.20, 0.50],
+  "initial_age": {"distribution": "discrete_uniform_iid", "min": 0, "max": 9},
+  "hazard_formulas": {
+    "constant": "0.20",
+    "decreasing": "0.05 + 0.35*exp(-0.12*a)",
+    "increasing": "0.05 + 0.35*(1-exp(-0.12*a))",
+    "bathtub": "0.05 + 0.35*(1-exp(-0.12*abs(a-10)))"
+  },
+  "response_formula": "p1(a) = p0(a) + (1-p0(a))*response_strength",
+  "pilot_replications": 50,
+  "pilot_factor_indices": [[0,0,0,0,0],[0,1,1,1,2],[0,2,2,2,1],[1,0,1,2,2],[1,1,2,0,1],[1,2,3,1,0],[2,0,2,1,1],[2,1,3,2,0],[2,2,0,0,2],[3,0,3,0,2],[3,1,0,1,1],[3,2,1,2,0]],
+  "seed_scheme": {"pilot_base": 100000000, "final_base": 200000000, "stride": 1000, "policy_offset": 1000000000},
+  "precision_proposal": {"cost_half_width": 1.0, "failure_rate_half_width": 0.01, "confidence": 0.95},
+  "stress_tests": {
+    "status": "PROPOSED separate design, NOT executable in v1",
+    "declining_response": "r(a)=r*exp(-0.12*a)",
+    "mixed_deadline": "iid discrete uniform over {2,5,10,20}",
+    "observation_error": "decision age max(0,a+E), E uniform over {-1,0,1}; outcomes use true age; proposal only"
+  },
+  "full_study_authorized": false
+}
