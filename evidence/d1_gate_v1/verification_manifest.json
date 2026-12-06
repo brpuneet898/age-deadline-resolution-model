@@ -1,0 +1,180 @@
+{
+  "version": "d1-gate-repair-v1.0.0",
+  "status": "PASS: bounded verification only; no pilot executed",
+  "started_utc": "2026-12-06T09:40:44.594999+00:00",
+  "git_commit": "3e26efeec19a209e77f40ea6327000481da618cd",
+  "source_sha256": {
+    "D1_GATE_CROSSWALK.md": "817450db311b6648cf77754d5dbaf6da36d27c431ea2cb3793ec19aee0ec0c5b",
+    "README.md": "ba0f6250ecf846a8c7ef8fc896469a8f4ef8faead138ad83b7b80d0dd50705ae",
+    "analysis.py": "a792d599dc13dd1b6d98127bdb95a2c2a84de78a8d97427ae0f8ddb373d016e7",
+    "approval.template.json": "51d99ffb67c8641ad0b7ebb426e5ced545010ff6a4bf8429958b46fe03fd4d0e",
+    "benchmark_capacity.py": "d122969a5c47386c0c96d22db1ef74722c8dd0a1448cec6b08a9c25124c5e9e5",
+    "capacity_dp.py": "751bf36908eb051422964166cff5c2801d80cbc651ece115e49df5b723fc25de",
+    "configs/d1_gate_v1.json": "486aefea347f542147d1862e1fcb9905de79c9242d25c97e30531f828322a7d6",
+    "configs/experiment.json": "c44a1cbb670c2dbb74fa658fa7bc6e9075f022eb88f7e697feb714b9d6278685",
+    "counterexample_search.py": "1cb53ebb8d92a2e8eddd4a2f20bdac557b8bc4d2bb165ec29442d22f000e3547",
+    "d1_gate.py": "77f25f79c31e74fca206be34aa1fec72284ccb043ab35bb7d136d9c27a393177",
+    "d1_gate_policies.py": "daa4e86633b9ce7eb0516e679ab6f6bb3efae81854bc269ee5782a15ad306994",
+    "experiment.py": "789d6b3c94c8e5f66f0526dd00c94641738a7c5047a7bd842b118419a205c1a3",
+    "figures.py": "db39c66806a405fb97446d4f5afcff16435426386abbc679de5f3a4c473aeb01",
+    "joint_oracle.py": "1039189990fc5863dfe6d24ac1f1f1b2706435f017bd53ad01862a0e6542a519",
+    "m0.py": "2f23e6fe1ec4b34068a46cb345fc45f98e8ef69941348843b0c6d4ca6c883c22",
+    "policies.py": "daa844a973197754884cfcb1c6154d0bef6c39536a2bdd9709210da7e15d44bd",
+    "run_all.ps1": "6f62023f77f4d0c01e7dee4964072d32e1c70259d555420510671c313d4f67d4",
+    "run_corrections.py": "ca0aec93f9e384d707bd0d9c7b9300cf5deb9b18ad3670bd37fbe7669ba14828",
+    "scenario_grid.py": "b787ce7c97c81943533268beb7304b843b824895562a169d99c12ab10aa79276",
+    "simulation.py": "9735bc9044a6b0ce7d01e0ab7384b1ed59b0094f0d75f2b0cdd861a82c7e6728",
+    "tests/test_capacity_dp.py": "47fc91061df947979dcf891123baf480c6644f37d500174b826bf9ca60407388",
+    "tests/test_corrections.py": "f3d0cbab5b9bb744f0c43f8e0c8740dae579e24bcb1902bea8de46b16d96d98b",
+    "tests/test_gate_repair.py": "ea0703479703a5d6245d544fa3b22bbebafba271cc49e251e235c48bed56560d",
+    "tests/test_m0.py": "5ec1556a8a4efccbb98e571885a5af6915d52c2a8b065f11d794bfa28dd7c608",
+    "tests/test_simulation.py": "8d6a2f063fe7801e2822a5213856cfe37da89b5cc9599714ac3a036eeed9da20",
+    "theory/proof_scope.md": "11491629c87515aa7b60d181c5213dbf9f2866d95060a3b5b417d75c6ce4c1e2",
+    "verify.py": "6c4eb9a63535e4ddb3bf7b9b1d7bf59915a324f516c6f24bcb7d69c3730a7064",
+    "verify_corrections.py": "8f52d82e12367af81b9f885ad8f41ff12bb3386e0ea7031b35a57b1db4181662"
+  },
+  "reviewed_evidence_commit": "d012445f41b9bfdbb8cb3a6bc187e8a8b872c71c",
+  "historical_source_commit": "e2b806e4ba49363ad2d39660da0f19839cfceb45",
+  "historical_evidence_status": "log-confirmed only by PI review; PI did not independently rerun",
+  "historical_sha256": {
+    "evidence/run_manifest.json": "f6360d53d82955f251e1cb56996329763e021f3b1afc5825d3d8eca24cbb19e0",
+    "evidence/tests.log": "f96151f722e4235aaf0e8784e043c90030c64673cf99dcbd0980e3f42347f67f",
+    "evidence/verification.json": "bcf6224e2b3504a4c23d7d2e0b04572a0d850953df0855e313dc967caf5bfabf",
+    "evidence/verification_stdout.log": "952763789ecd48dcd50a6c38d5c67e4c427117463a0b798babc86b210972e4a4",
+    "evidence/corrections_verification.json": "429558aa15a099e728e560e4d6906de2ec8f649751b386801988d2a712f5457c",
+    "evidence/corrections_stdout.log": "7937acb565ab2c3a5597845fe3f8750e14fb9dc839b8f90a698606b94642d51f",
+    "results/negative_charge_counterexample.json": "cee19fe4d737c4a83baefd8649fffa70572096a7ab5cbfbf689348b5f777fecd",
+    "results/capacity_benchmark.json": "6b9a5a310dce9c1ae34a8ad0f014e15c7c9699dc93ba60dea612dd4c3c34b2fa",
+    "results/capacity_benchmark_n2.json": "17ac72c66ee079b34c94e34634f66db6b49ba92c5bb64bd80b669995ac9ce5f1",
+    "results/capacity_benchmark_n4.json": "74098baf3a7589ab089be2ff9c2035c0cba65c2140fc11db2560499ba402b939",
+    "evidence/correction_index.md": "4246c9375082707665126e6c267609e5cfaf18b46f256360937b7ec64deb7176",
+    "theory/proof_scope.md": "11491629c87515aa7b60d181c5213dbf9f2866d95060a3b5b417d75c6ce4c1e2"
+  },
+  "historical_counts": {
+    "tests": 25,
+    "single_job": 576,
+    "joint": 85
+  },
+  "scope": "verification only; no new pilot or full study",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "commands": [
+    {
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\My Folder\\projects\\age-deadline-resolution-model\\tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-06T09:40:44.724989+00:00",
+      "ended_utc": "2026-12-06T09:40:45.960583+00:00",
+      "log": "tests.log"
+    },
+    {
+      "args": [
+        "C:\\My Folder\\projects\\age-deadline-resolution-model\\verify.py"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-06T09:40:45.962602+00:00",
+      "ended_utc": "2026-12-06T09:40:46.327217+00:00",
+      "log": "single_job.log"
+    },
+    {
+      "args": [
+        "C:\\My Folder\\projects\\age-deadline-resolution-model\\verify_corrections.py"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-06T09:40:46.328878+00:00",
+      "ended_utc": "2026-12-06T09:40:46.798831+00:00",
+      "log": "historical_joint.log"
+    }
+  ],
+  "run_directory": "evidence/d1_gate_v1/20261206T094044500646Z",
+  "tests": 35,
+  "single_job_comparisons": 576,
+  "single_job_max_error": 5.684341886080802e-14,
+  "joint_oracle_comparisons": 85,
+  "joint_max_error": 0.0,
+  "score_records": 1120,
+  "score_status_counts": {
+    "empty_strict_active_region_zero_endpoint": 2,
+    "strict_active_boundary_bracket": 1115,
+    "terminal_no_decision": 1,
+    "zero_gain": 1,
+    "zero_penalty": 1
+  },
+  "score_ulp_fallback_count": 1,
+  "max_bracket_width": 9.926215493007498e-10,
+  "max_abs_boundary_residual": 4.918376816931413e-10,
+  "priority_suboptimal_cases": 4,
+  "comparator_beats_priority_cases": 4,
+  "negative_example": {
+    "case": "two_job_urgent",
+    "N": 2,
+    "B": 1,
+    "jobs": [
+      {
+        "p0": [
+          0
+        ],
+        "p1": [
+          1
+        ],
+        "c": 8,
+        "K": 40,
+        "age": 0,
+        "slack": 1
+      },
+      {
+        "p0": [
+          0
+        ],
+        "p1": [
+          0.5
+        ],
+        "c": 1,
+        "K": 100,
+        "age": 0,
+        "slack": 2
+      }
+    ],
+    "exact": 59.0,
+    "independent_oracle": 59.0,
+    "absolute_error": 0.0,
+    "policy_costs": {
+      "critical_cost_heuristic": 66.5,
+      "passive_failure_probability": 59.0,
+      "passive_expected_failure_cost": 66.5,
+      "earliest_deadline": 59.0,
+      "oldest_dwell": 59.0,
+      "random_feasible": 59.0,
+      "fcfs_cohort_order": 59.0,
+      "myopic_one_period": 66.5,
+      "one_shot_then_passive": 66.5,
+      "optimal_continuation_advantage": 59.0,
+      "never_active": 140.0
+    },
+    "priority_gap": 7.5,
+    "comparators_beating_priority": [
+      "passive_failure_probability",
+      "earliest_deadline",
+      "oldest_dwell",
+      "random_feasible",
+      "fcfs_cohort_order",
+      "optimal_continuation_advantage"
+    ]
+  },
+  "ended_utc": "2026-12-06T09:40:48.401767+00:00",
+  "output_sha256": {
+    "evidence/d1_gate_v1/20261206T094044500646Z/evidence/corrections_verification.json": "429558aa15a099e728e560e4d6906de2ec8f649751b386801988d2a712f5457c",
+    "evidence/d1_gate_v1/20261206T094044500646Z/evidence/verification.json": "bcf6224e2b3504a4c23d7d2e0b04572a0d850953df0855e313dc967caf5bfabf",
+    "evidence/d1_gate_v1/20261206T094044500646Z/historical_joint.log": "078f6101694b1adb3a29b2ec9413e27da7f2606c0a096efd3adb9ecb262ea99e",
+    "evidence/d1_gate_v1/20261206T094044500646Z/joint_comparators.json": "b237c84fce1184cc54fb0a9d56d1a570b583b8a385fc9372877942ed7fdb4983",
+    "evidence/d1_gate_v1/20261206T094044500646Z/score_records.json": "b1ad2643fbe93a634fc4b3b9ecc07a3200d0e89d4554257349fd16f778e0113c",
+    "evidence/d1_gate_v1/20261206T094044500646Z/single_job.log": "c09f8ede688d46562b7e220b798684d212f64db4668e33f8a7ef940e6485ac98",
+    "evidence/d1_gate_v1/20261206T094044500646Z/tests.log": "7f5204be40c1d5926b4fc3c168fdda1ed604f4a0d94d221889a12ce2c251f72e"
+  }
+}
