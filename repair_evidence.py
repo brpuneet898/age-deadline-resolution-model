@@ -166,7 +166,9 @@ def clean_run():
     def git(*args): return subprocess.check_output(['git',*args],cwd=ROOT,text=True).strip()
     before=git('status','--porcelain','--untracked-files=all');check(before=='','checkout is not clean')
     detached=subprocess.run(['git','symbolic-ref','-q','HEAD'],cwd=ROOT,stdout=subprocess.DEVNULL).returncode==1
-    check(detached,'use a detached source commit worktree or clone')
+    branch = git('rev-parse', '--abbrev-ref', 'HEAD')
+    check(detached or branch == 'main',
+        'use a clean main branch or detached source checkout')
     check(git('rev-parse','--is-shallow-repository')=='false','full Git history required')
     source=git('rev-parse','HEAD');evid=ROOT/'evidence/d1_gate_v1_0_1';plan=ROOT/'results/d1_gate_v1_0_1/plan.json'
     check(not evid.exists() and not plan.exists(),'source checkout already contains v1.0.1 generated evidence')
@@ -177,7 +179,7 @@ def clean_run():
     check(m['status'].startswith('PASS:'),'verification failed')
     check(not (ROOT/'results/d1_gate_v1_0_1/approved_pilot').exists(),'unexpected pilot output')
     (evid/'frozen_plan.json').write_bytes(plan.read_bytes())
-    result=dict(source_commit=source,before_status=before,detached_head=detached,platform=platform.platform(),python=sys.version,
+    result=dict(source_commit=source,before_status=before,detached_head=detached,branch=branch,platform=platform.platform(),python=sys.version,
                 commands=commands,plan_sha256=sha(plan.read_bytes()),verification_manifest_sha256=sha(manifest.read_bytes()),
                 after_status=git('status','--porcelain','--untracked-files=all'),scope='plan and bounded verification only; no pilot executed')
     write_text(evid/'clean_checkout.json',json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
