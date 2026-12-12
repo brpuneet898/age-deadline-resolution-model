@@ -1,0 +1,5202 @@
+{
+  "cases": 576,
+  "case_records": [
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -105.8,
+      "enumeration": -105.8,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 36.2,
+      "enumeration": 36.2,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 44.2,
+      "enumeration": 44.2,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 49.2,
+      "enumeration": 49.2,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 68.0,
+      "enumeration": 68.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 68.0,
+      "enumeration": 68.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -196.0993025159102,
+      "enumeration": -196.09930251591018,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 8.664697484089817,
+      "enumeration": 8.664697484089817,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 20.20069748408982,
+      "enumeration": 20.20069748408982,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 27.41069748408982,
+      "enumeration": 27.41069748408982,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 47.812301737490685,
+      "enumeration": 47.812301737490685,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 47.812301737490685,
+      "enumeration": 47.812301737490685,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -237.08706836388873,
+      "enumeration": -237.08706836388873,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -3.6380779364811913,
+      "enumeration": -3.6380779364811904,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 9.513977862245996,
+      "enumeration": 9.513977862245996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 17.734012736450488,
+      "enumeration": 17.734012736450488,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 34.64352430494672,
+      "enumeration": 34.64352430494672,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 34.64352430494672,
+      "enumeration": 34.64352430494672,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -256.26811705965144,
+      "enumeration": -256.26811705965144,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -9.309278067854557,
+      "enumeration": -9.309278067854557,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 4.60389595985231,
+      "enumeration": 4.603895959852309,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 12.768661118721694,
+      "enumeration": 12.768661118721692,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 25.791231174551644,
+      "enumeration": 25.791231174551644,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 25.791231174551644,
+      "enumeration": 25.791231174551644,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -265.49473978811994,
+      "enumeration": -265.49473978811994,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -11.998368533332808,
+      "enumeration": -11.99836853333281,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 2.2831171711622416,
+      "enumeration": 2.283117171162241,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 9.465197009400347,
+      "enumeration": 9.465197009400349,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 19.677114698416535,
+      "enumeration": 19.67711469841654,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 19.677114698416535,
+      "enumeration": 19.67711469841654,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -270.0448922411945,
+      "enumeration": -270.0448922411945,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -13.306494603356956,
+      "enumeration": -13.306494603356956,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 1.1576404748310738,
+      "enumeration": 1.1576404748310736,
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 7.071538221771814,
+      "enumeration": 7.071538221771814,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 15.349476308092717,
+      "enumeration": 15.349476308092717,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 15.349476308092717,
+      "enumeration": 15.349476308092717,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -272.34006110412344,
+      "enumeration": -272.3400611041234,
+      "absolute_error": 5.684341886080802e-14
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -13.957813992025809,
+      "enumeration": -13.957813992025807,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.5989323241487072,
+      "enumeration": 0.5989323241487071,
+      "absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 5.377747464918664,
+      "enumeration": 5.377747464918665,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 12.217553681951483,
+      "enumeration": 12.21755368195148,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 0,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 12.217553681951483,
+      "enumeration": 12.21755368195148,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -104.2970645156339,
+      "enumeration": -104.2970645156339,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 37.7029354843661,
+      "enumeration": 37.7029354843661,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 45.7029354843661,
+      "enumeration": 45.7029354843661,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 50.7029354843661,
+      "enumeration": 50.7029354843661,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 70.3122084374863,
+      "enumeration": 70.3122084374863,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 70.3122084374863,
+      "enumeration": 70.3122084374863,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -197.0295664341374,
+      "enumeration": -197.0295664341374,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 9.868601953662463,
+      "enumeration": 9.868601953662466,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 21.52483679241175,
+      "enumeration": 21.524836792411755,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 28.80998356663006,
+      "enumeration": 28.80998356663006,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 50.946359271980484,
+      "enumeration": 50.94635927198049,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 50.946359271980484,
+      "enumeration": 50.94635927198049,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -240.42560420735612,
+      "enumeration": -240.42560420735612,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -2.9621675743315743,
+      "enumeration": -2.9621675743315734,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 10.416054207810655,
+      "enumeration": 10.416054207810655,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 18.77744282164955,
+      "enumeration": 18.777442821649547,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 37.92828113904654,
+      "enumeration": 37.92828113904654,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 37.92828113904654,
+      "enumeration": 37.92828113904654,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -261.3003162627148,
+      "enumeration": -261.3003162627148,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -9.046082654599115,
+      "enumeration": -9.046082654599113,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 5.165423464167967,
+      "enumeration": 5.165423464167967,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 13.919407366765219,
+      "enumeration": 13.91940736676522,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 28.936933380024318,
+      "enumeration": 28.93693338002432,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 28.936933380024318,
+      "enumeration": 28.93693338002432,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -271.59477882623185,
+      "enumeration": -271.59477882623185,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -12.005643898997636,
+      "enumeration": -12.005643898997636,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 2.6190960969028816,
+      "enumeration": 2.6190960969028816,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 10.399320914370316,
+      "enumeration": 10.399320914370318,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 22.572759276606938,
+      "enumeration": 22.572759276606938,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 22.572759276606938,
+      "enumeration": 22.572759276606938,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -276.78746856136524,
+      "enumeration": -276.78746856136524,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -13.479217176528977,
+      "enumeration": -13.479217176528975,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 1.3550505071237717,
+      "enumeration": 1.355050507123772,
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 7.908452154292153,
+      "enumeration": 7.908452154292154,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 17.96699070875218,
+      "enumeration": 17.96699070875218,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 17.96699070875218,
+      "enumeration": 17.96699070875218,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -279.46104217801144,
+      "enumeration": -279.46104217801144,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -14.228619073059424,
+      "enumeration": -14.228619073059422,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.7140526511632272,
+      "enumeration": 0.7140526511632275,
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 6.160523859675888,
+      "enumeration": 6.160523859675889,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 14.565880393459036,
+      "enumeration": 14.565880393459036,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 1,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 14.565880393459036,
+      "enumeration": 14.565880393459036,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -101.60913735019504,
+      "enumeration": -101.60913735019504,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 40.39086264980496,
+      "enumeration": 40.39086264980496,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 48.39086264980496,
+      "enumeration": 48.39086264980496,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 53.39086264980496,
+      "enumeration": 53.39086264980496,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 74.44748099969993,
+      "enumeration": 74.44748099969993,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 74.44748099969993,
+      "enumeration": 74.44748099969993,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -198.58879046755445,
+      "enumeration": -198.58879046755442,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 12.126234495168589,
+      "enumeration": 12.126234495168589,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 23.997503507152985,
+      "enumeration": 23.997503507152985,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 31.41704663964323,
+      "enumeration": 31.41704663964323,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 56.79882486900114,
+      "enumeration": 56.79882486900114,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 56.79882486900114,
+      "enumeration": 56.79882486900114,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -246.41476314645618,
+      "enumeration": -246.41476314645615,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -1.623283203575915,
+      "enumeration": -1.623283203575916,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 12.167786088980721,
+      "enumeration": 12.16778608898072,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 20.78720439682862,
+      "enumeration": 20.787204396828614,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 44.30691338727617,
+      "enumeration": 44.30691338727617,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 44.30691338727617,
+      "enumeration": 44.30691338727617,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -270.53894018534567,
+      "enumeration": -270.53894018534567,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -8.469203996112773,
+      "enumeration": -8.469203996112773,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 6.29528818356232,
+      "enumeration": 6.29528818356232,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 15.523095795859252,
+      "enumeration": 15.523095795859252,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 35.26648609537381,
+      "enumeration": 35.2664860953738,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 35.26648609537381,
+      "enumeration": 35.2664860953738,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -282.959817715942,
+      "enumeration": -282.959817715942,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -11.950772306050604,
+      "enumeration": -11.950772306050602,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 3.3173429283094746,
+      "enumeration": 3.3173429283094746,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 12.092176845822344,
+      "enumeration": 12.092176845822346,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 28.59062080510626,
+      "enumeration": 28.59062080510626,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 28.59062080510626,
+      "enumeration": 28.59062080510626,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -289.4755861845084,
+      "enumeration": -289.47558618450836,
+      "absolute_error": 5.684341886080802e-14
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -13.755913816417536,
+      "enumeration": -13.755913816417536,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 1.7775888522073007,
+      "enumeration": 1.7775888522073002,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 9.624816302029764,
+      "enumeration": 9.624816302029764,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 23.569543883188093,
+      "enumeration": 23.56954388318809,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 23.569543883188093,
+      "enumeration": 23.56954388318809,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -292.9523802827706,
+      "enumeration": -292.95238028277066,
+      "absolute_error": 5.684341886080802e-14
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -14.70853174454544,
+      "enumeration": -14.708531744545438,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.9671780322559812,
+      "enumeration": 0.967178032255981,
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 7.810936130756381,
+      "enumeration": 7.810936130756382,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 19.729356811534778,
+      "enumeration": 19.729356811534778,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 0,
+      "age": 3,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 19.729356811534778,
+      "enumeration": 19.729356811534778,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -150.0,
+      "enumeration": -150.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 1,
+      "k": -8.0,
+      "dp": -8.0,
+      "enumeration": -8.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 0.0,
+      "enumeration": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 5.0,
+      "enumeration": 5.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -150.0,
+      "enumeration": -150.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 2,
+      "k": -8.0,
+      "dp": -8.0,
+      "enumeration": -8.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 0.0,
+      "enumeration": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 5.0,
+      "enumeration": 5.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -200.0,
+      "enumeration": -200.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -8.0,
+      "enumeration": -8.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 0.0,
+      "enumeration": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 5.0,
+      "enumeration": 5.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -350.0,
+      "enumeration": -350.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -8.0,
+      "enumeration": -8.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 0.0,
+      "enumeration": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 5.0,
+      "enumeration": 5.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -500.0,
+      "enumeration": -500.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -8.0,
+      "enumeration": -8.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 0.0,
+      "enumeration": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 5.0,
+      "enumeration": 5.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -650.0,
+      "enumeration": -650.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -8.0,
+      "enumeration": -8.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 0.0,
+      "enumeration": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 5.0,
+      "enumeration": 5.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -800.0,
+      "enumeration": -800.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -8.0,
+      "enumeration": -8.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.0,
+      "enumeration": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 5.0,
+      "enumeration": 5.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 0,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -50.0,
+      "enumeration": -50.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 92.0,
+      "enumeration": 92.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -200.0,
+      "enumeration": -200.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 84.0,
+      "enumeration": 84.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -350.0,
+      "enumeration": -350.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 3,
+      "k": -8.0,
+      "dp": 76.0,
+      "enumeration": 76.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -500.0,
+      "enumeration": -500.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 4,
+      "k": -8.0,
+      "dp": 68.0,
+      "enumeration": 68.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -650.0,
+      "enumeration": -650.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 5,
+      "k": -8.0,
+      "dp": 60.0,
+      "enumeration": 60.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -800.0,
+      "enumeration": -800.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 6,
+      "k": -8.0,
+      "dp": 52.0,
+      "enumeration": 52.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -950.0,
+      "enumeration": -950.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 7,
+      "k": -8.0,
+      "dp": 44.0,
+      "enumeration": 44.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 1,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -50.0,
+      "enumeration": -50.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 92.0,
+      "enumeration": 92.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -200.0,
+      "enumeration": -200.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 84.0,
+      "enumeration": 84.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -350.0,
+      "enumeration": -350.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 3,
+      "k": -8.0,
+      "dp": 76.0,
+      "enumeration": 76.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -500.0,
+      "enumeration": -500.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 4,
+      "k": -8.0,
+      "dp": 68.0,
+      "enumeration": 68.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -650.0,
+      "enumeration": -650.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 5,
+      "k": -8.0,
+      "dp": 60.0,
+      "enumeration": 60.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -800.0,
+      "enumeration": -800.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 6,
+      "k": -8.0,
+      "dp": 52.0,
+      "enumeration": 52.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -950.0,
+      "enumeration": -950.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 7,
+      "k": -8.0,
+      "dp": 44.0,
+      "enumeration": 44.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 1,
+      "age": 3,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -130.0,
+      "enumeration": -130.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 11.999999999999996,
+      "enumeration": 11.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 19.999999999999996,
+      "enumeration": 19.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 24.999999999999996,
+      "enumeration": 24.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 50.0,
+      "enumeration": 50.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 90.0,
+      "enumeration": 90.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -176.0,
+      "enumeration": -176.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 2,
+      "k": -8.0,
+      "dp": -5.600000000000001,
+      "enumeration": -5.600000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 3.9999999999999982,
+      "enumeration": 3.9999999999999982,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 9.999999999999998,
+      "enumeration": 9.999999999999998,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 81.0,
+      "enumeration": 81.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -185.2,
+      "enumeration": -185.2,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -9.120000000000001,
+      "enumeration": -9.120000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 0.7999999999999995,
+      "enumeration": 0.7999999999999995,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 6.999999999999999,
+      "enumeration": 7.0,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 36.0,
+      "enumeration": 36.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 72.9,
+      "enumeration": 72.9,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -187.04,
+      "enumeration": -187.04,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -9.824,
+      "enumeration": -9.824,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 0.15999999999999986,
+      "enumeration": 0.15999999999999986,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 6.299999999999999,
+      "enumeration": 6.299999999999999,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 32.4,
+      "enumeration": 32.4,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 65.61000000000001,
+      "enumeration": 65.61000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -187.408,
+      "enumeration": -187.408,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -9.9648,
+      "enumeration": -9.9648,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 0.031999999999999966,
+      "enumeration": 0.031999999999999966,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 5.669999999999999,
+      "enumeration": 5.67,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 29.16,
+      "enumeration": 29.160000000000004,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 59.049000000000014,
+      "enumeration": 59.04900000000002,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -187.4816,
+      "enumeration": -187.4816,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -9.99296,
+      "enumeration": -9.992960000000002,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 0.006399999999999992,
+      "enumeration": 0.006399999999999992,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 5.102999999999999,
+      "enumeration": 5.103000000000001,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 26.244,
+      "enumeration": 26.244000000000007,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 53.144100000000016,
+      "enumeration": 53.144100000000016,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -187.49632,
+      "enumeration": -187.49632,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -9.998591999999999,
+      "enumeration": -9.998592000000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.001279999999999998,
+      "enumeration": 0.0012799999999999982,
+      "absolute_error": 2.168404344971009e-19
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 4.592699999999999,
+      "enumeration": 4.592700000000001,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 23.619600000000002,
+      "enumeration": 23.619600000000005,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 0,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 47.829690000000014,
+      "enumeration": 47.829690000000014,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -130.0,
+      "enumeration": -130.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 11.999999999999996,
+      "enumeration": 11.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 19.999999999999996,
+      "enumeration": 19.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 24.999999999999996,
+      "enumeration": 24.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 50.0,
+      "enumeration": 50.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 90.0,
+      "enumeration": 90.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -176.0,
+      "enumeration": -176.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 2,
+      "k": -8.0,
+      "dp": -5.600000000000001,
+      "enumeration": -5.600000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 3.9999999999999982,
+      "enumeration": 3.9999999999999982,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 9.999999999999998,
+      "enumeration": 9.999999999999998,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 81.0,
+      "enumeration": 81.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -185.2,
+      "enumeration": -185.2,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -9.120000000000001,
+      "enumeration": -9.120000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 0.7999999999999995,
+      "enumeration": 0.7999999999999995,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 6.999999999999999,
+      "enumeration": 7.0,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 36.0,
+      "enumeration": 36.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 72.9,
+      "enumeration": 72.9,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -187.04,
+      "enumeration": -187.04,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -9.824,
+      "enumeration": -9.824,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 0.15999999999999986,
+      "enumeration": 0.15999999999999986,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 6.299999999999999,
+      "enumeration": 6.299999999999999,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 32.4,
+      "enumeration": 32.4,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 65.61000000000001,
+      "enumeration": 65.61000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -187.408,
+      "enumeration": -187.408,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -9.9648,
+      "enumeration": -9.9648,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 0.031999999999999966,
+      "enumeration": 0.031999999999999966,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 5.669999999999999,
+      "enumeration": 5.67,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 29.16,
+      "enumeration": 29.160000000000004,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 59.049000000000014,
+      "enumeration": 59.04900000000002,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -187.4816,
+      "enumeration": -187.4816,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -9.99296,
+      "enumeration": -9.992960000000002,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 0.006399999999999992,
+      "enumeration": 0.006399999999999992,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 5.102999999999999,
+      "enumeration": 5.103000000000001,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 26.244,
+      "enumeration": 26.244000000000007,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 53.144100000000016,
+      "enumeration": 53.144100000000016,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -187.49632,
+      "enumeration": -187.49632,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -9.998591999999999,
+      "enumeration": -9.998592000000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.001279999999999998,
+      "enumeration": 0.0012799999999999982,
+      "absolute_error": 2.168404344971009e-19
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 4.592699999999999,
+      "enumeration": 4.592700000000001,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 23.619600000000002,
+      "enumeration": 23.619600000000005,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 1,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 47.829690000000014,
+      "enumeration": 47.829690000000014,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 100.0,
+      "enumeration": 100.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -130.0,
+      "enumeration": -130.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 11.999999999999996,
+      "enumeration": 11.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 19.999999999999996,
+      "enumeration": 19.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 24.999999999999996,
+      "enumeration": 24.999999999999996,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 50.0,
+      "enumeration": 50.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 90.0,
+      "enumeration": 90.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -176.0,
+      "enumeration": -176.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 2,
+      "k": -8.0,
+      "dp": -5.600000000000001,
+      "enumeration": -5.600000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 3.9999999999999982,
+      "enumeration": 3.9999999999999982,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 9.999999999999998,
+      "enumeration": 9.999999999999998,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 81.0,
+      "enumeration": 81.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -185.2,
+      "enumeration": -185.2,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -9.120000000000001,
+      "enumeration": -9.120000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 0.7999999999999995,
+      "enumeration": 0.7999999999999995,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 6.999999999999999,
+      "enumeration": 7.0,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 36.0,
+      "enumeration": 36.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 72.9,
+      "enumeration": 72.9,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -187.04,
+      "enumeration": -187.04,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -9.824,
+      "enumeration": -9.824,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 0.15999999999999986,
+      "enumeration": 0.15999999999999986,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 6.299999999999999,
+      "enumeration": 6.299999999999999,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 32.4,
+      "enumeration": 32.4,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 65.61000000000001,
+      "enumeration": 65.61000000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -187.408,
+      "enumeration": -187.408,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -9.9648,
+      "enumeration": -9.9648,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 0.031999999999999966,
+      "enumeration": 0.031999999999999966,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 5.669999999999999,
+      "enumeration": 5.67,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 29.16,
+      "enumeration": 29.160000000000004,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 59.049000000000014,
+      "enumeration": 59.04900000000002,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -187.4816,
+      "enumeration": -187.4816,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -9.99296,
+      "enumeration": -9.992960000000002,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 0.006399999999999992,
+      "enumeration": 0.006399999999999992,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 5.102999999999999,
+      "enumeration": 5.103000000000001,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 26.244,
+      "enumeration": 26.244000000000007,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 53.144100000000016,
+      "enumeration": 53.144100000000016,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -187.49632,
+      "enumeration": -187.49632,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -9.998591999999999,
+      "enumeration": -9.998592000000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.001279999999999998,
+      "enumeration": 0.0012799999999999982,
+      "absolute_error": 2.168404344971009e-19
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 4.592699999999999,
+      "enumeration": 4.592700000000001,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 23.619600000000002,
+      "enumeration": 23.619600000000005,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 2,
+      "age": 3,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 47.829690000000014,
+      "enumeration": 47.829690000000014,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -120.0,
+      "enumeration": -120.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 22.0,
+      "enumeration": 22.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 30.0,
+      "enumeration": 30.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 35.0,
+      "enumeration": 35.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 36.0,
+      "enumeration": 36.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 36.0,
+      "enumeration": 36.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -240.9,
+      "enumeration": -240.9,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 7.599999999999998,
+      "enumeration": 7.600000000000001,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 21.599999999999998,
+      "enumeration": 21.6,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 30.349999999999998,
+      "enumeration": 30.35,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 31.319999999999997,
+      "enumeration": 31.32,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 31.319999999999997,
+      "enumeration": 31.32,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -328.596,
+      "enumeration": -328.596,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -3.4160000000000013,
+      "enumeration": -3.4160000000000004,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 14.903999999999996,
+      "enumeration": 14.904,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 25.525799999999997,
+      "enumeration": 25.5258,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 26.3088,
+      "enumeration": 26.308799999999998,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 26.3088,
+      "enumeration": 26.308799999999998,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -389.55336,
+      "enumeration": -389.55336,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -11.46416,
+      "enumeration": -11.46416,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 9.83664,
+      "enumeration": 9.83664,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 20.652408,
+      "enumeration": 20.652407999999998,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 21.310128000000002,
+      "enumeration": 21.310128000000002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 21.310128000000002,
+      "enumeration": 21.310128000000002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -430.0803168,
+      "enumeration": -430.0803168,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -17.0710448,
+      "enumeration": -17.071044799999996,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 6.1970832,
+      "enumeration": 6.1970832,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 16.08914664,
+      "enumeration": 16.089146640000003,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 16.621899840000005,
+      "enumeration": 16.62189984,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 16.621899840000005,
+      "enumeration": 16.62189984,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -455.79821208,
+      "enumeration": -455.79821208,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -20.78929472,
+      "enumeration": -20.78929472,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 3.71824992,
+      "enumeration": 3.71824992,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 12.050877384000001,
+      "enumeration": 12.050877384,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 12.466424880000003,
+      "enumeration": 12.46642488,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 12.466424880000003,
+      "enumeration": 12.46642488,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -471.3404967456,
+      "enumeration": -471.3404967456,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -23.1317921696,
+      "enumeration": -23.1317921696,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 2.1194024544,
+      "enumeration": 2.1194024544000003,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 8.664165291600002,
+      "enumeration": 8.664165291600002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 8.975825913599998,
+      "enumeration": 8.9758259136,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 0,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 8.975825913599998,
+      "enumeration": 8.9758259136,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -121.2,
+      "enumeration": -121.2,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 20.799999999999997,
+      "enumeration": 20.799999999999997,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 28.799999999999997,
+      "enumeration": 28.799999999999997,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 33.8,
+      "enumeration": 33.8,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 34.8,
+      "enumeration": 34.8,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 34.8,
+      "enumeration": 34.8,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -238.128,
+      "enumeration": -238.128,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 6.111999999999998,
+      "enumeration": 6.112,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 19.871999999999996,
+      "enumeration": 19.872,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 28.361999999999995,
+      "enumeration": 28.361999999999995,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 29.232,
+      "enumeration": 29.232,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 29.232,
+      "enumeration": 29.232,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -319.40448,
+      "enumeration": -319.40448,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -4.618880000000001,
+      "enumeration": -4.618880000000001,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 13.11552,
+      "enumeration": 13.11552,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 22.94712,
+      "enumeration": 22.94712,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 23.677920000000004,
+      "enumeration": 23.67792,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 23.677920000000004,
+      "enumeration": 23.67792,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -373.4404224,
+      "enumeration": -373.4404224,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -12.094726399999999,
+      "enumeration": -12.0947264,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 8.2627776,
+      "enumeration": 8.262777600000001,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 17.876829599999997,
+      "enumeration": 17.8768296,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 18.468777600000003,
+      "enumeration": 18.468777600000003,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 18.468777600000003,
+      "enumeration": 18.468777600000003,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -407.73094944,
+      "enumeration": -407.73094943999996,
+      "absolute_error": 5.684341886080802e-14
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -17.05239296,
+      "enumeration": -17.052392960000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 4.95766656,
+      "enumeration": 4.95766656,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 13.38986376,
+      "enumeration": 13.38986376,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 13.851583200000004,
+      "enumeration": 13.851583200000002,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 13.851583200000004,
+      "enumeration": 13.851583200000002,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -428.4539956608,
+      "enumeration": -428.4539956608,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -20.1757228928,
+      "enumeration": -20.175722892800003,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 2.8258699392,
+      "enumeration": 2.8258699392000004,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 9.626850324000001,
+      "enumeration": 9.626850324000003,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 9.973139903999998,
+      "enumeration": 9.973139904000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 9.973139903999998,
+      "enumeration": 9.973139904000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -440.350908104832,
+      "enumeration": -440.350908104832,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -22.040797052671998,
+      "enumeration": -22.040797052672005,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 1.5259697671680001,
+      "enumeration": 1.5259697671680004,
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 6.63213803616,
+      "enumeration": 6.632138036160001,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 6.8814665337599985,
+      "enumeration": 6.88146653376,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 1,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 6.8814665337599985,
+      "enumeration": 6.88146653376,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 0,
+      "k": -150.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 0,
+      "k": -8.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 0,
+      "k": 0.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 0,
+      "k": 5.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 0,
+      "k": 30.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 0,
+      "k": 120.0,
+      "dp": 40.0,
+      "enumeration": 40.0,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 1,
+      "k": -150.0,
+      "dp": -123.6,
+      "enumeration": -123.6,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 1,
+      "k": -8.0,
+      "dp": 18.400000000000002,
+      "enumeration": 18.400000000000002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 1,
+      "k": 0.0,
+      "dp": 26.400000000000002,
+      "enumeration": 26.400000000000002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 1,
+      "k": 5.0,
+      "dp": 31.400000000000002,
+      "enumeration": 31.400000000000002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 1,
+      "k": 30.0,
+      "dp": 32.400000000000006,
+      "enumeration": 32.400000000000006,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 1,
+      "k": 120.0,
+      "dp": 32.400000000000006,
+      "enumeration": 32.400000000000006,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 2,
+      "k": -150.0,
+      "dp": -232.368,
+      "enumeration": -232.368,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 2,
+      "k": -8.0,
+      "dp": 3.3520000000000003,
+      "enumeration": 3.3520000000000003,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 2,
+      "k": 0.0,
+      "dp": 16.632,
+      "enumeration": 16.632,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 2,
+      "k": 5.0,
+      "dp": 24.462,
+      "enumeration": 24.462000000000003,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 2,
+      "k": 30.0,
+      "dp": 25.272000000000006,
+      "enumeration": 25.272000000000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 2,
+      "k": 120.0,
+      "dp": 25.272000000000006,
+      "enumeration": 25.272000000000002,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 3,
+      "k": -150.0,
+      "dp": -301.3908,
+      "enumeration": -301.3908,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 3,
+      "k": -8.0,
+      "dp": -6.6272,
+      "enumeration": -6.627200000000002,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 3,
+      "k": 0.0,
+      "dp": 9.9792,
+      "enumeration": 9.979199999999999,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 3,
+      "k": 5.0,
+      "dp": 18.322200000000002,
+      "enumeration": 18.322200000000002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 3,
+      "k": 30.0,
+      "dp": 18.954000000000004,
+      "enumeration": 18.954,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 3,
+      "k": 120.0,
+      "dp": 18.954000000000004,
+      "enumeration": 18.954,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 4,
+      "k": -150.0,
+      "dp": -343.103856,
+      "enumeration": -343.103856,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 4,
+      "k": -8.0,
+      "dp": -12.914095999999999,
+      "enumeration": -12.914096,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 4,
+      "k": 0.0,
+      "dp": 5.688144000000001,
+      "enumeration": 5.688144,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 4,
+      "k": 5.0,
+      "dp": 13.173030000000002,
+      "enumeration": 13.17303,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 4,
+      "k": 30.0,
+      "dp": 13.64688,
+      "enumeration": 13.64688,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 4,
+      "k": 120.0,
+      "dp": 13.64688,
+      "enumeration": 13.64688,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 5,
+      "k": -150.0,
+      "dp": -367.05094224000004,
+      "enumeration": -367.05094224000004,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 5,
+      "k": -8.0,
+      "dp": -16.66827104,
+      "enumeration": -16.668271040000004,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 5,
+      "k": 0.0,
+      "dp": 3.071597760000001,
+      "enumeration": 3.0715977600000004,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 5,
+      "k": 5.0,
+      "dp": 9.0751752,
+      "enumeration": 9.075175199999999,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 5,
+      "k": 30.0,
+      "dp": 9.416347199999999,
+      "enumeration": 9.416347199999999,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 5,
+      "k": 120.0,
+      "dp": 9.416347199999999,
+      "enumeration": 9.416347199999999,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 6,
+      "k": -150.0,
+      "dp": -380.07451674239996,
+      "enumeration": -380.0745167424,
+      "absolute_error": 5.684341886080802e-14
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 6,
+      "k": -8.0,
+      "dp": -18.787673494400003,
+      "enumeration": -18.787673494400003,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 6,
+      "k": 0.0,
+      "dp": 1.5665148576,
+      "enumeration": 1.5665148576000005,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 6,
+      "k": 5.0,
+      "dp": 5.979380471999999,
+      "enumeration": 5.979380471999999,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 6,
+      "k": 30.0,
+      "dp": 6.214789152,
+      "enumeration": 6.214789151999999,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 6,
+      "k": 120.0,
+      "dp": 6.214789152,
+      "enumeration": 6.214789151999999,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 7,
+      "k": -150.0,
+      "dp": -386.763535184352,
+      "enumeration": -386.763535184352,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 7,
+      "k": -8.0,
+      "dp": -19.915564191872,
+      "enumeration": -19.915564191872004,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 7,
+      "k": 0.0,
+      "dp": 0.7519271316480002,
+      "enumeration": 0.7519271316480002,
+      "absolute_error": 0.0
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 7,
+      "k": 5.0,
+      "dp": 3.75994743696,
+      "enumeration": 3.7599474369599992,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 7,
+      "k": 30.0,
+      "dp": 3.91531716576,
+      "enumeration": 3.9153171657599994,
+      "absolute_error": 4.440892098500626e-16
+    },
+    {
+      "model": 3,
+      "age": 3,
+      "slack": 7,
+      "k": 120.0,
+      "dp": 3.91531716576,
+      "enumeration": 3.9153171657599994,
+      "absolute_error": 4.440892098500626e-16
+    }
+  ],
+  "max_abs_dp_minus_enumeration": 5.684341886080802e-14,
+  "worst_case": {
+    "model": 0,
+    "age": 0,
+    "slack": 7,
+    "k": -150.0,
+    "dp": -272.34006110412344,
+    "enum": -272.3400611041234
+  },
+  "tolerance": 1e-10,
+  "pass": true,
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

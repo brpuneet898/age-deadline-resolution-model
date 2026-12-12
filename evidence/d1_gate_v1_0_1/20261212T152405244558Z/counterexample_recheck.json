@@ -1,0 +1,236 @@
+{
+  "prior_gate_counterexamples": [
+    {
+      "case": "two_job_urgent",
+      "previous_gap": 7.5,
+      "new_gap": 7.5,
+      "previous_comparators": [
+        "passive_failure_probability",
+        "earliest_deadline",
+        "oldest_dwell",
+        "random_feasible",
+        "fcfs_cohort_order",
+        "optimal_continuation_advantage"
+      ],
+      "new_comparators": [
+        "passive_failure_probability",
+        "earliest_deadline",
+        "oldest_dwell",
+        "random_feasible",
+        "fcfs_cohort_order",
+        "optimal_continuation_advantage"
+      ]
+    },
+    {
+      "case": "original_benchmark_N2",
+      "previous_gap": 1.3329948060000163,
+      "new_gap": 1.3329948060000163,
+      "previous_comparators": [
+        "passive_failure_probability",
+        "passive_expected_failure_cost",
+        "earliest_deadline",
+        "fcfs_cohort_order",
+        "optimal_continuation_advantage"
+      ],
+      "new_comparators": [
+        "passive_failure_probability",
+        "passive_expected_failure_cost",
+        "earliest_deadline",
+        "fcfs_cohort_order",
+        "optimal_continuation_advantage"
+      ]
+    },
+    {
+      "case": "original_benchmark_N3",
+      "previous_gap": 0.3843329195122749,
+      "new_gap": 0.3843329195122749,
+      "previous_comparators": [
+        "passive_failure_probability",
+        "passive_expected_failure_cost",
+        "earliest_deadline",
+        "fcfs_cohort_order",
+        "optimal_continuation_advantage"
+      ],
+      "new_comparators": [
+        "passive_failure_probability",
+        "passive_expected_failure_cost",
+        "earliest_deadline",
+        "fcfs_cohort_order",
+        "optimal_continuation_advantage"
+      ]
+    },
+    {
+      "case": "original_benchmark_N4",
+      "previous_gap": 0.17013137237077558,
+      "new_gap": 0.17013137237077558,
+      "previous_comparators": [
+        "passive_failure_probability",
+        "passive_expected_failure_cost",
+        "optimal_continuation_advantage"
+      ],
+      "new_comparators": [
+        "passive_failure_probability",
+        "passive_expected_failure_cost",
+        "optimal_continuation_advantage"
+      ]
+    }
+  ],
+  "prior_legacy_counterexamples": [
+    {
+      "case": "two_job_urgent",
+      "old_gap": 7.5,
+      "new_gap": 7.5
+    },
+    {
+      "case": "original_benchmark_N2",
+      "old_gap": 1.3329948060000163,
+      "new_gap": 1.3329948060000163
+    },
+    {
+      "case": "original_benchmark_N3",
+      "old_gap": 0.3843329195122749,
+      "new_gap": 0.3843329195122749
+    },
+    {
+      "case": "original_benchmark_N4",
+      "old_gap": 0.17013137237077558,
+      "new_gap": 0.17013137237077558
+    }
+  ],
+  "unrestricted_negative_charge": [
+    {
+      "k": -150.0,
+      "lam": -158.0,
+      "V_1_2": -200.0,
+      "Q_passive": -200.0,
+      "Q_active": -150.0,
+      "V_0_3": -200.0,
+      "action": 0,
+      "analytic_cont": -200.0,
+      "enumeration": -200.0
+    },
+    {
+      "k": -100.0,
+      "lam": -108.0,
+      "V_1_2": -100.0,
+      "Q_passive": -100.0,
+      "Q_active": -100.0,
+      "V_0_3": -100.0,
+      "action": 0,
+      "analytic_cont": -100.0,
+      "enumeration": -100.0
+    },
+    {
+      "k": -50.0,
+      "lam": -58.0,
+      "V_1_2": 0.0,
+      "Q_passive": 0.0,
+      "Q_active": -50.0,
+      "V_0_3": -50.0,
+      "action": 1,
+      "analytic_cont": 0.0,
+      "enumeration": -50.0
+    },
+    {
+      "k": 0.0,
+      "lam": -8.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 0.0,
+      "V_0_3": 0.0,
+      "action": 1,
+      "analytic_cont": 100,
+      "enumeration": 0.0
+    },
+    {
+      "k": 99.0,
+      "lam": 91.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 99.0,
+      "V_0_3": 99.0,
+      "action": 1,
+      "analytic_cont": 100,
+      "enumeration": 99.0
+    },
+    {
+      "k": 100.0,
+      "lam": 92.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 100.0,
+      "V_0_3": 100.0,
+      "action": 0,
+      "analytic_cont": 100,
+      "enumeration": 100.0
+    },
+    {
+      "k": 150.0,
+      "lam": 142.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 150.0,
+      "V_0_3": 100.0,
+      "action": 0,
+      "analytic_cont": 100,
+      "enumeration": 100.0
+    }
+  ],
+  "lost_counterexamples": [],
+  "urgent_example": {
+    "case": "two_job_urgent",
+    "N": 2,
+    "B": 1,
+    "jobs": [
+      {
+        "p0": [
+          0
+        ],
+        "p1": [
+          1
+        ],
+        "c": 8,
+        "K": 40,
+        "age": 0,
+        "slack": 1
+      },
+      {
+        "p0": [
+          0
+        ],
+        "p1": [
+          0.5
+        ],
+        "c": 1,
+        "K": 100,
+        "age": 0,
+        "slack": 2
+      }
+    ],
+    "exact": 59.0,
+    "independent_oracle": 59.0,
+    "absolute_error": 0.0,
+    "policy_costs": {
+      "critical_cost_heuristic": 66.5,
+      "passive_failure_probability": 59.0,
+      "passive_expected_failure_cost": 66.5,
+      "earliest_deadline": 59.0,
+      "oldest_dwell": 59.0,
+      "random_feasible": 59.0,
+      "fcfs_cohort_order": 59.0,
+      "myopic_one_period": 66.5,
+      "one_shot_then_passive": 66.5,
+      "optimal_continuation_advantage": 59.0,
+      "never_active": 140.0
+    },
+    "priority_gap": 7.5,
+    "comparators_beating_priority": [
+      "passive_failure_probability",
+      "earliest_deadline",
+      "oldest_dwell",
+      "random_feasible",
+      "fcfs_cohort_order",
+      "optimal_continuation_advantage"
+    ]
+  }
+}

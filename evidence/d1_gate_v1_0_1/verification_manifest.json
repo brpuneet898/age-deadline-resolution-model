@@ -1,0 +1,195 @@
+{
+  "version": "d1-gate-repair-v1.0.1",
+  "status": "PASS: bounded verification only; no pilot executed",
+  "started_utc": "2026-12-12T15:24:07.775735+00:00",
+  "git_commit": "1468de73e57aef05f26165edc2ae7a923e1b1e1e",
+  "source_sha256": {
+    ".gitattributes": "fa5dca5109526c32db7ecc2b0a9438103921f502443cb1c65f76778f70650a0f",
+    "D1_GATE_CROSSWALK.md": "817450db311b6648cf77754d5dbaf6da36d27c431ea2cb3793ec19aee0ec0c5b",
+    "D1_REPAIR_V1_0_1.md": "273943cce37bc0cbbfa473c6ee9e4c78e98fadba890638fc712fd429a9f58d81",
+    "README.md": "0e7a43ac1c0485d9a4b9e8941d71301d3e00c395799105ab96491d5eed60ebca",
+    "analysis.py": "a792d599dc13dd1b6d98127bdb95a2c2a84de78a8d97427ae0f8ddb373d016e7",
+    "approval.template.json": "51d99ffb67c8641ad0b7ebb426e5ced545010ff6a4bf8429958b46fe03fd4d0e",
+    "benchmark_capacity.py": "d122969a5c47386c0c96d22db1ef74722c8dd0a1448cec6b08a9c25124c5e9e5",
+    "capacity_dp.py": "751bf36908eb051422964166cff5c2801d80cbc651ece115e49df5b723fc25de",
+    "certified_bellman.py": "8ffd71462b836018271c887ff2131bf11936eb2f3299391b705bdad221732bd1",
+    "configs/d1_gate_v1.json": "6bf3705d2ae1c3ef436a20acdd3cb42c6b040053020de72a9f0ba20fe3095fa5",
+    "configs/experiment.json": "c44a1cbb670c2dbb74fa658fa7bc6e9075f022eb88f7e697feb714b9d6278685",
+    "counterexample_search.py": "1cb53ebb8d92a2e8eddd4a2f20bdac557b8bc4d2bb165ec29442d22f000e3547",
+    "d1_gate.py": "00262b2e1ecce9599e5c4e310302dc39dc8483d37207639e494041181f087f4a",
+    "d1_gate_policies.py": "93ec87d9b84a7e946ea48e9d4acbb2fd950c9656cc5c68250b29faa58e66e91a",
+    "experiment.py": "789d6b3c94c8e5f66f0526dd00c94641738a7c5047a7bd842b118419a205c1a3",
+    "figures.py": "db39c66806a405fb97446d4f5afcff16435426386abbc679de5f3a4c473aeb01",
+    "joint_oracle.py": "1039189990fc5863dfe6d24ac1f1f1b2706435f017bd53ad01862a0e6542a519",
+    "m0.py": "0504a628c7a10202bda01e30515a4f39d97b7ad3d404d0f82c2fd4fe6de1e490",
+    "policies.py": "7f35a43cfb4c975fbfb33ba94c5040293cb63105f597c6d4a8348036e2ef0eda",
+    "repair_evidence.py": "243ffebdfd4d77468e8acda9277a8299a993cfb9bc9701e11a65cfb19a4268a2",
+    "run_all.ps1": "6f62023f77f4d0c01e7dee4964072d32e1c70259d555420510671c313d4f67d4",
+    "run_corrections.py": "ca0aec93f9e384d707bd0d9c7b9300cf5deb9b18ad3670bd37fbe7669ba14828",
+    "scenario_grid.py": "b787ce7c97c81943533268beb7304b843b824895562a169d99c12ab10aa79276",
+    "simulation.py": "9735bc9044a6b0ce7d01e0ab7384b1ed59b0094f0d75f2b0cdd861a82c7e6728",
+    "tests/test_capacity_dp.py": "47fc91061df947979dcf891123baf480c6644f37d500174b826bf9ca60407388",
+    "tests/test_certified_repair.py": "66d6f5ba783b900303d76dbfe3f85bf30703590584e5a330febe416d06febc18",
+    "tests/test_corrections.py": "f3d0cbab5b9bb744f0c43f8e0c8740dae579e24bcb1902bea8de46b16d96d98b",
+    "tests/test_gate_repair.py": "ea0703479703a5d6245d544fa3b22bbebafba271cc49e251e235c48bed56560d",
+    "tests/test_m0.py": "5ec1556a8a4efccbb98e571885a5af6915d52c2a8b065f11d794bfa28dd7c608",
+    "tests/test_simulation.py": "8d6a2f063fe7801e2822a5213856cfe37da89b5cc9599714ac3a036eeed9da20",
+    "theory/proof_scope.md": "11491629c87515aa7b60d181c5213dbf9f2866d95060a3b5b417d75c6ce4c1e2",
+    "verify.py": "3a4d3c2ca09b97ead4ebbf0cb9901e15d598cc0656d0c17eb1299f4c72dfd1ea",
+    "verify_corrections.py": "762610015b273146efd946206296b40fccdb068b04ea9ef6d66993d3b6abf699"
+  },
+  "reviewed_evidence_commit": "d012445f41b9bfdbb8cb3a6bc187e8a8b872c71c",
+  "historical_source_commit": "e2b806e4ba49363ad2d39660da0f19839cfceb45",
+  "historical_evidence_status": "log-confirmed only by PI review; PI did not independently rerun",
+  "historical_sha256": {
+    "evidence/run_manifest.json": "f6360d53d82955f251e1cb56996329763e021f3b1afc5825d3d8eca24cbb19e0",
+    "evidence/tests.log": "f96151f722e4235aaf0e8784e043c90030c64673cf99dcbd0980e3f42347f67f",
+    "evidence/verification.json": "bcf6224e2b3504a4c23d7d2e0b04572a0d850953df0855e313dc967caf5bfabf",
+    "evidence/verification_stdout.log": "952763789ecd48dcd50a6c38d5c67e4c427117463a0b798babc86b210972e4a4",
+    "evidence/corrections_verification.json": "429558aa15a099e728e560e4d6906de2ec8f649751b386801988d2a712f5457c",
+    "evidence/corrections_stdout.log": "7937acb565ab2c3a5597845fe3f8750e14fb9dc839b8f90a698606b94642d51f",
+    "results/negative_charge_counterexample.json": "cee19fe4d737c4a83baefd8649fffa70572096a7ab5cbfbf689348b5f777fecd",
+    "results/capacity_benchmark.json": "6b9a5a310dce9c1ae34a8ad0f014e15c7c9699dc93ba60dea612dd4c3c34b2fa",
+    "results/capacity_benchmark_n2.json": "17ac72c66ee079b34c94e34634f66db6b49ba92c5bb64bd80b669995ac9ce5f1",
+    "results/capacity_benchmark_n4.json": "74098baf3a7589ab089be2ff9c2035c0cba65c2140fc11db2560499ba402b939",
+    "evidence/correction_index.md": "4246c9375082707665126e6c267609e5cfaf18b46f256360937b7ec64deb7176",
+    "theory/proof_scope.md": "11491629c87515aa7b60d181c5213dbf9f2866d95060a3b5b417d75c6ce4c1e2"
+  },
+  "historical_counts": {
+    "tests": 25,
+    "single_job": 576,
+    "joint": 85
+  },
+  "scope": "verification only; no new pilot or full study",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "commands": [
+    {
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\My Folder\\projects\\age-deadline-resolution-model\\tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-12T15:24:09.190908+00:00",
+      "ended_utc": "2026-12-12T15:24:26.724592+00:00",
+      "log": "tests.log"
+    },
+    {
+      "args": [
+        "C:\\My Folder\\projects\\age-deadline-resolution-model\\verify.py"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-12T15:24:26.765114+00:00",
+      "ended_utc": "2026-12-12T15:24:31.258762+00:00",
+      "log": "single_job.log"
+    },
+    {
+      "args": [
+        "C:\\My Folder\\projects\\age-deadline-resolution-model\\verify_corrections.py"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-12T15:24:31.265061+00:00",
+      "ended_utc": "2026-12-12T15:24:38.173078+00:00",
+      "log": "historical_joint.log"
+    }
+  ],
+  "run_directory": "evidence/d1_gate_v1_0_1/20261212T152405244558Z",
+  "tests": 43,
+  "single_job_comparisons": 576,
+  "single_job_max_error": 5.684341886080802e-14,
+  "joint_oracle_comparisons": 85,
+  "joint_max_error": 0.0,
+  "score_records": 1120,
+  "exact_endpoint_checks": 2238,
+  "exact_base_checks": 1120,
+  "historical_recomputed_false_passive_uppers": 24,
+  "historical_reported_false_passive_uppers": 24,
+  "historical_count_matches": true,
+  "historical_unreconciled_hashes": 0,
+  "text_byte_convention": "UTF-8 LF no BOM; source hashes canonical, new output hashes raw",
+  "score_status_counts": {
+    "empty_strict_active_region_zero_endpoint": 2,
+    "strict_active_boundary_bracket": 1115,
+    "terminal_no_decision": 1,
+    "zero_gain": 1,
+    "zero_penalty": 1
+  },
+  "score_ulp_fallback_count": 0,
+  "max_bracket_width": 9.926215493007498e-10,
+  "max_abs_boundary_residual": 4.918376816931413e-10,
+  "priority_suboptimal_cases": 4,
+  "comparator_beats_priority_cases": 4,
+  "negative_example": {
+    "case": "two_job_urgent",
+    "N": 2,
+    "B": 1,
+    "jobs": [
+      {
+        "p0": [
+          0
+        ],
+        "p1": [
+          1
+        ],
+        "c": 8,
+        "K": 40,
+        "age": 0,
+        "slack": 1
+      },
+      {
+        "p0": [
+          0
+        ],
+        "p1": [
+          0.5
+        ],
+        "c": 1,
+        "K": 100,
+        "age": 0,
+        "slack": 2
+      }
+    ],
+    "exact": 59.0,
+    "independent_oracle": 59.0,
+    "absolute_error": 0.0,
+    "policy_costs": {
+      "critical_cost_heuristic": 66.5,
+      "passive_failure_probability": 59.0,
+      "passive_expected_failure_cost": 66.5,
+      "earliest_deadline": 59.0,
+      "oldest_dwell": 59.0,
+      "random_feasible": 59.0,
+      "fcfs_cohort_order": 59.0,
+      "myopic_one_period": 66.5,
+      "one_shot_then_passive": 66.5,
+      "optimal_continuation_advantage": 59.0,
+      "never_active": 140.0
+    },
+    "priority_gap": 7.5,
+    "comparators_beating_priority": [
+      "passive_failure_probability",
+      "earliest_deadline",
+      "oldest_dwell",
+      "random_feasible",
+      "fcfs_cohort_order",
+      "optimal_continuation_advantage"
+    ]
+  },
+  "ended_utc": "2026-12-12T15:25:32.048017+00:00",
+  "output_sha256": {
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/counterexample_recheck.json": "e7d75980c92207a48630f4e444291be48f3e7a49de182a0692ec44232c37e65b",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/endpoint_recheck.json": "84fb849f10a783ea74dfc4373a1a4908d6182fe7b4c42caa2580181c544b79e6",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/evidence/corrections_verification.json": "46441676494b27973f7f08eec42153555df0d41bf9df3e87c154d2fc11343c3d",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/evidence/verification.json": "a6e3b612213ca84d290fc9524870de59b3bb91ebe320b0c226d3bac2fc505a7e",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/historical_byte_reconciliation.json": "5b29046ab101ebc5f7a6b11ab103f9fb6646f2a2f31aafdc3de1551e72e99847",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/historical_joint.log": "d7f9f6baff05863e61ff5f2ce7489ff93026a7c5999f652c0350aaa456a920ac",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/joint_comparators.json": "c706aa3882c4e03a46ebe029a566c3134efb59c9b4dc0e10ccc8355b9567957b",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/score_records.json": "4a7e65d1555f8272e2414eee052d6ad5a4c1b7d8d146096f1740b107aef63c58",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/single_job.log": "0b28aee93a101a84fe7400f06ac47a5203ac77b32253d50457245e3151d3c320",
+    "evidence/d1_gate_v1_0_1/20261212T152405244558Z/tests.log": "cfa75a4a022bd53a7beb1a8e6a137019564c7d3b78b735fca7cd402805e63d35"
+  }
+}

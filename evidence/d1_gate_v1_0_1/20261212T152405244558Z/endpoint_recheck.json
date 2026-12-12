@@ -1,0 +1,7073 @@
+{
+  "records": 1120,
+  "strict_brackets": 1115,
+  "exact_endpoint_checks": 2238,
+  "exact_base_checks": 1120,
+  "new_endpoint_failures": 0,
+  "max_exact_width": 9.926215493007498e-10,
+  "recorded_certificate_fallbacks": 106,
+  "historical_reported_false_passive_uppers": 24,
+  "historical_recomputed_false_passive_uppers": 24,
+  "historical_count_matches": true,
+  "historical_invalid_endpoints": [
+    {
+      "case": "pilot_design_cell_126",
+      "age": 5,
+      "slack": 1,
+      "old_lower": 11.36873890984461,
+      "old_upper": 11.368738910506359,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/1125899906842624",
+      "new_lower": 11.368738910095999,
+      "new_upper": 11.368738910823595,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 8,
+      "slack": 1,
+      "old_lower": 12.239812347918207,
+      "old_upper": 12.239812348630657,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/4503599627370496",
+      "new_lower": 12.23981234797975,
+      "new_upper": 12.239812348707346,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 12,
+      "slack": 1,
+      "old_lower": 13.006129266161802,
+      "old_upper": 13.006129266918858,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "3/4503599627370496",
+      "new_lower": 13.006129266432254,
+      "new_upper": 13.00612926715985,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 13,
+      "slack": 1,
+      "old_lower": 13.146785625430741,
+      "old_upper": 13.146785626195983,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "29/18014398509481984",
+      "new_lower": 13.14678562557674,
+      "new_upper": 13.146785626304336,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 1,
+      "old_lower": 24.934246980002456,
+      "old_upper": 24.93424698072814,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "7/4503599627370496",
+      "new_lower": 24.934246980410535,
+      "new_upper": 24.93424698113813,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 1,
+      "old_lower": 26.01225853308066,
+      "old_upper": 26.012258533837716,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "3/2251799813685248",
+      "new_lower": 26.012258533592103,
+      "new_upper": 26.0122585343197,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 13,
+      "slack": 1,
+      "old_lower": 26.29357125162673,
+      "old_upper": 26.293571252391974,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "5/18014398509481984",
+      "new_lower": 26.293571251881076,
+      "new_upper": 26.293571252608672,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 14,
+      "slack": 1,
+      "old_lower": 26.543073250813684,
+      "old_upper": 26.54307325158619,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "37/9007199254740992",
+      "new_lower": 26.54307325137779,
+      "new_upper": 26.543073252105387,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 15,
+      "slack": 1,
+      "old_lower": 26.76436167289439,
+      "old_upper": 26.76436167367333,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "25/9007199254740992",
+      "new_lower": 26.76436167312204,
+      "new_upper": 26.764361673849635,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 16,
+      "slack": 1,
+      "old_lower": 26.960626896846662,
+      "old_upper": 26.96062689763132,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "57/18014398509481984",
+      "new_lower": 26.96062689719838,
+      "new_upper": 26.960626897925977,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 24,
+      "slack": 1,
+      "old_lower": 41.86587748475316,
+      "old_upper": 41.86587748536239,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "33/9007199254740992",
+      "new_lower": 41.86587748481543,
+      "new_upper": 41.865877485543024,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 1,
+      "old_lower": 10.782876509008284,
+      "old_upper": 10.78287650963593,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/2251799813685248",
+      "new_lower": 10.78287650962011,
+      "new_upper": 10.782876510347705,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 17,
+      "slack": 1,
+      "old_lower": 9.682650731548131,
+      "old_upper": 9.682650732111735,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "3/4503599627370496",
+      "new_lower": 9.68265073170187,
+      "new_upper": 9.682650732429465,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 1,
+      "old_lower": 18.95253850898724,
+      "old_upper": 18.95253850953883,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/2251799813685248",
+      "new_lower": 18.952538508892758,
+      "new_upper": 18.952538509620354,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 1,
+      "old_lower": 18.84482587032164,
+      "old_upper": 18.844825870870096,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/2251799813685248",
+      "new_lower": 18.84482587047387,
+      "new_upper": 18.844825871201465,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 24,
+      "slack": 1,
+      "old_lower": 18.589415009217376,
+      "old_upper": 18.589415009758397,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/4503599627370496",
+      "new_lower": 18.589415009046206,
+      "new_upper": 18.589415009773802,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 25,
+      "slack": 1,
+      "old_lower": 18.522764217323484,
+      "old_upper": 18.52276421786257,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/4503599627370496",
+      "new_lower": 18.522764217777876,
+      "new_upper": 18.522764218505472,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 28,
+      "slack": 1,
+      "old_lower": 18.36472021838528,
+      "old_upper": 18.36472021891976,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/2251799813685248",
+      "new_lower": 18.364720218232833,
+      "new_upper": 18.36472021896043,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 1,
+      "old_lower": 10.782876509008284,
+      "old_upper": 10.78287650963593,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/2251799813685248",
+      "new_lower": 10.78287650962011,
+      "new_upper": 10.782876510347705,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 27,
+      "slack": 1,
+      "old_lower": 9.682650731548131,
+      "old_upper": 9.682650732111735,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "3/4503599627370496",
+      "new_lower": 9.68265073170187,
+      "new_upper": 9.682650732429465,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 1,
+      "slack": 1,
+      "old_lower": 21.565753018644216,
+      "old_upper": 21.56575301927186,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/1125899906842624",
+      "new_lower": 21.56575301924022,
+      "new_upper": 21.565753019967815,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 2,
+      "slack": 1,
+      "old_lower": 22.020375302097797,
+      "old_upper": 22.020375302738675,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "7/4503599627370496",
+      "new_lower": 22.02037530223606,
+      "new_upper": 22.020375302963657,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 3,
+      "slack": 1,
+      "old_lower": 22.532960495349542,
+      "old_upper": 22.532960496005337,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "3/2251799813685248",
+      "new_lower": 22.532960495300358,
+      "new_upper": 22.532960496027954,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 7,
+      "slack": 1,
+      "old_lower": 25.325601423008752,
+      "old_upper": 25.325601423745823,
+      "old_lower_sign": 1,
+      "old_upper_sign": 1,
+      "old_upper_exact": "1/562949953421312",
+      "new_lower": 25.32560142353759,
+      "new_upper": 25.325601424265187,
+      "new_lower_sign": 1,
+      "new_upper_sign": -1
+    }
+  ],
+  "historical_limit": "v1.0.0 did not record evaluated hazard hex; replay uses current evaluated binary64 hazards; 24 identities may differ by libm. Independent reviewer original IDs required for exact identity reconciliation.",
+  "base_signs": [
+    {
+      "case": "pilot_design_cell_1",
+      "age": 0,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 1,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 1,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 2,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 2,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 3,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 3,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 4,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 4,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 5,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 5,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 6,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 6,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 7,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 7,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 8,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_1",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 0,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 1,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 1,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 2,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 2,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 2,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 3,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 3,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 3,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 3,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 4,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 4,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 4,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 4,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 4,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 5,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 5,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 5,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 5,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 5,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 6,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 6,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 6,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 6,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 6,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 7,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 7,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 7,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 7,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 7,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 8,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 8,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 8,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 8,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 9,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 9,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 9,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 10,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 10,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 10,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 11,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 11,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 11,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 12,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 12,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_51",
+      "age": 13,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 0,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 1,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 1,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 2,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 2,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 2,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 3,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 3,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 3,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 3,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 4,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 4,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 4,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 4,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 4,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 5,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 5,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 5,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 5,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 5,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 5,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 6,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 6,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 6,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 6,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 6,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 6,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 6,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 7,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 8,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 9,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 10,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 11,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 12,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 12,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 12,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 12,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 12,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 12,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 12,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 13,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 13,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 13,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 13,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 13,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 13,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 14,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 14,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 14,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 14,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 14,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 15,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 15,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 15,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 15,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 16,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 16,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 16,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 17,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 17,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_98",
+      "age": 18,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 0,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 1,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 1,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 2,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 2,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 2,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 3,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 3,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 3,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 3,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 4,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 4,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 4,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 4,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 4,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 5,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 5,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 5,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 5,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 5,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 6,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 6,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 6,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 6,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 6,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 7,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 7,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 7,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 7,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 7,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 8,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 8,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 8,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 8,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 8,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 9,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 9,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 9,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 9,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 9,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 10,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 10,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 10,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 10,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 11,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 11,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 11,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 12,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 12,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_126",
+      "age": 13,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 0,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 1,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 1,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 2,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 2,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 2,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 3,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 3,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 3,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 3,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 4,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 4,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 4,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 4,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 4,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 5,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 5,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 5,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 5,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 5,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 5,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 6,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 6,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 6,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 6,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 6,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 6,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 6,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 7,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 9,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 8,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 9,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 9,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 10,
+      "slack": 9,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 11,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 12,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 13,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 13,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 13,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 13,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 13,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 13,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 14,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 14,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 14,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 14,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 14,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 15,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 15,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 15,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 15,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 16,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 16,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 16,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 17,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 17,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_164",
+      "age": 18,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 0,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 1,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 1,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 2,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 2,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 2,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 3,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 3,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 3,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 3,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 4,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 4,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 4,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 4,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 4,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 5,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 5,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 5,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 5,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 5,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 5,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 6,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 6,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 6,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 6,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 6,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 6,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 6,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 7,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 8,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 9,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 10,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 11,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 12,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 13,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 14,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 15,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 16,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 17,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 18,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 19,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 20,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 21,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 22,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 22,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 22,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 22,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 22,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 22,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 22,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 23,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 23,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 23,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 23,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 23,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 23,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 24,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 24,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 24,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 24,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 24,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 25,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 25,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 25,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 25,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 26,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 26,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 26,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 27,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 27,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_211",
+      "age": 28,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 0,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 1,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 1,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 2,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 2,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 2,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 3,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 3,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 3,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 3,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 4,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 4,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 4,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 4,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 4,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 5,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 5,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 5,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 5,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 5,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 5,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 6,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 6,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 6,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 6,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 6,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 6,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 6,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 7,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 8,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 9,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 10,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 11,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 12,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 12,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 12,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 12,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 12,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 12,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 12,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 13,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 13,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 13,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 13,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 13,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 13,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 14,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 14,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 14,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 14,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 14,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 15,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 15,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 15,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 15,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 16,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 16,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 16,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 17,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 17,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_239",
+      "age": 18,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 0,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 1,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 1,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 2,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 2,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 2,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 3,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 3,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 3,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 3,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 4,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 4,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 4,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 4,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 4,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 5,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 5,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 5,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 5,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 5,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 5,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 6,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 6,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 6,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 6,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 6,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 6,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 6,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 7,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 8,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 9,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 10,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 11,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 12,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 13,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 14,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 15,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 16,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 17,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 18,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 19,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 20,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 21,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 22,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 22,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 22,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 22,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 22,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 22,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 22,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 23,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 23,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 23,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 23,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 23,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 23,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 24,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 24,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 24,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 24,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 24,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 25,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 25,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 25,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 25,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 26,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 26,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 26,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 27,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 27,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_286",
+      "age": 28,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 0,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 1,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 1,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 2,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 2,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 3,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 3,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 4,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 4,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 5,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 5,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 6,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 6,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 7,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 7,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 8,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_291",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 0,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 1,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 1,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 2,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 2,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 2,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 3,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 3,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 3,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 3,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 4,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 4,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 4,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 4,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 4,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 5,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 5,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 5,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 5,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 5,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 5,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 6,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 6,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 6,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 6,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 6,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 6,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 6,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 7,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 8,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 9,
+      "slack": 20,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 10,
+      "slack": 19,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 11,
+      "slack": 18,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 8,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 12,
+      "slack": 17,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 13,
+      "slack": 16,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 7,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 14,
+      "slack": 15,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 15,
+      "slack": 14,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 16,
+      "slack": 13,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 17,
+      "slack": 12,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 6,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 18,
+      "slack": 11,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 19,
+      "slack": 10,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 20,
+      "slack": 9,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 21,
+      "slack": 8,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 22,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 22,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 22,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 22,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 22,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 22,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 22,
+      "slack": 7,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 23,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 23,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 23,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 23,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 23,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 23,
+      "slack": 6,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 24,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 24,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 24,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 24,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 24,
+      "slack": 5,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 25,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 25,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 25,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 25,
+      "slack": 4,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 26,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 26,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 26,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 27,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 27,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_354",
+      "age": 28,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 0,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 1,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 1,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 2,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 2,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 3,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 3,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 4,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 4,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 5,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 5,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 6,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 6,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 7,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 7,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 8,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_365",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 0,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 1,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 1,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 2,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 2,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 2,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 3,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 3,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 3,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 3,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 4,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 4,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 4,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 4,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 4,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 5,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 5,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 5,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 5,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 5,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 6,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 6,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 6,
+      "slack": 3,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 6,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 6,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 7,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 7,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 7,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 7,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 7,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 8,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 8,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 8,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 8,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 8,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 9,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 9,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 9,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 9,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 9,
+      "slack": 5,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 10,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 10,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 10,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 10,
+      "slack": 4,
+      "sign": -1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 11,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 11,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 11,
+      "slack": 3,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 12,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 12,
+      "slack": 2,
+      "sign": 1
+    },
+    {
+      "case": "pilot_design_cell_412",
+      "age": 13,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "terminal",
+      "age": 0,
+      "slack": 0,
+      "sign": 0
+    },
+    {
+      "case": "zero_cost_active",
+      "age": 0,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "exact_tie",
+      "age": 0,
+      "slack": 1,
+      "sign": 0
+    },
+    {
+      "case": "near_tie_active",
+      "age": 0,
+      "slack": 1,
+      "sign": 1
+    },
+    {
+      "case": "near_tie_passive",
+      "age": 0,
+      "slack": 1,
+      "sign": -1
+    },
+    {
+      "case": "zero_gain",
+      "age": 0,
+      "slack": 2,
+      "sign": 0
+    },
+    {
+      "case": "zero_penalty",
+      "age": 0,
+      "slack": 2,
+      "sign": 0
+    },
+    {
+      "case": "zero_continuation",
+      "age": 0,
+      "slack": 2,
+      "sign": -1
+    },
+    {
+      "case": "flat_tie_interval",
+      "age": 0,
+      "slack": 2,
+      "sign": 0
+    },
+    {
+      "case": "always_passive_at_base",
+      "age": 0,
+      "slack": 1,
+      "sign": -1
+    }
+  ]
+}

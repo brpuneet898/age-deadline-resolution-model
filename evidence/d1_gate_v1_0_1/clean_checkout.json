@@ -1,0 +1,24 @@
+{
+  "source_commit": "1468de73e57aef05f26165edc2ae7a923e1b1e1e",
+  "before_status": "",
+  "detached_head": false,
+  "branch": "main",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "commands": [
+    [
+      "C:\\My Folder\\projects\\age-deadline-resolution-model\\env\\Scripts\\python.exe",
+      "C:\\My Folder\\projects\\age-deadline-resolution-model\\d1_gate.py",
+      "plan"
+    ],
+    [
+      "C:\\My Folder\\projects\\age-deadline-resolution-model\\env\\Scripts\\python.exe",
+      "C:\\My Folder\\projects\\age-deadline-resolution-model\\d1_gate.py",
+      "verify"
+    ]
+  ],
+  "plan_sha256": "b9c014ad66f396bc9ddfeb9bf62717de1bba9ece872ab3da48b8ffd75386fd86",
+  "verification_manifest_sha256": "f8206027bfdd5dec8d91969e012462d5f4225696d11389c2d29d7250182edd9b",
+  "after_status": "?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/counterexample_recheck.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/endpoint_recheck.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/evidence/corrections_verification.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/evidence/verification.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/historical_byte_reconciliation.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/historical_joint.log\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/joint_comparators.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/manifest.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/score_records.json\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/single_job.log\n?? evidence/d1_gate_v1_0_1/20261212T152405244558Z/tests.log\n?? evidence/d1_gate_v1_0_1/frozen_plan.json\n?? evidence/d1_gate_v1_0_1/verification_manifest.json\n?? results/d1_gate_v1_0_1/plan.json",
+  "scope": "plan and bounded verification only; no pilot executed"
+}

@@ -1,0 +1,7780 @@
+{
+  "regression": [
+    {
+      "c": 20,
+      "k_crit": 10.000000000218279,
+      "score": 0.0,
+      "selected": [],
+      "expected_cost": 90.0,
+      "old_activating_cost": 100
+    },
+    {
+      "c": 10,
+      "k_crit": 10.000000000218279,
+      "score": 5.820766091346741e-10,
+      "selected": [
+        0
+      ],
+      "expected_cost": 90.0,
+      "old_activating_cost": 90
+    },
+    {
+      "c": 5,
+      "k_crit": 10.000000000218279,
+      "score": 5.000000000582077,
+      "selected": [
+        0
+      ],
+      "expected_cost": 85.0,
+      "old_activating_cost": 85
+    }
+  ],
+  "restricted": {
+    "positive_state_charge_checks": 4785,
+    "zero_cost_checks": 435,
+    "max_continuation_error": 7.105427357601002e-15,
+    "positive_grid": [
+      0.125,
+      0.25,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "boundary_tests": "passed; separate zero and subsidy checks; not a proof"
+  },
+  "unrestricted": [
+    {
+      "k": -150.0,
+      "lam": -158.0,
+      "V_1_2": -200.0,
+      "Q_passive": -200.0,
+      "Q_active": -150.0,
+      "V_0_3": -200.0,
+      "action": 0,
+      "analytic_cont": -200.0,
+      "enumeration": -200.0
+    },
+    {
+      "k": -100.0,
+      "lam": -108.0,
+      "V_1_2": -100.0,
+      "Q_passive": -100.0,
+      "Q_active": -100.0,
+      "V_0_3": -100.0,
+      "action": 0,
+      "analytic_cont": -100.0,
+      "enumeration": -100.0
+    },
+    {
+      "k": -50.0,
+      "lam": -58.0,
+      "V_1_2": 0.0,
+      "Q_passive": 0.0,
+      "Q_active": -50.0,
+      "V_0_3": -50.0,
+      "action": 1,
+      "analytic_cont": 0.0,
+      "enumeration": -50.0
+    },
+    {
+      "k": 0.0,
+      "lam": -8.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 0.0,
+      "V_0_3": 0.0,
+      "action": 1,
+      "analytic_cont": 100,
+      "enumeration": 0.0
+    },
+    {
+      "k": 99.0,
+      "lam": 91.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 99.0,
+      "V_0_3": 99.0,
+      "action": 1,
+      "analytic_cont": 100,
+      "enumeration": 99.0
+    },
+    {
+      "k": 100.0,
+      "lam": 92.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 100.0,
+      "V_0_3": 100.0,
+      "action": 0,
+      "analytic_cont": 100,
+      "enumeration": 100.0
+    },
+    {
+      "k": 150.0,
+      "lam": 142.0,
+      "V_1_2": 100.0,
+      "Q_passive": 100.0,
+      "Q_active": 150.0,
+      "V_0_3": 100.0,
+      "action": 0,
+      "analytic_cont": 100,
+      "enumeration": 100.0
+    }
+  ],
+  "joint": {
+    "seed": 20261130,
+    "case_count": 85,
+    "max_abs_error": 0.0,
+    "tolerance": 1e-10,
+    "feasibility_checks": 7980,
+    "suboptimal_case_count": 4,
+    "cases": [
+      {
+        "case": "N2_random_0",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.75,
+              0,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "p1": [
+              0.125,
+              0.75,
+              0.25,
+              0.25,
+              0.5,
+              0.25
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.25,
+              0,
+              0.75,
+              0.75,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.25,
+              0,
+              0.75,
+              1,
+              1,
+              0.75
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 0,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 25.625,
+          "initial_action": [
+            0
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 25.625,
+          "initial_action": [
+            0
+          ],
+          "nodes": 81,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 25.625,
+          "failure_risk": 27.125,
+          "earliest_deadline": 35.5,
+          "myopic_benefit": 25.625,
+          "never_active": 45.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N2_random_1",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0,
+              0.25,
+              0.75,
+              1,
+              0.25
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.5,
+              0.75,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0,
+              1,
+              0.25,
+              0,
+              0.75,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              1,
+              0.75,
+              1
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 37.5,
+          "initial_action": [],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 37.5,
+          "initial_action": [],
+          "nodes": 16,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 37.5,
+          "failure_risk": 42.5,
+          "earliest_deadline": 39.5,
+          "myopic_benefit": 37.5,
+          "never_active": 60.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_2",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0.5
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              1,
+              0.25,
+              1,
+              1
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0,
+              0.75,
+              0.25,
+              0.125,
+              0.125,
+              0
+            ],
+            "p1": [
+              0.125,
+              0.75,
+              0.75,
+              0.25,
+              0.5,
+              0
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 0,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 20.0,
+          "initial_action": [],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 20.0,
+          "initial_action": [],
+          "nodes": 17,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 20.0,
+          "failure_risk": 45.625,
+          "earliest_deadline": 50.0,
+          "myopic_benefit": 20.0,
+          "never_active": 20.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_3",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0.5,
+              1,
+              1,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.75,
+              1,
+              1,
+              0.75
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0.5,
+              1,
+              0.5,
+              0.75,
+              0.5
+            ],
+            "p1": [
+              1,
+              0.75,
+              1,
+              0.75,
+              1,
+              0.75
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 14,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 15.0,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_4",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.75,
+              0.125,
+              0.25,
+              0.125,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.125,
+              0.75,
+              0.5,
+              1
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.75,
+              1,
+              0,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              0.125,
+              0.5,
+              0.125
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 0,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 115.0,
+          "initial_action": [],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 115.0,
+          "initial_action": [],
+          "nodes": 13,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 115.0,
+          "failure_risk": 142.5,
+          "earliest_deadline": 142.5,
+          "myopic_benefit": 115.0,
+          "never_active": 115.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_5",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.125,
+              0,
+              1,
+              0.75,
+              0.5
+            ],
+            "p1": [
+              0.25,
+              0.75,
+              0.5,
+              1,
+              1,
+              0.75
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.75,
+              0,
+              0.125,
+              0.75,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              0.75,
+              0.75,
+              0.5
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 1,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 42.5,
+          "initial_action": [
+            1
+          ],
+          "states": 6,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 42.5,
+          "initial_action": [
+            1
+          ],
+          "nodes": 30,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 42.5,
+          "failure_risk": 42.5,
+          "earliest_deadline": 53.75,
+          "myopic_benefit": 42.5,
+          "never_active": 70.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N2_random_6",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              0.125,
+              1,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              0.25,
+              1,
+              0.125,
+              0.5
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.5,
+              0.75,
+              1,
+              0.25,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              0.75,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 0,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 138,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 22.5,
+          "myopic_benefit": 0.0,
+          "never_active": 5.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_7",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              1,
+              0.5,
+              0.25,
+              0.5,
+              0.75
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.5,
+              0.75,
+              0.75
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              0.25,
+              1,
+              0.125,
+              0.125,
+              0.5
+            ],
+            "p1": [
+              0.125,
+              0.5,
+              1,
+              0.25,
+              0.125,
+              0.5
+            ],
+            "c": 15,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 65.0,
+          "initial_action": [
+            1
+          ],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 65.0,
+          "initial_action": [
+            1
+          ],
+          "nodes": 7,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 65.0,
+          "failure_risk": 65.0,
+          "earliest_deadline": 82.0,
+          "myopic_benefit": 65.0,
+          "never_active": 75.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N2_random_8",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              0,
+              0.5,
+              0.125,
+              0.25,
+              0
+            ],
+            "p1": [
+              1,
+              0,
+              0.75,
+              0.5,
+              0.5,
+              0.125
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.5,
+              0.75,
+              0.75,
+              0.5,
+              0.25,
+              0.75
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              1,
+              0.25,
+              0.75
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 5.0,
+          "initial_action": [
+            0
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 5.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 85,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 5.0,
+          "failure_risk": 5.0,
+          "earliest_deadline": 12.0,
+          "myopic_benefit": 5.0,
+          "never_active": 26.25
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N2_random_9",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              0.125,
+              0,
+              0.5,
+              0
+            ],
+            "p1": [
+              0,
+              0.5,
+              0.5,
+              0,
+              0.75,
+              0.75
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 2,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.125,
+              1,
+              0.75,
+              1,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.5,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 4,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 6,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 2.0,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_10",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              1,
+              0,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              0,
+              0.5,
+              1,
+              0,
+              1,
+              1
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 2,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.125,
+              0.25,
+              0.25,
+              0.25,
+              1,
+              0.25
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.75,
+              0.75,
+              1,
+              0.5
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 100.0,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 100.0,
+          "initial_action": [],
+          "nodes": 19,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 100.0,
+          "failure_risk": 100.0,
+          "earliest_deadline": 100.0,
+          "myopic_benefit": 100.0,
+          "never_active": 100.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_11",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              1,
+              0.25,
+              0.75,
+              0,
+              0.125
+            ],
+            "p1": [
+              0.125,
+              1,
+              0.25,
+              1,
+              0.25,
+              0.125
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.125,
+              0.75,
+              1,
+              0.25,
+              0
+            ],
+            "p1": [
+              1,
+              1,
+              0.75,
+              1,
+              0.25,
+              0.5
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 6,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 34,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 0.46875,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_12",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0.75,
+              0.25,
+              0.5,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              0.75,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 0,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.25,
+              0.25,
+              0.5,
+              0.125,
+              0.25,
+              1
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              0.5,
+              0.125,
+              0.25,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 4.375,
+          "initial_action": [
+            1
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 4.375,
+          "initial_action": [
+            1
+          ],
+          "nodes": 215,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 4.375,
+          "failure_risk": 4.375,
+          "earliest_deadline": 43.125,
+          "myopic_benefit": 4.375,
+          "never_active": 13.125
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N2_random_13",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.125,
+              0,
+              0.5,
+              0.125,
+              0.75
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0,
+              1,
+              0.125,
+              0.75
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 1,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.75,
+              0.125,
+              0.75,
+              0.75,
+              1,
+              1
+            ],
+            "p1": [
+              0.75,
+              0.5,
+              0.75,
+              1,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 0,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 10.0,
+          "initial_action": [],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 10.0,
+          "initial_action": [],
+          "nodes": 13,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 10.0,
+          "failure_risk": 10.0,
+          "earliest_deadline": 10.0,
+          "myopic_benefit": 10.0,
+          "never_active": 17.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_14",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0.125,
+              0.75,
+              1,
+              0.25,
+              0
+            ],
+            "p1": [
+              1,
+              0.5,
+              1,
+              1,
+              0.25,
+              1
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.25,
+              0.5,
+              0,
+              0,
+              0.25,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.5,
+              0.5,
+              0.25,
+              0.25
+            ],
+            "c": 15,
+            "K": 100,
+            "age": 0,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 40.0,
+          "initial_action": [
+            1
+          ],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 40.0,
+          "initial_action": [
+            1
+          ],
+          "nodes": 7,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 40.0,
+          "failure_risk": 40.0,
+          "earliest_deadline": 77.0,
+          "myopic_benefit": 40.0,
+          "never_active": 75.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N2_random_15",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              1,
+              1,
+              0.125,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.75,
+              0.5,
+              0.5
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              1,
+              0.25,
+              1,
+              1,
+              0.25
+            ],
+            "p1": [
+              1,
+              1,
+              0.5,
+              1,
+              1,
+              1
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 4,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 13,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 18.25,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_16",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              0.125,
+              0.5,
+              0.25,
+              0.5,
+              1
+            ],
+            "p1": [
+              0.75,
+              0.125,
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 0,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.25,
+              0,
+              0.5,
+              0.25,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              1,
+              1,
+              0.75,
+              1,
+              0.5,
+              0.75
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 2,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 160.0,
+          "initial_action": [],
+          "states": 1,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 160.0,
+          "initial_action": [],
+          "nodes": 1,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 160.0,
+          "failure_risk": 160.0,
+          "earliest_deadline": 160.0,
+          "myopic_benefit": 160.0,
+          "never_active": 160.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_17",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              0,
+              0.25,
+              0,
+              0
+            ],
+            "p1": [
+              0.5,
+              1,
+              0.25,
+              0.25,
+              0.125,
+              0.5
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.125,
+              0.5,
+              0.125,
+              0,
+              0.5
+            ],
+            "p1": [
+              0.5,
+              0.25,
+              0.5,
+              0.5,
+              0,
+              1
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 15.0,
+          "initial_action": [],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 15.0,
+          "initial_action": [],
+          "nodes": 57,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 15.0,
+          "failure_risk": 15.0,
+          "earliest_deadline": 22.0,
+          "myopic_benefit": 15.0,
+          "never_active": 17.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_18",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              0.125,
+              0.125,
+              0.25,
+              0.5
+            ],
+            "p1": [
+              0.25,
+              0.25,
+              1,
+              0.75,
+              0.25,
+              1
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              0.75,
+              1,
+              0,
+              0.25,
+              0.5
+            ],
+            "p1": [
+              1,
+              0.75,
+              1,
+              0.5,
+              0.5,
+              0.75
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 1,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 85.25,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 85.25,
+          "initial_action": [],
+          "nodes": 24,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 85.25,
+          "failure_risk": 96.1875,
+          "earliest_deadline": 96.1875,
+          "myopic_benefit": 85.25,
+          "never_active": 145.625
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_19",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              1,
+              0.25,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              1,
+              0.25,
+              0.125,
+              0.5
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0.5,
+              0.25,
+              0.125,
+              1,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.75,
+              0.25,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 2,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 60.0,
+          "initial_action": [],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 60.0,
+          "initial_action": [],
+          "nodes": 5,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 60.0,
+          "failure_risk": 90.0,
+          "earliest_deadline": 90.0,
+          "myopic_benefit": 60.0,
+          "never_active": 60.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_20",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0,
+              0.25,
+              0,
+              0.5,
+              0.125
+            ],
+            "p1": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0.125
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0,
+              0.75,
+              0,
+              0.75,
+              0,
+              0.25
+            ],
+            "p1": [
+              0.5,
+              1,
+              0.5,
+              1,
+              0.125,
+              0.75
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 2,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 40.0,
+          "initial_action": [
+            0
+          ],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 40.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 4,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 40.0,
+          "failure_risk": 40.0,
+          "earliest_deadline": 40.0,
+          "myopic_benefit": 40.0,
+          "never_active": 70.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N2_random_21",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.75,
+              1,
+              1,
+              0.75,
+              0.125
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              1,
+              1,
+              0.75,
+              1
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.5,
+              0.125,
+              0.5,
+              0.75,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.5,
+              0.75,
+              0.75,
+              0.5
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 2.5,
+          "initial_action": [],
+          "states": 9,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 2.5,
+          "initial_action": [],
+          "nodes": 109,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 2.5,
+          "failure_risk": 51.25,
+          "earliest_deadline": 17.5,
+          "myopic_benefit": 2.5,
+          "never_active": 2.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_22",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.125,
+              0.25,
+              0.75,
+              0.5,
+              0
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0.5,
+              1,
+              0.75,
+              0.5
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 0,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.5,
+              0.125,
+              0.75,
+              0.25,
+              0.75,
+              0.125
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0.75,
+              1,
+              0.75,
+              0.125
+            ],
+            "c": 7,
+            "K": 40,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 81.53125,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 81.53125,
+          "initial_action": [],
+          "nodes": 25,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 81.53125,
+          "failure_risk": 91.375,
+          "earliest_deadline": 91.375,
+          "myopic_benefit": 81.53125,
+          "never_active": 86.5625
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_23",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.25,
+              0.5,
+              0.5,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.5,
+              0.5,
+              0.5,
+              0.75
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 0,
+            "slack": 0
+          },
+          {
+            "p0": [
+              1,
+              0,
+              0.125,
+              1,
+              0.75,
+              0
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.5,
+              1,
+              0.75,
+              0.125
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 2,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 3,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 2.0,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_24",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              1,
+              0,
+              0.75,
+              1,
+              0.75
+            ],
+            "p1": [
+              0.5,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "c": 7,
+            "K": 40,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              1,
+              0,
+              0,
+              0.125,
+              0,
+              0.125
+            ],
+            "p1": [
+              1,
+              0.125,
+              0.5,
+              0.25,
+              0.125,
+              1
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 0,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 7.0,
+          "initial_action": [
+            0
+          ],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 7.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 3,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 7.0,
+          "failure_risk": 7.0,
+          "earliest_deadline": 7.0,
+          "myopic_benefit": 7.0,
+          "never_active": 40.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N2_random_25",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              1,
+              0.75,
+              0.5,
+              0.125,
+              0
+            ],
+            "p1": [
+              0.25,
+              1,
+              0.75,
+              0.75,
+              0.125,
+              0
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              0.25,
+              0.125,
+              0.5,
+              1,
+              0
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              1,
+              1,
+              0.75
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 2,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 25,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 20.25,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_26",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0.5,
+              0.5,
+              0.75,
+              1,
+              0
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              1,
+              1,
+              1
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0,
+              0.75,
+              1,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.75,
+              1,
+              1,
+              1,
+              1
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 2,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 27.0,
+          "initial_action": [],
+          "states": 9,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 27.0,
+          "initial_action": [],
+          "nodes": 19,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 27.0,
+          "failure_risk": 32.0,
+          "earliest_deadline": 32.0,
+          "myopic_benefit": 27.0,
+          "never_active": 40.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_27",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.125,
+              0.25,
+              0.125,
+              0.5,
+              0.5
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0.75,
+              0.125,
+              0.75,
+              0.5
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 0,
+            "slack": 0
+          },
+          {
+            "p0": [
+              1,
+              0.25,
+              0.125,
+              0,
+              0.75,
+              1
+            ],
+            "p1": [
+              1,
+              0.25,
+              0.5,
+              0.125,
+              0.75,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 2,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 60.0,
+          "initial_action": [
+            1
+          ],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 60.0,
+          "initial_action": [
+            1
+          ],
+          "nodes": 5,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 60.0,
+          "failure_risk": 60.0,
+          "earliest_deadline": 60.0,
+          "myopic_benefit": 60.0,
+          "never_active": 75.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N2_random_28",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              1,
+              0.125,
+              0.5,
+              0,
+              0.125
+            ],
+            "p1": [
+              1,
+              1,
+              0.125,
+              0.75,
+              1,
+              0.75
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.125,
+              0,
+              0.125,
+              0.25,
+              0.5,
+              0
+            ],
+            "p1": [
+              1,
+              0.25,
+              1,
+              0.25,
+              0.5,
+              0.5
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 13.125,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 13.125,
+          "initial_action": [],
+          "nodes": 13,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 13.125,
+          "failure_risk": 15.0,
+          "earliest_deadline": 15.0,
+          "myopic_benefit": 13.125,
+          "never_active": 30.625
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_29",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              1,
+              0.5,
+              0.25,
+              1,
+              0.75
+            ],
+            "p1": [
+              0.25,
+              1,
+              0.5,
+              0.5,
+              1,
+              1
+            ],
+            "c": 7,
+            "K": 40,
+            "age": 1,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.25,
+              0.125,
+              0.5,
+              0.75,
+              0.25,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              0.75,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 40,
+            "age": 0,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 80.0,
+          "initial_action": [],
+          "states": 1,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 80.0,
+          "initial_action": [],
+          "nodes": 1,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 80.0,
+          "failure_risk": 80.0,
+          "earliest_deadline": 80.0,
+          "myopic_benefit": 80.0,
+          "never_active": 80.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_30",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              0.75,
+              0.5,
+              0.125,
+              1
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.75,
+              0.25,
+              1
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0.25,
+              0.125,
+              0.125,
+              1
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.75,
+              1,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 0,
+            "age": 2,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 5.0,
+          "initial_action": [],
+          "states": 9,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 5.0,
+          "initial_action": [],
+          "nodes": 48,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 5.0,
+          "failure_risk": 15.0,
+          "earliest_deadline": 37.5,
+          "myopic_benefit": 5.0,
+          "never_active": 5.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_31",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              1,
+              1,
+              0.5,
+              0.75,
+              0.125
+            ],
+            "p1": [
+              0.25,
+              1,
+              1,
+              1,
+              1,
+              0.125
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.5,
+              0.75,
+              0.25,
+              0.25,
+              0,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              1,
+              0.75,
+              0.5,
+              0.5
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 25.0,
+          "initial_action": [],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 25.0,
+          "initial_action": [],
+          "nodes": 7,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 25.0,
+          "failure_risk": 55.0,
+          "earliest_deadline": 55.0,
+          "myopic_benefit": 25.0,
+          "never_active": 25.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_32",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              0.5,
+              0.5,
+              0.5,
+              0,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.75,
+              1,
+              0.5,
+              0.125,
+              0.75
+            ],
+            "c": 7,
+            "K": 40,
+            "age": 1,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.25,
+              0.125,
+              1,
+              0.125,
+              1,
+              0.125
+            ],
+            "p1": [
+              1,
+              0.25,
+              1,
+              0.75,
+              1,
+              0.75
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 110.0,
+          "initial_action": [],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 110.0,
+          "initial_action": [],
+          "nodes": 5,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 110.0,
+          "failure_risk": 115.0,
+          "earliest_deadline": 115.0,
+          "myopic_benefit": 110.0,
+          "never_active": 110.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_33",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.75,
+              0.5,
+              0.5,
+              0.125,
+              1
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.75,
+              0.75,
+              0.25,
+              1
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.125,
+              0,
+              1,
+              0.125,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.25,
+              0.75,
+              1,
+              0.5,
+              1,
+              1
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 28.25,
+          "initial_action": [
+            1
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 28.25,
+          "initial_action": [
+            1
+          ],
+          "nodes": 57,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 28.25,
+          "failure_risk": 28.25,
+          "earliest_deadline": 28.25,
+          "myopic_benefit": 28.25,
+          "never_active": 85.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N2_random_34",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0.25,
+              0,
+              0,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.125,
+              0.125,
+              1,
+              1
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0.25,
+              0,
+              0,
+              0.75
+            ],
+            "p1": [
+              1,
+              0.25,
+              0.25,
+              1,
+              0.125,
+              0.75
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 3.9375,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 3.9375,
+          "initial_action": [],
+          "nodes": 31,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 3.9375,
+          "failure_risk": 16.1875,
+          "earliest_deadline": 24.1875,
+          "myopic_benefit": 3.9375,
+          "never_active": 56.25
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_35",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.5,
+              1,
+              0.25,
+              1,
+              0.25
+            ],
+            "p1": [
+              0.125,
+              0.75,
+              1,
+              0.25,
+              1,
+              0.75
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 0,
+            "slack": 0
+          },
+          {
+            "p0": [
+              1,
+              0,
+              0.125,
+              0.125,
+              0.25,
+              0.125
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.125,
+              0.75,
+              1,
+              0.75
+            ],
+            "c": 30,
+            "K": 0,
+            "age": 0,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 100.0,
+          "initial_action": [],
+          "states": 1,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 100.0,
+          "initial_action": [],
+          "nodes": 1,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 100.0,
+          "failure_risk": 100.0,
+          "earliest_deadline": 100.0,
+          "myopic_benefit": 100.0,
+          "never_active": 100.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_36",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.125,
+              0.25,
+              0,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              0.75,
+              0.5,
+              0.75,
+              0.125,
+              0.75,
+              0.5
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              0.125,
+              0.75,
+              1,
+              0.75,
+              1
+            ],
+            "p1": [
+              1,
+              0.125,
+              1,
+              1,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 0,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 9,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 87,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 5.625,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_37",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              1,
+              0.125,
+              0.75,
+              0.5,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.5,
+              1,
+              0.75,
+              1
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0,
+              0.25,
+              0.125,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              1,
+              1,
+              0.25,
+              0.25,
+              0.5,
+              0.5
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 0,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 20.5,
+          "initial_action": [
+            0
+          ],
+          "states": 9,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 20.5,
+          "initial_action": [
+            0
+          ],
+          "nodes": 19,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 20.5,
+          "failure_risk": 20.5,
+          "earliest_deadline": 20.5,
+          "myopic_benefit": 20.5,
+          "never_active": 80.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N2_random_38",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.25,
+              0.125,
+              1,
+              0.125,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.125,
+              1,
+              0.5,
+              0.75
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              0.5,
+              0.25,
+              0.25,
+              0,
+              1
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.5,
+              0.25,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 2,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 11,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 121,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 3.0,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_39",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              1,
+              0.125,
+              1,
+              0.75,
+              0.5
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              1,
+              0.75,
+              0.75
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 1,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.75,
+              0.75,
+              0.75,
+              0.5,
+              0.5,
+              0
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.75,
+              1,
+              0.5,
+              0
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 1,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [
+            1
+          ],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [
+            1
+          ],
+          "nodes": 8,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 0.0,
+          "myopic_benefit": 0.0,
+          "never_active": 5.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N2_random_40",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0.75,
+              0,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.5,
+              1,
+              0.75,
+              0,
+              1,
+              0.125
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              0.75,
+              0.125,
+              1,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0.25
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 0,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 2.0,
+          "initial_action": [
+            0
+          ],
+          "states": 6,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 2.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 22,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 2.0,
+          "failure_risk": 2.0,
+          "earliest_deadline": 36.25,
+          "myopic_benefit": 2.0,
+          "never_active": 5.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N2_random_41",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              1,
+              0.25,
+              0.125,
+              0.75,
+              1
+            ],
+            "p1": [
+              1,
+              1,
+              0.5,
+              0.75,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              0.25,
+              0.125
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.5,
+              0.75,
+              0.5,
+              1
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 1,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 110.0,
+          "initial_action": [],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 110.0,
+          "initial_action": [],
+          "nodes": 4,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 110.0,
+          "failure_risk": 130.0,
+          "earliest_deadline": 130.0,
+          "myopic_benefit": 110.0,
+          "never_active": 110.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_42",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              1,
+              0.5,
+              0.25
+            ],
+            "c": 15,
+            "K": 100,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0.5,
+              1,
+              0.25,
+              0.25,
+              0.75
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.25,
+              0.25,
+              0.75
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 90.0,
+          "initial_action": [
+            0
+          ],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 90.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 11,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 90.0,
+          "failure_risk": 90.0,
+          "earliest_deadline": 90.0,
+          "myopic_benefit": 90.0,
+          "never_active": 137.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N2_random_43",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.25,
+              1,
+              0.125,
+              1,
+              1
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              1,
+              0.25,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 0,
+            "slack": 0
+          },
+          {
+            "p0": [
+              1,
+              1,
+              0.5,
+              0,
+              1,
+              0.25
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.75,
+              1,
+              0.5
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 1,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 100.0,
+          "initial_action": [],
+          "states": 2,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 100.0,
+          "initial_action": [],
+          "nodes": 3,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 100.0,
+          "failure_risk": 100.0,
+          "earliest_deadline": 130.0,
+          "myopic_benefit": 100.0,
+          "never_active": 100.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_44",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0.125,
+              0.5,
+              0.5,
+              0.125,
+              0
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              1,
+              0.5,
+              0.75,
+              0
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.5,
+              0.5,
+              0.75,
+              0.5,
+              0.25,
+              1
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.75,
+              0.5,
+              0.25,
+              1
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 2,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 17.5,
+          "initial_action": [],
+          "states": 5,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 17.5,
+          "initial_action": [],
+          "nodes": 11,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 17.5,
+          "failure_risk": 45.0,
+          "earliest_deadline": 45.0,
+          "myopic_benefit": 17.5,
+          "never_active": 17.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_45",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0,
+              0.25,
+              1,
+              0
+            ],
+            "p1": [
+              0.75,
+              0.5,
+              0.125,
+              1,
+              1,
+              0
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.125,
+              0,
+              1,
+              1,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              1,
+              1,
+              1,
+              0.75
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 0,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 95.0,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 95.0,
+          "initial_action": [],
+          "nodes": 23,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 95.0,
+          "failure_risk": 138.125,
+          "earliest_deadline": 138.125,
+          "myopic_benefit": 95.0,
+          "never_active": 110.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_46",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0,
+              0.5,
+              0.25,
+              0.5,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              0.5,
+              0.25,
+              0.5,
+              1
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              1,
+              1,
+              0,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              0.5,
+              1,
+              1,
+              0.25,
+              0.75,
+              0.25
+            ],
+            "c": 15,
+            "K": 100,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 7,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 15.0,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N2_random_47",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.125,
+              0,
+              0,
+              0.5,
+              0
+            ],
+            "p1": [
+              0,
+              0.25,
+              0.75,
+              0.25,
+              1,
+              0.25
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 0,
+            "slack": 0
+          },
+          {
+            "p0": [
+              0.25,
+              0.25,
+              0.5,
+              0.75,
+              0.125,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.25,
+              1,
+              1,
+              0.125,
+              1
+            ],
+            "c": 7,
+            "K": 40,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 3.5,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 3.5,
+          "initial_action": [],
+          "nodes": 11,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 3.5,
+          "failure_risk": 7.0,
+          "earliest_deadline": 7.0,
+          "myopic_benefit": 3.5,
+          "never_active": 4.375
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_0",
+        "N": 3,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0,
+              0.5,
+              0.5,
+              0.125,
+              0
+            ],
+            "p1": [
+              0.25,
+              0.5,
+              0.75,
+              0.75,
+              0.5,
+              0.125
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0,
+              0.25,
+              0.25,
+              0.125,
+              0.75,
+              0.125
+            ],
+            "p1": [
+              0,
+              0.75,
+              0.25,
+              0.125,
+              0.75,
+              0.25
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0,
+              0,
+              0.25,
+              0.25,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              0.25,
+              0.75,
+              0.25,
+              0.25
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 165.0,
+          "initial_action": [],
+          "states": 15,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 3
+        },
+        "oracle": {
+          "value": 165.0,
+          "initial_action": [],
+          "nodes": 7,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 165.0,
+          "failure_risk": 165.0,
+          "earliest_deadline": 165.0,
+          "myopic_benefit": 165.0,
+          "never_active": 165.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_1",
+        "N": 3,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              1,
+              0,
+              0,
+              1,
+              0.5
+            ],
+            "p1": [
+              0.25,
+              1,
+              0,
+              0,
+              1,
+              0.5
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.25,
+              0,
+              0.75,
+              0,
+              0,
+              1
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0.75,
+              0.75,
+              0.25,
+              1
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.75,
+              1,
+              1,
+              0,
+              0
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              1,
+              0.75,
+              0.5
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 50.0,
+          "initial_action": [],
+          "states": 11,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 3
+        },
+        "oracle": {
+          "value": 50.0,
+          "initial_action": [],
+          "nodes": 10,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 50.0,
+          "failure_risk": 82.0,
+          "earliest_deadline": 82.4375,
+          "myopic_benefit": 50.0,
+          "never_active": 50.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_2",
+        "N": 3,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0.125,
+              0.5,
+              1,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              0.5,
+              1,
+              1,
+              0.25
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0,
+              0.25,
+              0.125,
+              0
+            ],
+            "p1": [
+              0.5,
+              1,
+              0.125,
+              0.5,
+              0.5,
+              0
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0.5,
+              0.5,
+              0.5,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.5,
+              1,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 7.0,
+          "initial_action": [
+            1
+          ],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 3
+        },
+        "oracle": {
+          "value": 7.0,
+          "initial_action": [
+            1
+          ],
+          "nodes": 15,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 7.0,
+          "failure_risk": 7.0,
+          "earliest_deadline": 14.25,
+          "myopic_benefit": 7.0,
+          "never_active": 60.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N3_heterogeneous_3",
+        "N": 3,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0,
+              1,
+              0,
+              0.75,
+              1
+            ],
+            "p1": [
+              1,
+              0.75,
+              1,
+              0.5,
+              0.75,
+              1
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0,
+              0.75,
+              1,
+              0.25,
+              0.75,
+              0.5
+            ],
+            "p1": [
+              0,
+              0.75,
+              1,
+              0.25,
+              1,
+              1
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0,
+              1,
+              0.125,
+              0,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.5,
+              0.125,
+              0.75,
+              0.25
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 40.0,
+          "initial_action": [],
+          "states": 4,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 3
+        },
+        "oracle": {
+          "value": 40.0,
+          "initial_action": [],
+          "nodes": 4,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 40.0,
+          "failure_risk": 40.0,
+          "earliest_deadline": 40.0,
+          "myopic_benefit": 40.0,
+          "never_active": 40.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_4",
+        "N": 3,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0,
+              0.25,
+              0,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              0.5,
+              0.125,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0,
+              0.25,
+              0,
+              0.75,
+              0
+            ],
+            "p1": [
+              0.75,
+              0.125,
+              1,
+              0,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.75,
+              0,
+              0.5,
+              1,
+              1
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.75,
+              1,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 2.0,
+          "initial_action": [
+            1
+          ],
+          "states": 21,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 3
+        },
+        "oracle": {
+          "value": 2.0,
+          "initial_action": [
+            1
+          ],
+          "nodes": 14,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 2.0,
+          "failure_risk": 2.0,
+          "earliest_deadline": 68.5,
+          "myopic_benefit": 2.0,
+          "never_active": 60.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N3_heterogeneous_5",
+        "N": 3,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.75,
+              0.5,
+              0.25,
+              0,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              1,
+              0.75,
+              0.25
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              1,
+              0.5,
+              0.125,
+              0.75,
+              0.5,
+              0
+            ],
+            "p1": [
+              1,
+              1,
+              0.125,
+              1,
+              0.75,
+              0
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.5,
+              0.5,
+              0.75,
+              0,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              0.5,
+              0.5,
+              0.75,
+              1,
+              0.75
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 22.5,
+          "initial_action": [],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 3
+        },
+        "oracle": {
+          "value": 22.5,
+          "initial_action": [],
+          "nodes": 9,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 22.5,
+          "failure_risk": 46.0,
+          "earliest_deadline": 44.0,
+          "myopic_benefit": 22.5,
+          "never_active": 22.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_6",
+        "N": 3,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "p1": [
+              1,
+              0.125,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0,
+              0,
+              0.5,
+              0.5,
+              0.5,
+              0.125
+            ],
+            "p1": [
+              0,
+              0,
+              0.5,
+              0.5,
+              0.5,
+              1
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0,
+              0.125,
+              0.125,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              1,
+              0.25,
+              0.25,
+              0.5,
+              1,
+              0.75
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 121.25,
+          "initial_action": [],
+          "states": 21,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 3
+        },
+        "oracle": {
+          "value": 121.25,
+          "initial_action": [],
+          "nodes": 11,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 121.25,
+          "failure_risk": 121.25,
+          "earliest_deadline": 121.25,
+          "myopic_benefit": 121.25,
+          "never_active": 121.25
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_7",
+        "N": 3,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.5,
+              0.25,
+              0.75,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              0.5,
+              0.75,
+              0.75,
+              0.75
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.25,
+              0.125,
+              0.25,
+              1,
+              0.125,
+              1
+            ],
+            "p1": [
+              0.5,
+              0.25,
+              0.25,
+              1,
+              0.125,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.25,
+              0.25,
+              0.5,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              0.5,
+              1,
+              0.5,
+              0.75,
+              0.75
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 20.0,
+          "initial_action": [],
+          "states": 17,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 3
+        },
+        "oracle": {
+          "value": 20.0,
+          "initial_action": [],
+          "nodes": 13,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 20.0,
+          "failure_risk": 25.0,
+          "earliest_deadline": 25.0,
+          "myopic_benefit": 20.0,
+          "never_active": 31.25
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_8",
+        "N": 3,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0.125,
+              0.75,
+              0.125,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              1,
+              0.25,
+              0.75,
+              0.5,
+              0.75,
+              0.25
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0,
+              1,
+              0.125,
+              0,
+              0.25
+            ],
+            "p1": [
+              1,
+              0,
+              1,
+              0.75,
+              0.75,
+              0.25
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.5,
+              0.75,
+              0.125,
+              0.125,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              0.5,
+              1,
+              1
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 3.25,
+          "initial_action": [
+            1
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 3
+        },
+        "oracle": {
+          "value": 3.25,
+          "initial_action": [
+            1
+          ],
+          "nodes": 11,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 3.25,
+          "failure_risk": 20.75,
+          "earliest_deadline": 7.75,
+          "myopic_benefit": 3.25,
+          "never_active": 26.25
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N3_heterogeneous_9",
+        "N": 3,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0.125,
+              0.125,
+              0.5,
+              0.125,
+              0.75
+            ],
+            "p1": [
+              1,
+              0.5,
+              1,
+              0.5,
+              0.125,
+              1
+            ],
+            "c": 15,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0.25,
+              0,
+              0.75,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              1,
+              1,
+              0.5,
+              1,
+              1,
+              0.75
+            ],
+            "c": 15,
+            "K": 100,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0.5,
+              0,
+              0,
+              0.125
+            ],
+            "p1": [
+              1,
+              0.5,
+              1,
+              0.125,
+              0,
+              0.75
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 172.5,
+          "initial_action": [],
+          "states": 21,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 3
+        },
+        "oracle": {
+          "value": 172.5,
+          "initial_action": [],
+          "nodes": 14,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 172.5,
+          "failure_risk": 172.5,
+          "earliest_deadline": 172.5,
+          "myopic_benefit": 172.5,
+          "never_active": 172.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_10",
+        "N": 3,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0,
+              0.25,
+              0.125,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.5,
+              0.125,
+              0.25,
+              0.5,
+              1,
+              0.75
+            ],
+            "c": 30,
+            "K": 0,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0,
+              0.125,
+              0.125,
+              1
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              1,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 100,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0.25,
+              0.5,
+              0.25,
+              0.25
+            ],
+            "p1": [
+              0.5,
+              1,
+              0.5,
+              0.75,
+              0.25,
+              0.25
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 6.25,
+          "initial_action": [
+            1
+          ],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 3
+        },
+        "oracle": {
+          "value": 6.25,
+          "initial_action": [
+            1
+          ],
+          "nodes": 15,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 6.25,
+          "failure_risk": 6.25,
+          "earliest_deadline": 50.15625,
+          "myopic_benefit": 6.25,
+          "never_active": 75.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N3_heterogeneous_11",
+        "N": 3,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0.125,
+              0.25,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.5,
+              0.25,
+              0.125,
+              0.75
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.5,
+              0.125,
+              0.5,
+              0,
+              0
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.75,
+              0.5,
+              0.25,
+              0.25
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0.25,
+              0.25,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              0.5,
+              1,
+              0.25
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 73.4375,
+          "initial_action": [
+            0,
+            1
+          ],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 3
+        },
+        "oracle": {
+          "value": 73.4375,
+          "initial_action": [
+            0,
+            1
+          ],
+          "nodes": 15,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 73.4375,
+          "failure_risk": 84.875,
+          "earliest_deadline": 84.875,
+          "myopic_benefit": 73.4375,
+          "never_active": 153.125
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0,
+          1
+        ]
+      },
+      {
+        "case": "N3_heterogeneous_12",
+        "N": 3,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              0.25,
+              0.25,
+              0.125,
+              0.25,
+              0
+            ],
+            "p1": [
+              1,
+              1,
+              0.5,
+              1,
+              0.5,
+              1
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              1,
+              0,
+              1,
+              0.5,
+              0.75
+            ],
+            "p1": [
+              1,
+              1,
+              0,
+              1,
+              0.75,
+              0.75
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              1,
+              0.125,
+              1,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.125,
+              1,
+              0.75,
+              0.75
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 20.0,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 3
+        },
+        "oracle": {
+          "value": 20.0,
+          "initial_action": [],
+          "nodes": 6,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 20.0,
+          "failure_risk": 20.0,
+          "earliest_deadline": 20.0,
+          "myopic_benefit": 20.0,
+          "never_active": 20.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N3_heterogeneous_13",
+        "N": 3,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.5,
+              0.5,
+              0.75,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              0.75,
+              0.75,
+              1,
+              0.75
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0,
+              0.5,
+              0.25,
+              0.75,
+              0.125,
+              1
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.75,
+              0.75,
+              0.75,
+              1
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0.125,
+              0,
+              1,
+              0.75,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.25,
+              0.75,
+              1,
+              1,
+              0.75
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 48.25,
+          "initial_action": [
+            1
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 3
+        },
+        "oracle": {
+          "value": 48.25,
+          "initial_action": [
+            1
+          ],
+          "nodes": 11,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 48.25,
+          "failure_risk": 70.25,
+          "earliest_deadline": 77.75,
+          "myopic_benefit": 48.25,
+          "never_active": 58.75
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "N3_heterogeneous_14",
+        "N": 3,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0,
+              0.75,
+              0.75,
+              0.75,
+              1
+            ],
+            "p1": [
+              1,
+              1,
+              0.75,
+              0.75,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0.75,
+              0.125,
+              0.125,
+              0.25,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.25,
+              0.125,
+              0.25,
+              0.125
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0,
+              0.75,
+              0,
+              1,
+              0.5
+            ],
+            "p1": [
+              1,
+              0.25,
+              0.75,
+              0.5,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 0,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 28.875,
+          "initial_action": [
+            0
+          ],
+          "states": 9,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 3
+        },
+        "oracle": {
+          "value": 28.875,
+          "initial_action": [
+            0
+          ],
+          "nodes": 7,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 28.875,
+          "failure_risk": 37.0,
+          "earliest_deadline": 37.0,
+          "myopic_benefit": 28.875,
+          "never_active": 121.875
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N3_heterogeneous_15",
+        "N": 3,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              1,
+              0.75,
+              0.25,
+              1,
+              0.125
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.75,
+              1,
+              0.75
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              1,
+              0.5,
+              0,
+              1,
+              0,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.5,
+              1,
+              0.75,
+              0.25
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.125,
+              0.25,
+              0.125,
+              0.75,
+              0.125,
+              0.5
+            ],
+            "p1": [
+              0.125,
+              0.5,
+              1,
+              0.75,
+              0.25,
+              0.5
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 2,
+            "slack": 3
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [],
+          "states": 7,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 3
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [],
+          "nodes": 7,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 0.0,
+          "myopic_benefit": 0.0,
+          "never_active": 0.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N4_heterogeneous_0",
+        "N": 4,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.75,
+              1,
+              0.25,
+              0,
+              1
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              1,
+              0.75,
+              0.25,
+              1
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              0.25,
+              1,
+              0.125,
+              0,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              1,
+              0.5,
+              0.125,
+              0.5
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.5,
+              0.5,
+              0.75,
+              0.5,
+              0.125,
+              1
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.75,
+              0.75,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.75,
+              0.125,
+              1,
+              1,
+              0.25,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.5,
+              1,
+              1,
+              0.25,
+              0.5
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 5.0,
+          "initial_action": [],
+          "states": 17,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 4
+        },
+        "oracle": {
+          "value": 5.0,
+          "initial_action": [],
+          "nodes": 13,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 5.0,
+          "failure_risk": 5.0,
+          "earliest_deadline": 5.0,
+          "myopic_benefit": 5.0,
+          "never_active": 5.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N4_heterogeneous_1",
+        "N": 4,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              0.125,
+              0.125,
+              0,
+              0,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.125,
+              0.5,
+              1,
+              0.25,
+              0.5
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              0.25,
+              0,
+              0.5,
+              0.75,
+              0.125
+            ],
+            "p1": [
+              0.25,
+              0.25,
+              0.25,
+              1,
+              0.75,
+              0.25
+            ],
+            "c": 15,
+            "K": 0,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0.25,
+              0.5,
+              1,
+              1,
+              1
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.5,
+              1,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0,
+              0.25,
+              1,
+              0.125,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              0.25,
+              1,
+              1,
+              0.125,
+              1,
+              0.5
+            ],
+            "c": 15,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 25.0,
+          "initial_action": [
+            3
+          ],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 4
+        },
+        "oracle": {
+          "value": 25.0,
+          "initial_action": [
+            3
+          ],
+          "nodes": 19,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 25.0,
+          "failure_risk": 25.0,
+          "earliest_deadline": 118.125,
+          "myopic_benefit": 25.0,
+          "never_active": 85.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          3
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_2",
+        "N": 4,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              0.125,
+              0.75,
+              0.25,
+              0.5,
+              0.5,
+              1
+            ],
+            "p1": [
+              0.125,
+              1,
+              0.5,
+              0.75,
+              0.75,
+              1
+            ],
+            "c": 0,
+            "K": 100,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0.125,
+              0,
+              0.125,
+              0
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.125,
+              0.125,
+              0.125,
+              1
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.125,
+              1,
+              0.125,
+              0.5,
+              0.25,
+              0.75
+            ],
+            "p1": [
+              0.125,
+              1,
+              0.25,
+              1,
+              1,
+              0.75
+            ],
+            "c": 7,
+            "K": 40,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0,
+              0.75,
+              1,
+              0.25,
+              1,
+              1
+            ],
+            "p1": [
+              0.5,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 2,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 98.0625,
+          "initial_action": [],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 4
+        },
+        "oracle": {
+          "value": 98.0625,
+          "initial_action": [],
+          "nodes": 15,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 98.0625,
+          "failure_risk": 112.375,
+          "earliest_deadline": 103.125,
+          "myopic_benefit": 98.0625,
+          "never_active": 115.625
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N4_heterogeneous_3",
+        "N": 4,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.5,
+              0,
+              0.5,
+              0.75,
+              1,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.75,
+              0.75,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              0.75,
+              0,
+              1,
+              0.75,
+              0
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.25,
+              1,
+              0.75,
+              0.5
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.25,
+              1,
+              1,
+              0.25,
+              1
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              1,
+              1,
+              0.25,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              1,
+              0.125,
+              1,
+              0,
+              0.125
+            ],
+            "p1": [
+              1,
+              1,
+              0.25,
+              1,
+              0.5,
+              0.25
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 2,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 207.5,
+          "initial_action": [],
+          "states": 21,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 4
+        },
+        "oracle": {
+          "value": 207.5,
+          "initial_action": [],
+          "nodes": 14,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 207.5,
+          "failure_risk": 207.5,
+          "earliest_deadline": 207.5,
+          "myopic_benefit": 207.5,
+          "never_active": 207.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N4_heterogeneous_4",
+        "N": 4,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              1,
+              0.25,
+              0.5,
+              0.5,
+              1
+            ],
+            "p1": [
+              0.5,
+              1,
+              1,
+              0.75,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              1,
+              0.125,
+              0.125,
+              0.5,
+              0
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.125,
+              0.125,
+              0.5,
+              0.5
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0.75,
+              0.125,
+              1,
+              0.25,
+              0.125
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0,
+              0.125,
+              0.5,
+              0.5,
+              0.5,
+              0
+            ],
+            "p1": [
+              0.25,
+              1,
+              1,
+              0.75,
+              0.5,
+              0
+            ],
+            "c": 15,
+            "K": 40,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 15.0,
+          "initial_action": [
+            3
+          ],
+          "states": 11,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 4
+        },
+        "oracle": {
+          "value": 15.0,
+          "initial_action": [
+            3
+          ],
+          "nodes": 10,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 15.0,
+          "failure_risk": 15.0,
+          "earliest_deadline": 49.765625,
+          "myopic_benefit": 15.0,
+          "never_active": 35.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          3
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_5",
+        "N": 4,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.25,
+              0.125,
+              0.125,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.25,
+              1,
+              0.75,
+              1
+            ],
+            "c": 0,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.25,
+              0.5,
+              0.5,
+              0.25,
+              1,
+              0.125
+            ],
+            "p1": [
+              0.25,
+              0.5,
+              1,
+              0.25,
+              1,
+              0.25
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.25,
+              0,
+              0.5,
+              0.75,
+              0.25,
+              0.5
+            ],
+            "p1": [
+              0.25,
+              0.5,
+              1,
+              0.75,
+              0.75,
+              0.75
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.75,
+              0.125,
+              1,
+              0.125,
+              1,
+              1
+            ],
+            "p1": [
+              1,
+              0.75,
+              1,
+              0.75,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 2,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 25.0,
+          "initial_action": [
+            0,
+            2
+          ],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 4
+        },
+        "oracle": {
+          "value": 25.0,
+          "initial_action": [
+            0,
+            2
+          ],
+          "nodes": 15,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 25.0,
+          "failure_risk": 25.0,
+          "earliest_deadline": 61.0,
+          "myopic_benefit": 25.0,
+          "never_active": 82.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0,
+          2
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_6",
+        "N": 4,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.75,
+              0.5,
+              0.5,
+              0.125,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              1,
+              0.125,
+              0.25
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.75,
+              0.5,
+              0.25,
+              1,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.5,
+              1,
+              1,
+              0.5
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.25,
+              0.75,
+              0,
+              0.75,
+              0.125,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.75,
+              0.25,
+              0.75,
+              0.25,
+              0.25
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.75,
+              0.125,
+              0.125,
+              0.25,
+              0.75,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              0.125,
+              1,
+              0.75,
+              1
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 0,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 70.0,
+          "initial_action": [],
+          "states": 49,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 4
+        },
+        "oracle": {
+          "value": 70.0,
+          "initial_action": [],
+          "nodes": 23,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 70.0,
+          "failure_risk": 70.0,
+          "earliest_deadline": 70.0,
+          "myopic_benefit": 70.0,
+          "never_active": 70.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N4_heterogeneous_7",
+        "N": 4,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0.5,
+              1,
+              0.25,
+              0.125,
+              0.5
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.25,
+              1,
+              0.5
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.25,
+              0.5,
+              0.75,
+              0.125,
+              0,
+              0.75
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              0.75,
+              0.75,
+              0,
+              1
+            ],
+            "c": 0,
+            "K": 100,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.75,
+              0.125,
+              0.5,
+              0.25,
+              0.75,
+              0.5
+            ],
+            "p1": [
+              1,
+              1,
+              0.75,
+              0.25,
+              0.75,
+              0.75
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.75,
+              0.5,
+              0.5,
+              0.5,
+              0.125,
+              0
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.75,
+              1,
+              0.5,
+              0.25
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 19.5,
+          "initial_action": [
+            0
+          ],
+          "states": 49,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 4
+        },
+        "oracle": {
+          "value": 19.5,
+          "initial_action": [
+            0
+          ],
+          "nodes": 23,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 19.5,
+          "failure_risk": 19.5,
+          "earliest_deadline": 19.96875,
+          "myopic_benefit": 19.5,
+          "never_active": 52.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_8",
+        "N": 4,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.25,
+              0.75,
+              1,
+              1,
+              0.5
+            ],
+            "p1": [
+              0.25,
+              0.75,
+              1,
+              1,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.75,
+              1,
+              1,
+              0,
+              0.25,
+              0.25
+            ],
+            "p1": [
+              0.75,
+              1,
+              1,
+              0.75,
+              0.5,
+              0.5
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.125,
+              1,
+              1,
+              0.5,
+              1,
+              0
+            ],
+            "p1": [
+              0.125,
+              1,
+              1,
+              0.75,
+              1,
+              0.125
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              0.5,
+              1,
+              0,
+              0,
+              0.5
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.125,
+              0.5,
+              1
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 0.0,
+          "initial_action": [
+            0,
+            3
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 4
+        },
+        "oracle": {
+          "value": 0.0,
+          "initial_action": [
+            0,
+            3
+          ],
+          "nodes": 10,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 0.0,
+          "failure_risk": 0.0,
+          "earliest_deadline": 1.75,
+          "myopic_benefit": 0.0,
+          "never_active": 50.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          3,
+          0
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_9",
+        "N": 4,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              0.5,
+              0.125,
+              0.25,
+              0,
+              0
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              1,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              1,
+              0.125,
+              0.25,
+              0.125,
+              1,
+              0.25
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              0.125,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.25,
+              0.5,
+              0.75,
+              0.75,
+              0,
+              1
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0.75,
+              0.75,
+              1,
+              1
+            ],
+            "c": 30,
+            "K": 100,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              0.25,
+              1,
+              0.25,
+              1,
+              0
+            ],
+            "p1": [
+              1,
+              0.25,
+              1,
+              1,
+              1,
+              0.125
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 2,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 88.75,
+          "initial_action": [],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 4
+        },
+        "oracle": {
+          "value": 88.75,
+          "initial_action": [],
+          "nodes": 15,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 88.75,
+          "failure_risk": 88.75,
+          "earliest_deadline": 88.75,
+          "myopic_benefit": 88.75,
+          "never_active": 88.75
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N4_heterogeneous_10",
+        "N": 4,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.75,
+              0,
+              1,
+              0.125,
+              1
+            ],
+            "p1": [
+              1,
+              1,
+              0.25,
+              1,
+              0.125,
+              1
+            ],
+            "c": 0,
+            "K": 80,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.5,
+              0.25,
+              0,
+              0.5,
+              0,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.25,
+              0.125,
+              0.75,
+              0.75,
+              0.75
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0.75,
+              1,
+              0.25,
+              0,
+              0.75
+            ],
+            "p1": [
+              1,
+              0.75,
+              1,
+              0.75,
+              0.5,
+              1
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.5,
+              0,
+              0,
+              0.25,
+              0.5,
+              0.25
+            ],
+            "p1": [
+              1,
+              0.25,
+              0.5,
+              0.25,
+              0.75,
+              0.75
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 52.0,
+          "initial_action": [
+            0
+          ],
+          "states": 15,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 4
+        },
+        "oracle": {
+          "value": 52.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 9,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 52.0,
+          "failure_risk": 52.0,
+          "earliest_deadline": 52.0,
+          "myopic_benefit": 52.0,
+          "never_active": 120.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_11",
+        "N": 4,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              1,
+              0.25,
+              0,
+              0.5,
+              0,
+              0
+            ],
+            "p1": [
+              1,
+              0.5,
+              0,
+              1,
+              0.5,
+              0
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 1,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              0.75,
+              0.25,
+              0.75,
+              1,
+              0.5
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              1,
+              0.75,
+              1,
+              1
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 2,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0,
+              0.5,
+              0,
+              1,
+              1,
+              0.75
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0,
+              1,
+              1,
+              0.75
+            ],
+            "c": 0,
+            "K": 40,
+            "age": 0,
+            "slack": 3
+          },
+          {
+            "p0": [
+              1,
+              1,
+              1,
+              1,
+              0.25,
+              0.5
+            ],
+            "p1": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0.5
+            ],
+            "c": 30,
+            "K": 80,
+            "age": 2,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 39.5,
+          "initial_action": [
+            0,
+            2
+          ],
+          "states": 21,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 4
+        },
+        "oracle": {
+          "value": 39.5,
+          "initial_action": [
+            0,
+            2
+          ],
+          "nodes": 14,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 39.5,
+          "failure_risk": 39.5,
+          "earliest_deadline": 79.5,
+          "myopic_benefit": 39.5,
+          "never_active": 57.5
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          2,
+          0
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_12",
+        "N": 4,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.75,
+              0.125,
+              1,
+              0,
+              0,
+              0.25
+            ],
+            "p1": [
+              0.75,
+              0.125,
+              1,
+              0.25,
+              0.125,
+              0.5
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              0.125,
+              1,
+              0.75,
+              0.25,
+              0
+            ],
+            "p1": [
+              0.25,
+              0.5,
+              1,
+              0.75,
+              1,
+              0.5
+            ],
+            "c": 2,
+            "K": 80,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              1,
+              0.5,
+              0,
+              0.25,
+              0.75,
+              0.125
+            ],
+            "p1": [
+              1,
+              0.5,
+              0.75,
+              0.25,
+              1,
+              0.5
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0,
+              0.125,
+              0.125,
+              0.25,
+              0.125,
+              0
+            ],
+            "p1": [
+              0.5,
+              0.5,
+              0.25,
+              0.75,
+              1,
+              0.5
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 0,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 138.75,
+          "initial_action": [],
+          "states": 25,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 4
+        },
+        "oracle": {
+          "value": 138.75,
+          "initial_action": [],
+          "nodes": 15,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 138.75,
+          "failure_risk": 138.75,
+          "earliest_deadline": 138.75,
+          "myopic_benefit": 138.75,
+          "never_active": 138.75
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "N4_heterogeneous_13",
+        "N": 4,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              0.75,
+              1,
+              0,
+              0.75,
+              0.75
+            ],
+            "p1": [
+              0.5,
+              1,
+              1,
+              0.75,
+              0.75,
+              1
+            ],
+            "c": 0,
+            "K": 0,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.125,
+              0.5,
+              0,
+              0.125,
+              0.25,
+              0.125
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 1,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.5,
+              0.5,
+              0.75,
+              0.125,
+              0,
+              0.5
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              0.75,
+              1,
+              0,
+              1
+            ],
+            "c": 30,
+            "K": 0,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.25,
+              1,
+              0.5,
+              0.125,
+              0.75,
+              0.125
+            ],
+            "p1": [
+              1,
+              1,
+              0.5,
+              0.125,
+              1,
+              0.5
+            ],
+            "c": 0,
+            "K": 100,
+            "age": 0,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 41.0,
+          "initial_action": [
+            3
+          ],
+          "states": 49,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 4
+        },
+        "oracle": {
+          "value": 41.0,
+          "initial_action": [
+            3
+          ],
+          "nodes": 23,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 41.0,
+          "failure_risk": 41.0,
+          "earliest_deadline": 127.25,
+          "myopic_benefit": 41.0,
+          "never_active": 125.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          3
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_14",
+        "N": 4,
+        "B": 2,
+        "jobs": [
+          {
+            "p0": [
+              0,
+              1,
+              0.25,
+              0.25,
+              1,
+              0.75
+            ],
+            "p1": [
+              0,
+              1,
+              0.5,
+              0.25,
+              1,
+              1
+            ],
+            "c": 7,
+            "K": 80,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.25,
+              0,
+              0,
+              1,
+              0.75,
+              0
+            ],
+            "p1": [
+              0.25,
+              1,
+              0.5,
+              1,
+              1,
+              0
+            ],
+            "c": 30,
+            "K": 40,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.25,
+              0.25,
+              0.5,
+              0.125,
+              0.5,
+              1
+            ],
+            "p1": [
+              0.5,
+              0.75,
+              1,
+              0.75,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 0,
+            "age": 2,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.5,
+              0.75,
+              0,
+              1,
+              0.75,
+              0
+            ],
+            "p1": [
+              0.75,
+              1,
+              0.25,
+              1,
+              0.75,
+              1
+            ],
+            "c": 7,
+            "K": 100,
+            "age": 1,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 76.5,
+          "initial_action": [
+            0,
+            3
+          ],
+          "states": 49,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 2,
+          "N": 4
+        },
+        "oracle": {
+          "value": 76.5,
+          "initial_action": [
+            0,
+            3
+          ],
+          "nodes": 23,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 76.5,
+          "failure_risk": 124.5,
+          "earliest_deadline": 80.875,
+          "myopic_benefit": 76.5,
+          "never_active": 115.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": [
+          3,
+          0
+        ]
+      },
+      {
+        "case": "N4_heterogeneous_15",
+        "N": 4,
+        "B": 0,
+        "jobs": [
+          {
+            "p0": [
+              0.25,
+              1,
+              0,
+              0.75,
+              1,
+              0.25
+            ],
+            "p1": [
+              0.25,
+              1,
+              0.125,
+              0.75,
+              1,
+              0.5
+            ],
+            "c": 2,
+            "K": 0,
+            "age": 2,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0.25,
+              0.5,
+              0,
+              0.25,
+              0.5,
+              0.75
+            ],
+            "p1": [
+              0.75,
+              0.75,
+              0.5,
+              1,
+              1,
+              0.75
+            ],
+            "c": 2,
+            "K": 40,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0.5,
+              0,
+              0.5,
+              0.125,
+              1,
+              0.75
+            ],
+            "p1": [
+              1,
+              0.25,
+              1,
+              0.125,
+              1,
+              1
+            ],
+            "c": 15,
+            "K": 80,
+            "age": 1,
+            "slack": 3
+          },
+          {
+            "p0": [
+              0.25,
+              0.75,
+              0.5,
+              0.75,
+              1,
+              0.25
+            ],
+            "p1": [
+              0.25,
+              0.75,
+              0.75,
+              1,
+              1,
+              1
+            ],
+            "c": 2,
+            "K": 100,
+            "age": 0,
+            "slack": 1
+          }
+        ],
+        "exact": {
+          "value": 125.0,
+          "initial_action": [],
+          "states": 21,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 0,
+          "N": 4
+        },
+        "oracle": {
+          "value": 125.0,
+          "initial_action": [],
+          "nodes": 11,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 125.0,
+          "failure_risk": 125.0,
+          "earliest_deadline": 125.0,
+          "myopic_benefit": 125.0,
+          "never_active": 125.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "two_job_urgent",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0
+            ],
+            "p1": [
+              1
+            ],
+            "c": 8,
+            "K": 40,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0
+            ],
+            "p1": [
+              0.5
+            ],
+            "c": 1,
+            "K": 100,
+            "age": 0,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 59.0,
+          "initial_action": [
+            0
+          ],
+          "states": 8,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 59.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 14,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 66.5,
+          "failure_risk": 66.5,
+          "earliest_deadline": 59.0,
+          "myopic_benefit": 59.0,
+          "never_active": 140.0
+        },
+        "critical_cost_gap": 7.5,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "idle_and_expired",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0
+            ],
+            "p1": [
+              0
+            ],
+            "c": 5,
+            "K": 10,
+            "age": 0,
+            "slack": 2
+          },
+          {
+            "p0": [
+              0
+            ],
+            "p1": [
+              1
+            ],
+            "c": 1,
+            "K": 20,
+            "age": 0,
+            "slack": 0
+          }
+        ],
+        "exact": {
+          "value": 30.0,
+          "initial_action": [],
+          "states": 3,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 30.0,
+          "initial_action": [],
+          "nodes": 7,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 30.0,
+          "failure_risk": 40.0,
+          "earliest_deadline": 40.0,
+          "myopic_benefit": 30.0,
+          "never_active": 30.0
+        },
+        "critical_cost_gap": 0.0,
+        "critical_initial": []
+      },
+      {
+        "case": "original_benchmark_N2",
+        "N": 2,
+        "B": 1,
+        "exact": {
+          "value": 91.823176174,
+          "initial_action": [
+            0
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 91.823176174,
+          "initial_action": [
+            0
+          ],
+          "nodes": 11,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 93.15617098000001,
+          "failure_risk": 91.823176174,
+          "earliest_deadline": 91.823176174,
+          "myopic_benefit": 91.823176174,
+          "never_active": 120.96178248000001
+        },
+        "critical_cost_gap": 1.3329948060000163,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "original_benchmark_N3",
+        "N": 3,
+        "B": 1,
+        "exact": {
+          "value": 126.04966261256261,
+          "initial_action": [
+            0
+          ],
+          "states": 33,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 3
+        },
+        "oracle": {
+          "value": 126.04966261256261,
+          "initial_action": [
+            0
+          ],
+          "nodes": 23,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 126.43399553207489,
+          "failure_risk": 126.04966261256261,
+          "earliest_deadline": 126.04966261256261,
+          "myopic_benefit": 126.04966261256261,
+          "never_active": 168.86811374400003
+        },
+        "critical_cost_gap": 0.3843329195122749,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "original_benchmark_N4",
+        "N": 4,
+        "B": 1,
+        "exact": {
+          "value": 207.61821223254262,
+          "initial_action": [
+            3
+          ],
+          "states": 65,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 4
+        },
+        "oracle": {
+          "value": 207.61821223254262,
+          "initial_action": [
+            3
+          ],
+          "nodes": 39,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 207.7883436049134,
+          "failure_risk": 207.61821223254262,
+          "earliest_deadline": 211.98760639769176,
+          "myopic_benefit": 207.61821223254262,
+          "never_active": 256.389393744
+        },
+        "critical_cost_gap": 0.17013137237077558,
+        "critical_initial": [
+          3
+        ]
+      }
+    ],
+    "counterexamples": [
+      {
+        "case": "two_job_urgent",
+        "N": 2,
+        "B": 1,
+        "jobs": [
+          {
+            "p0": [
+              0
+            ],
+            "p1": [
+              1
+            ],
+            "c": 8,
+            "K": 40,
+            "age": 0,
+            "slack": 1
+          },
+          {
+            "p0": [
+              0
+            ],
+            "p1": [
+              0.5
+            ],
+            "c": 1,
+            "K": 100,
+            "age": 0,
+            "slack": 2
+          }
+        ],
+        "exact": {
+          "value": 59.0,
+          "initial_action": [
+            0
+          ],
+          "states": 8,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 59.0,
+          "initial_action": [
+            0
+          ],
+          "nodes": 14,
+          "memoized": false
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 66.5,
+          "failure_risk": 66.5,
+          "earliest_deadline": 59.0,
+          "myopic_benefit": 59.0,
+          "never_active": 140.0
+        },
+        "critical_cost_gap": 7.5,
+        "critical_initial": [
+          1
+        ]
+      },
+      {
+        "case": "original_benchmark_N2",
+        "N": 2,
+        "B": 1,
+        "exact": {
+          "value": 91.823176174,
+          "initial_action": [
+            0
+          ],
+          "states": 13,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 2
+        },
+        "oracle": {
+          "value": 91.823176174,
+          "initial_action": [
+            0
+          ],
+          "nodes": 11,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 93.15617098000001,
+          "failure_risk": 91.823176174,
+          "earliest_deadline": 91.823176174,
+          "myopic_benefit": 91.823176174,
+          "never_active": 120.96178248000001
+        },
+        "critical_cost_gap": 1.3329948060000163,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "original_benchmark_N3",
+        "N": 3,
+        "B": 1,
+        "exact": {
+          "value": 126.04966261256261,
+          "initial_action": [
+            0
+          ],
+          "states": 33,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 3
+        },
+        "oracle": {
+          "value": 126.04966261256261,
+          "initial_action": [
+            0
+          ],
+          "nodes": 23,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 126.43399553207489,
+          "failure_risk": 126.04966261256261,
+          "earliest_deadline": 126.04966261256261,
+          "myopic_benefit": 126.04966261256261,
+          "never_active": 168.86811374400003
+        },
+        "critical_cost_gap": 0.3843329195122749,
+        "critical_initial": [
+          0
+        ]
+      },
+      {
+        "case": "original_benchmark_N4",
+        "N": 4,
+        "B": 1,
+        "exact": {
+          "value": 207.61821223254262,
+          "initial_action": [
+            3
+          ],
+          "states": 65,
+          "certificate": "exhaustive feasible joint-action Bellman enumeration",
+          "capacity": 1,
+          "N": 4
+        },
+        "oracle": {
+          "value": 207.61821223254262,
+          "initial_action": [
+            3
+          ],
+          "nodes": 39,
+          "memoized": true
+        },
+        "absolute_error": 0.0,
+        "policy_values": {
+          "critical_cost": 207.7883436049134,
+          "failure_risk": 207.61821223254262,
+          "earliest_deadline": 211.98760639769176,
+          "myopic_benefit": 207.61821223254262,
+          "never_active": 256.389393744
+        },
+        "critical_cost_gap": 0.17013137237077558,
+        "critical_initial": [
+          3
+        ]
+      }
+    ]
+  }
+}
