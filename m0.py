@@ -8,6 +8,7 @@ from functools import lru_cache
 from itertools import product
 from math import isfinite
 from typing import Callable
+from certified_bellman import base_certificate, boundary
 
 Hazard = Callable[[int], float]
 
@@ -56,23 +57,16 @@ class M0:
     def solve(self,age,slack,*,charge=0.,passive_subsidy=0.):
         integer(age,'age'); integer(slack,'slack')
         charge,sub=self._params(charge,passive_subsidy)
-        @lru_cache(None)
-        def rec(a,l):
-            if l == 0: return (float(self.K),0)
-            cont=rec(a+1,l-1)[0]
-            p0,p1=self.hazards(a)
-            passive=-sub+(1-p0)*cont
-            active=self.c+charge+(1-p1)*cont
-            return (passive,0) if passive <= active else (active,1)
-        return rec(age,slack)
+        cert=base_certificate(self,age,slack,charge,sub)
+        action=int(cert['sign']>0)
+        return (cert['q1'] if action else cert['q0'],action)
 
     def action_values(self,age,slack,*,charge=0.,passive_subsidy=0.):
+        """Approximate Q values for reporting; use solve/certificate for decisions."""
         integer(age,'age');integer(slack,'slack')
         charge,sub=self._params(charge,passive_subsidy)
-        if slack == 0: return (self.K,self.K) # no decision exists at zero slack
-        cont=self.solve(age+1,slack-1,charge=charge,passive_subsidy=sub)[0]
-        p0,p1=self.hazards(age)
-        return (-sub+(1-p0)*cont,self.c+charge+(1-p1)*cont)
+        cert=base_certificate(self,age,slack,charge,sub)
+        return cert['q0'],cert['q1']
 
     def evaluate_sequence(self,age,slack,actions,*,charge=0.,passive_subsidy=0.):
         integer(age,'age');integer(slack,'slack')
@@ -92,26 +86,9 @@ class M0:
                    for actions in product((0,1),repeat=slack))
 
     def critical_cost(self,age,slack,*,tol=1e-9):
-        """Root/boundary of strict-active region for k>=0; score is NOT a Whittle index.
-        Returns k_crit in [0, delta*K], with passive selected at equality.
-        """
+        """Approximate restricted strict-active boundary; not a Whittle index."""
         integer(age,'age');integer(slack,'slack')
-        if slack==0: return 0.
-        p0,p1=self.hazards(age)
-        delta=p1-p0
-        if delta==0 or self.K==0: return 0.
-        hi=delta*self.K
-        def active(k):
-            q0,q1=self.action_values(age,slack,charge=k-self.c)
-            return q1<q0
-        if not active(0.): return 0.
-        lo=0.
-        for _ in range(90):
-            mid=(lo+hi)/2
-            if active(mid): lo=mid
-            else:hi=mid
-            if hi-lo<=tol:break
-        return (lo+hi)/2
+        return boundary(self,age,slack,tol)['estimate']
 
 def illustrative_model():
     from math import exp

@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse,csv,hashlib,itertools,json,math,os,platform,random,re,statistics,subprocess,sys,time
 from datetime import datetime,timezone
 from pathlib import Path
+from repair_evidence import audit_scores, audit_counterexamples, historical_reconciliation, canonical, sha, write_text
 from m0 import M0
 from capacity_dp import Shipment,CapacityProblem
 from d1_gate_policies import (PRIORITY,POLICIES,SCORE_POLICIES,build_policy,score_record,
@@ -10,9 +11,9 @@ from d1_gate_policies import (PRIORITY,POLICIES,SCORE_POLICIES,build_policy,scor
 
 ROOT=Path(__file__).resolve().parent
 CFG=ROOT/'configs/d1_gate_v1.json'
-PLAN=ROOT/'results/d1_gate_v1/plan.json'
-EVID=ROOT/'evidence/d1_gate_v1'
-RESULT=ROOT/'results/d1_gate_v1'
+PLAN=ROOT/'results/d1_gate_v1_0_1/plan.json'
+EVID=ROOT/'evidence/d1_gate_v1_0_1'
+RESULT=ROOT/'results/d1_gate_v1_0_1'
 BASE='d012445f41b9bfdbb8cb3a6bc187e8a8b872c71c'
 OLD_SOURCE='e2b806e4ba49363ad2d39660da0f19839cfceb45'
 FACTORS=('hazard_shape','response_strength','initial_slack','cost_ratio','capacity_ratio')
@@ -22,7 +23,8 @@ HISTORICAL=('evidence/run_manifest.json','evidence/tests.log','evidence/verifica
             'results/capacity_benchmark.json','results/capacity_benchmark_n2.json',
             'results/capacity_benchmark_n4.json','evidence/correction_index.md','theory/proof_scope.md')
 NEW_FILES=('d1_gate.py','d1_gate_policies.py','configs/d1_gate_v1.json','D1_GATE_CROSSWALK.md',
-           'tests/test_gate_repair.py','README.md','simulation.py','run_corrections.py','run_all.ps1','approval.template.json')
+           'tests/test_gate_repair.py','README.md','simulation.py','run_corrections.py','run_all.ps1','approval.template.json',
+           'certified_bellman.py','repair_evidence.py','tests/test_certified_repair.py','D1_REPAIR_V1_0_1.md','.gitattributes')
 
 
 def require(ok,msg):
@@ -34,7 +36,7 @@ def digest(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def save(path,data):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_suffix(path.suffix+'.tmp')
-    tmp.write_text(json.dumps(data,indent=2,allow_nan=False)+'\n',encoding='utf8')
+    write_text(tmp,json.dumps(data,indent=2,allow_nan=False)+'\n')
     tmp.replace(path)
 def load(path): return json.loads(Path(path).read_text(encoding='utf-8-sig'))
 def git(*args): return subprocess.check_output(['git',*args],cwd=ROOT,text=True).strip()
@@ -47,12 +49,12 @@ def source_identity():
     require(set(NEW_FILES)<=tracked,'Commit all gate source files before generating evidence or plan')
     changed=set(git('diff','HEAD','--name-only').splitlines())
     require(not changed.intersection(files),'Commit or revert changed tracked source/config before running')
-    return {'git_commit':git('rev-parse','HEAD'),'source_sha256':{p:digest(ROOT/p) for p in files}}
+    return {'git_commit':git('rev-parse','HEAD'),'source_sha256':{p:sha(canonical((ROOT/p).read_bytes())) for p in files}}
 
 
 def config():
     c=load(CFG)
-    expected={'version':'d1-gate-repair-v1.0.0','N':100,'K':100,'primary_cells':432,
+    expected={'version':'d1-gate-repair-v1.0.1','N':100,'K':100,'primary_cells':432,
               'final_replications_target':500,'initial_slacks':[2,5,10,20],
               'cost_ratios':[.01,.05,.20],'capacity_ratios':[.05,.20,.50],
               'hazard_shapes':['constant','decreasing','increasing','bathtub'],
@@ -113,7 +115,7 @@ def make_plan(identity):
             'reserved_final_seed_count':len(final_seeds),'reserved_final_seed_min':min(final_seeds),
             'reserved_final_seed_max':max(final_seeds),'precision_proposal':c['precision_proposal'],
             'notes':['No stress tests in primary/pilot.','No global indexability or joint optimality claim.',
-                     'FCFS cohort-order proxy and all proposed factor definitions require PI confirmation.',
+                     'PI accepted restricted design and comparator interpretations; no execution authorization.',
                      'Final seed namespace reserved only; no final runner.']}
 
 
@@ -137,12 +139,12 @@ def score_audit(c,cells):
     rows=[];clear_caches()
     def add(label,m,a,l):
         record=score_record(m,a,l);old=m.critical_cost(a,l)
-        require(abs(record['estimate']-old)<=2e-9,'legacy numerical boundary mismatch')
+        require(abs(record['estimate']-old)<=2e-9,'M0 boundary API inconsistency')
         require((record['score']>0)==record['base_strict_active'],'admission mismatch')
         if record['status']=='strict_active_boundary_bracket':
             require(record['width']<=1e-9 and record['residual_lower']>0 and record['residual_upper']<=0,'bad bracket')
             require(abs(record['residual_estimate'])<=max(2e-9,(l+1)*1e-9),'large residual')
-        rows.append(dict(case=label,legacy_estimate=old,**record))
+        rows.append(dict(case=label,m0_boundary_estimate=old,**record))
     for s in cells:
         m=model_for(s)
         for a,l in reachable_states(c,s): add('pilot_design_cell_'+str(s['scenario_id']),m,a,l)
@@ -212,20 +214,30 @@ def verify_command():
         for name,args in commands:
             started=utc();proc=subprocess.run([sys.executable,*args],cwd=ROOT if name=='tests.log' else run_dir,
                                                env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding='utf8',errors='replace')
-            (run_dir/name).write_text(proc.stdout,encoding='utf8');print(proc.stdout,end='',flush=True)
+            write_text(run_dir/name,proc.stdout);print(proc.stdout,end='',flush=True)
             manifest['commands'].append({'args':args,'exit_code':proc.returncode,'started_utc':started,'ended_utc':utc(),'log':name})
             save(pointer,manifest);require(proc.returncode==0,'failed '+name)
         single=load(run_dir/'evidence/verification.json');old=load(run_dir/'evidence/corrections_verification.json')
         require(single['cases']==576 and single['pass'] and old['joint']['case_count']==85,'unexpected old verification counts')
         matches=re.findall(r'Ran (\d+) tests?',(run_dir/'tests.log').read_text(encoding='utf8'))
         require(bool(matches),'missing unittest count');test_count=int(matches[-1])
-        require(test_count>25,'new tests not discovered')
+        require(test_count>=43,'original 35 plus eight targeted tests required')
         scores=score_audit(c,p['pilot_cells']);save(run_dir/'score_records.json',scores)
+        endpoint=audit_scores(scores);save(run_dir/'endpoint_recheck.json',endpoint)
+        reconciliation=historical_reconciliation();save(run_dir/'historical_byte_reconciliation.json',reconciliation)
+        require(not reconciliation['unreconciled'],'historical hashes not fully reconciled; inspect reconciliation evidence')
         joints=new_joint_audit(old);save(run_dir/'joint_comparators.json',joints)
+        counterexamples=audit_counterexamples(old,joints);save(run_dir/'counterexample_recheck.json',counterexamples)
+        require(not counterexamples['lost_counterexamples'],'historical counterexample no longer reproduced; review evidence')
         manifest.update(status='PASS: bounded verification only; no pilot executed',tests=test_count,
                         single_job_comparisons=single['cases'],single_job_max_error=single['max_abs_dp_minus_enumeration'],
                         joint_oracle_comparisons=len(joints),joint_max_error=max(x['absolute_error'] for x in joints),
-                        score_records=len(scores),score_status_counts={s:sum(x['status']==s for x in scores) for s in sorted({x['status'] for x in scores})},
+                        score_records=len(scores),exact_endpoint_checks=endpoint['exact_endpoint_checks'],
+                        exact_base_checks=endpoint['exact_base_checks'],historical_recomputed_false_passive_uppers=endpoint['historical_recomputed_false_passive_uppers'],
+                        historical_reported_false_passive_uppers=24,historical_count_matches=endpoint['historical_count_matches'],
+                        historical_unreconciled_hashes=len(reconciliation['unreconciled']),
+                        text_byte_convention='UTF-8 LF no BOM; source hashes canonical, new output hashes raw',
+                        score_status_counts={s:sum(x['status']==s for x in scores) for s in sorted({x['status'] for x in scores})},
                         score_ulp_fallback_count=sum(x['ulp_fallback'] for x in scores),
                         max_bracket_width=max(x['width'] or 0 for x in scores),
                         max_abs_boundary_residual=max(abs(x['residual_estimate'] or 0) for x in scores),
@@ -234,6 +246,7 @@ def verify_command():
                         negative_example=next(x for x in joints if x['case']=='two_job_urgent'))
         require(all(digest(ROOT/k)==v for k,v in historical.items()),'historical evidence changed')
         require(source_identity()==identity,'source changed during verification')
+        require(all(f.read_bytes()==canonical(f.read_bytes()) for f in run_dir.rglob('*') if f.is_file()),'generated output is not canonical LF')
     except BaseException:
         manifest['status']='FAILED/INCOMPLETE; do not cite as pass';raise
     finally:

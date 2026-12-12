@@ -3,6 +3,8 @@ import json, random
 from pathlib import Path
 from itertools import product
 from math import prod
+from fractions import Fraction as F
+from repair_evidence import independent_advantage, write_text
 from m0 import M0, illustrative_model, counterexample_model, negative_charge_counterexample
 from capacity_dp import CapacityProblem, Shipment
 from policies import POLICY_NAMES, build_policy, critical_excess
@@ -35,7 +37,10 @@ def regression():
         value=p.evaluate_policy(build_policy('critical_cost'))['value']
         close(value,min(90,c+80))
         assert abs(m.critical_cost(0,1)-10)<1e-8
-        assert selected==(() if c>=10 else (0,))
+        # Under exact binary64 inputs .2-.1 is slightly greater than decimal .1.
+        # At c=10 the genuine positive advantage is 5/9007199254740992.
+        advantage=independent_advantage((m.hazards(0),),m.K,F(float(c)))
+        assert selected==((0,) if advantage>0 else ())
         rows.append(dict(c=c,k_crit=m.critical_cost(0,1),score=critical_excess(m,0,1),selected=list(selected),expected_cost=value,old_activating_cost=c+80))
     # Equal k_crit, different base costs: select larger net benefit, not first job.
     p=CapacityProblem([Shipment(M0(lambda a:.0,lambda a:.5,c,100),0,1) for c in (40,10)],1)
@@ -73,7 +78,11 @@ def restricted():
                 assert cont<=m.K+TOL and cont>=-TOL
                 ratio=cont/k; assert ratio<=old_ratio+TOL;old_ratio=ratio
                 act=m.solve(a,l,charge=charge)[1]
-                assert act==int(q1<q0)
+                exact=independent_advantage(tuple(m.hazards(a+t) for t in range(l)),m.K,F(float(m.c))+F(float(charge)))
+                assert act==int(exact>0)
+                # Rounded Q values are diagnostic only; retain the original check
+                # when their separation is numerically material.
+                if abs(q0-q1)>TOL: assert act==int(q1<q0)
                 # Roundoff ambiguity excluded only for algebraically rearranged condition.
                 if abs(k-delta*cont)>TOL: assert act==int(k<delta*cont)
                 if passive_seen: assert act==0
@@ -160,7 +169,7 @@ def joint():
 def main():
     result=dict(regression=regression(),restricted=restricted(),unrestricted=unrestricted(),joint=joint())
     Path('evidence').mkdir(exist_ok=True)
-    Path('evidence/corrections_verification.json').write_text(json.dumps(result,indent=2),encoding='utf8')
+    write_text(Path('evidence/corrections_verification.json'),json.dumps(result,indent=2)+'\n')
     print(json.dumps(dict(regression=result['regression'],restricted=result['restricted'],joint={k:v for k,v in result['joint'].items() if k not in ('cases','counterexamples')}),indent=2))
     return result
 if __name__=='__main__':main()

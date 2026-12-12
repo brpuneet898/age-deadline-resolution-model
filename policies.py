@@ -1,26 +1,13 @@
 """Feasible priority heuristics; no joint optimality or Whittle-index claim."""
 from functools import lru_cache
-from math import ulp
+from certified_bellman import boundary, base_certificate
 
 POLICY_NAMES=('critical_cost','failure_risk','earliest_deadline','myopic_benefit','never_active')
 
 @lru_cache(maxsize=100000)
 def critical_excess(model, age, slack):
-    """Positive excess of total break-even cost over the base cost.
-
-    Direct Bellman comparison is the admission guard (passive on ties).
-    Bisection approximates k_crit to 1e-9; near its numerical boundary,
-    a strictly active base decision gets a positive one-ULP fallback only
-    if the approximate excess is nonpositive. It is not an exact ranking
-    guarantee for near-identical scores.
-    """
-    if slack == 0:
-        return 0.0
-    q0, q1 = model.action_values(age, slack)
-    if q1 >= q0:
-        return 0.0
-    excess = model.critical_cost(age, slack) - model.c
-    return excess if excess > 0 else ulp(float(model.c))
+    """Historical comparator: same net-boundary heuristic, certified base admission."""
+    return boundary(model,age,slack)['score']
 
 
 def build_policy(name):
@@ -37,11 +24,16 @@ def build_policy(name):
                 for j in range(l):surv*=1-m.probability(0,a+j)
                 return surv*m.K
             if name=='earliest_deadline':return -l
-            if name=='myopic_benefit':return (p1-p0)*m.solve(a+1,l-1)[0]-m.c
+            if name=='myopic_benefit':return base_certificate(m,a,l)['residual']
             return -float('inf')
         if name=='never_active':return ()
         scores={i:score(i) for i in elig}
         ranked=sorted(elig,key=lambda i:(-scores[i],i))
         if name=='earliest_deadline':return tuple(ranked[:problem.capacity])
-        return tuple(i for i in ranked if scores[i]>0)[:problem.capacity]
+        def admit(i):
+            j=problem.jobs[i]
+            if name in ('critical_cost','myopic_benefit'):
+                return base_certificate(j.model,j.age+t,j.slack-t)['sign']>0
+            return scores[i]>0
+        return tuple(i for i in ranked if admit(i))[:problem.capacity]
     return policy
