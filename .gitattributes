@@ -1,0 +1,16 @@
+# Only new/changed files and new generated evidence; historical paths untouched.
+/certified_bellman.py text eol=lf
+/repair_evidence.py text eol=lf
+/m0.py text eol=lf
+/policies.py text eol=lf
+/d1_gate.py text eol=lf
+/d1_gate_policies.py text eol=lf
+/verify.py text eol=lf
+/verify_corrections.py text eol=lf
+/configs/d1_gate_v1.json text eol=lf
+/tests/test_certified_repair.py text eol=lf
+/D1_REPAIR_V1_0_1.md text eol=lf
+/README.md text eol=lf
+/.gitattributes text eol=lf
+/evidence/d1_gate_v1_0_1/** text eol=lf
+/results/d1_gate_v1_0_1/** text eol=lf
