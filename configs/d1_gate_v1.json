@@ -1,6 +1,6 @@
 {
-  "version": "d1-gate-repair-v1.0.0",
-  "design_status": "PROPOSED; exact hazard shapes, scales, ages and comparator conventions await PI confirmation",
+  "version": "d1-gate-repair-v1.0.1",
+  "design_status": "PI accepted restricted scientific scope, design and comparator interpretations; pilot and full study HOLD",
   "N": 100, "K": 100, "primary_cells": 432, "final_replications_target": 500,
   "hazard_shapes": ["constant", "decreasing", "increasing", "bathtub"],
   "response_strengths": [0.15, 0.30, 0.45],
